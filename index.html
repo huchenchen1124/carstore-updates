@@ -97,6 +97,8 @@
     border-radius: 24px; border: 1px solid #485C9E;
     box-shadow: 0 14px 30px rgba(0,0,0,.45); background: #10183C;
   }
+  .shot.wide { flex: 0 0 98%; }
+  .shot.wide img { aspect-ratio: 16 / 9; border-radius: 18px; }
   .shot figcaption { color: #C4D0F0; font-size: 15px; font-weight: 700; margin-top: 10px; }
   .shots-dots { display: flex; justify-content: center; gap: 8px; padding-top: 8px; }
   .shots-dots button {
@@ -118,7 +120,7 @@
 
   <div class="card shots-card">
     <div class="shots-head">
-      <h2>软件截图</h2>
+      <h2>手机版截图</h2>
       <div class="shots-nav">
         <button id="shots-prev" type="button" aria-label="上一张截图">‹</button>
         <button id="shots-next" type="button" aria-label="下一张截图">›</button>
@@ -143,6 +145,31 @@
       </figure>
     </div>
     <div class="shots-dots" id="shots-dots" aria-label="截图切换"></div>
+  </div>
+
+  <div class="card shots-card">
+    <div class="shots-head">
+      <h2>车机版截图</h2>
+      <div class="shots-nav">
+        <button id="car-shots-prev" type="button" aria-label="上一张车机版截图">‹</button>
+        <button id="car-shots-next" type="button" aria-label="下一张车机版截图">›</button>
+      </div>
+    </div>
+    <div class="shots" id="car-shots">
+      <figure class="shot wide">
+        <img src="screenshots/car/store.png" alt="智车管家车机版应用商店界面" loading="lazy">
+        <figcaption>车机版商店</figcaption>
+      </figure>
+      <figure class="shot wide">
+        <img src="screenshots/car/activation.png" alt="智车管家车机版激活界面" loading="lazy">
+        <figcaption>车机版激活</figcaption>
+      </figure>
+      <figure class="shot wide">
+        <img src="screenshots/car/detail.png" alt="智车管家车机版应用详情界面" loading="lazy">
+        <figcaption>车机版详情</figcaption>
+      </figure>
+    </div>
+    <div class="shots-dots" id="car-shots-dots" aria-label="车机版截图切换"></div>
   </div>
 
   <div class="card">
@@ -204,6 +231,7 @@
     </div>
   </div>
 
+  <p class="note">倾听每一位顾客的意见，把想放进去的软件发到群里，作者会认真查看</p>
   <p class="note">智车管家官方下载页 · 本页按钮始终指向最新版本<br>安装时如提示「未知来源」，请允许安装后继续。</p>
 </div>
 <script>
@@ -262,9 +290,9 @@
   });
 </script>
 <script>
-  (function () {
-    var track = document.getElementById("shots");
-    var dotsBox = document.getElementById("shots-dots");
+  function initCarousel(trackId, dotsId, prevId, nextId) {
+    var track = document.getElementById(trackId);
+    var dotsBox = document.getElementById(dotsId);
     if (!track || !dotsBox) return;
     var slides = track.querySelectorAll(".shot");
     var index = 0, timer = null, pausedUntil = 0;
@@ -287,11 +315,11 @@
       })(i);
       dotsBox.appendChild(dot);
     }
-    document.getElementById("shots-prev").addEventListener("click", function () {
+    document.getElementById(prevId).addEventListener("click", function () {
       pausedUntil = Date.now() + 8000;
       go(index - 1);
     });
-    document.getElementById("shots-next").addEventListener("click", function () {
+    document.getElementById(nextId).addEventListener("click", function () {
       pausedUntil = Date.now() + 8000;
       go(index + 1);
     });
@@ -316,7 +344,9 @@
       if (!document.hidden && Date.now() >= pausedUntil) go(index + 1);
     }, 3500);
     go(0, false);
-  })();
+  }
+  initCarousel("shots", "shots-dots", "shots-prev", "shots-next");
+  initCarousel("car-shots", "car-shots-dots", "car-shots-prev", "car-shots-next");
 </script>
 </body>
 </html>
