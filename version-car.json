@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/car.apk", "notes": "修复检查更新可能读到 CDN 缓存旧版本、误报已是最新版本的问题，现每次检查与下载都绕过缓存；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。", "versionCode": 8, "versionName": "1.1.6"}
+{"apkUrl": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/car.apk", "notes": "修复下载被误拦的问题：存储权限明明已全部开启仍提示需要存储权限。现下载不再做存储权限门控（由 DownloadManager 写入下载文件夹），点下载/立即更新直接开始；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。", "versionCode": 9, "versionName": "1.1.7"}
