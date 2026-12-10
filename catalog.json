@@ -19,7 +19,13 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto/1.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto/3.jpg"
-      ]
+      ],
+      "category": "导航地图",
+      "minAndroid": "Android 5.0+（64位）",
+      "resolution": "车机横屏大屏适配",
+      "version": "v9.5.0.600013",
+      "size": "约148MB",
+      "updated": "2026-12-10"
     },
     {
       "desc": "第三方魔改：巡航双灯读秒、去更新，飞屏待实测；与官方版同包名，二选一安装",
@@ -40,7 +46,13 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/1.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/3.jpg"
-      ]
+      ],
+      "category": "导航地图",
+      "minAndroid": "Android 4.0.3+（32位）",
+      "resolution": "车机横屏大屏适配",
+      "version": "v7.5.0.600082",
+      "size": "约109MB",
+      "updated": "2026-12-10"
     },
     {
       "desc": "在线音乐，歌单同步，适合车内听歌",
@@ -61,7 +73,12 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/3.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/4.jpg"
-      ]
+      ],
+      "category": "音乐娱乐",
+      "resolution": "手机竖屏 · 车机可用",
+      "version": "v22.0.0",
+      "size": "约125MB",
+      "updated": "2026-12-10"
     },
     {
       "desc": "车机版音乐，海量曲库与歌单",
@@ -82,7 +99,13 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/3.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/4.jpg"
-      ]
+      ],
+      "category": "音乐娱乐",
+      "minAndroid": "Android 5.0+",
+      "resolution": "车机横屏大屏适配",
+      "version": "v3.16.0.2",
+      "size": "约82MB",
+      "updated": "2026-12-10"
     },
     {
       "desc": "车机版音乐，无损音质与电台",
@@ -102,7 +125,12 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/cn.kuwo.kwmusiccar/1.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/cn.kuwo.kwmusiccar/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/cn.kuwo.kwmusiccar/3.jpg"
-      ]
+      ],
+      "category": "音乐娱乐",
+      "resolution": "车机横屏大屏适配",
+      "version": "v6.0.0.9",
+      "size": "约31MB",
+      "updated": "2026-12-10"
     },
     {
       "desc": "车机版音乐，海量曲库与蝰蛇音效",
@@ -123,7 +151,13 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.kugou.android.auto/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.kugou.android.auto/3.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.kugou.android.auto/4.jpg"
-      ]
+      ],
+      "category": "音乐娱乐",
+      "minAndroid": "Android 5.0+",
+      "resolution": "车机横屏大屏适配",
+      "version": "v6.1.4",
+      "size": "约136MB",
+      "updated": "2026-12-10"
     },
     {
       "desc": "在线音乐，每日推荐与歌单",
@@ -144,7 +178,12 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.netease.cloudmusic/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.netease.cloudmusic/3.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.netease.cloudmusic/4.jpg"
-      ]
+      ],
+      "category": "音乐娱乐",
+      "resolution": "横竖屏通用 · 车机可用",
+      "version": "v9.6.40",
+      "size": "约161MB",
+      "updated": "2026-12-10"
     },
     {
       "desc": "车机专用导航，语音交互与实时路况",
@@ -164,7 +203,10 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.baidu.naviauto/1.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.baidu.naviauto/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.baidu.naviauto/3.jpg"
-      ]
+      ],
+      "category": "导航地图",
+      "resolution": "车机横屏大屏适配",
+      "updated": "2026-12-10"
     },
     {
       "desc": "有声书、电台与播客，长途解闷",
@@ -184,7 +226,12 @@
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/1.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/2.jpg",
         "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/3.jpg"
-      ]
+      ],
+      "category": "音乐娱乐",
+      "resolution": "横竖屏通用 · 车机可用",
+      "version": "v9.5.37.3",
+      "size": "约169MB",
+      "updated": "2026-12-10"
     }
   ],
   "blockedPackages": [
