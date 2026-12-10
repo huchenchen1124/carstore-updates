@@ -14,7 +14,11 @@
         "语音交互，动口不动手",
         "与官方版同包名，和飞屏魔改版二选一安装"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto/3.jpg"
+      ]
     },
     {
       "desc": "第三方魔改：巡航双灯读秒、去更新，飞屏待实测；与官方版同包名，二选一安装",
@@ -30,7 +34,11 @@
         "32 位版本，老车机也能装",
         "飞屏待实测；与官方版同包名，二选一"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/3.jpg"
+      ]
     },
     {
       "desc": "在线音乐，歌单同步，适合车内听歌",
@@ -45,11 +53,16 @@
         "界面简洁，车内操作方便",
         "海量曲库，在线畅听"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/3.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/4.jpg"
+      ]
     },
     {
       "desc": "车机版音乐，海量曲库与歌单",
-      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.qqmusiccar2.png",
+      "icon": "icons/com.tencent.qqmusiccar.png",
       "info": "车机版 · v3.16.0.2 · 约82MB",
       "name": "QQ音乐车机版",
       "url": "https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/qqmusic-car.apk",
@@ -60,7 +73,12 @@
         "海量曲库与排行榜",
         "会员权益与手机互通"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/3.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/4.jpg"
+      ]
     },
     {
       "desc": "车机版音乐，无损音质与电台",
@@ -75,7 +93,11 @@
         "车载电台资源丰富",
         "歌单同步与收藏"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/cn.kuwo.kwmusiccar/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/cn.kuwo.kwmusiccar/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/cn.kuwo.kwmusiccar/3.jpg"
+      ]
     },
     {
       "desc": "车机版音乐，海量曲库与蝰蛇音效",
@@ -90,7 +112,12 @@
         "车机横屏大字界面",
         "歌单与收藏同步"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.kugou.android.auto/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.kugou.android.auto/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.kugou.android.auto/3.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.kugou.android.auto/4.jpg"
+      ]
     },
     {
       "desc": "在线音乐，每日推荐与歌单",
@@ -105,7 +132,12 @@
         "海量曲库与电台",
         "评论区与音乐社区"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.netease.cloudmusic/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.netease.cloudmusic/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.netease.cloudmusic/3.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.netease.cloudmusic/4.jpg"
+      ]
     },
     {
       "desc": "车机专用导航，语音交互与实时路况",
@@ -120,7 +152,11 @@
         "车机大屏适配",
         "暂无直链，可自定义添加安装"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.baidu.naviauto/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.baidu.naviauto/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.baidu.naviauto/3.jpg"
+      ]
     },
     {
       "desc": "有声书、电台与播客，长途解闷",
@@ -135,7 +171,11 @@
         "收听记录云端同步",
         "儿童、相声、评书应有尽有"
       ],
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/1.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/2.jpg",
+        "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/3.jpg"
+      ]
     }
   ],
   "blockedPackages": [
