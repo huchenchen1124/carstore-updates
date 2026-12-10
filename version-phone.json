@@ -1,1 +1,1 @@
-{"versionCode": 13, "versionName": "1.1.11", "apkUrl": "https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/phone-1.1.11.apk", "notes": "【新增】更新公告弹窗：每次更新了什么、加了什么，打开软件一眼看清\n【新增】新版本自动弹窗提醒：打开软件或从后台切回，有新版直接弹窗\n【优化】应用清单远程更新：清单里的软件保持最新版，不用升级管家\n【新增】清单加入高德地图车机版（官方版）与高德飞屏魔改版，二选一安装"}
+{"apkUrl": "https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/phone-1.1.12.apk", "forceUpdate": false, "notes": "【新增】强制更新：落后超过3个版本时必须更新到最新版才能继续使用，保证清单和功能都是最新的", "versionCode": 14, "versionName": "1.1.12"}
