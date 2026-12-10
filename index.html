@@ -60,6 +60,25 @@
   }
   .contact-copy { background: linear-gradient(90deg, #FFC93C, #FF7A18); }
   .contact-chat { background: linear-gradient(90deg, #2EE6A8, #0EA5B7); }
+  .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .price-cell {
+    border-radius: 20px; padding: 18px 10px 16px; text-align: center;
+    background: linear-gradient(145deg, #223063, #151E48);
+    border: 1px solid #485C9E; box-shadow: 0 8px 22px rgba(0,0,0,.4);
+    position: relative;
+  }
+  .price-cell .tier { font-size: 16px; font-weight: 700; }
+  .price-cell .amount { font-size: 34px; font-weight: 800; margin: 6px 0 2px; }
+  .price-cell .amount small { font-size: 16px; font-weight: 700; }
+  .price-cell .sub { color: #C4D0F0; font-size: 13px; }
+  .price-cell.hot { border: 2px solid #FFC93C; }
+  .price-cell.hot .amount { color: #FFC93C; }
+  .price-tag {
+    position: absolute; top: -11px; right: 14px; font-size: 12px; font-weight: 800;
+    color: #fff; padding: 3px 12px; border-radius: 999px;
+    background: linear-gradient(90deg, #FFC93C, #FF7A18);
+    box-shadow: 0 6px 16px rgba(255,122,24,.4);
+  }
 </style>
 </head>
 <body>
@@ -91,6 +110,34 @@
       <li>在「激活」页输入卡密激活，之后即可一键下载安装应用。</li>
       <li>手机版装在自己手机上，可以浏览清单、把应用发送到车机。</li>
     </ol>
+  </div>
+
+  <div class="card">
+    <h2>卡密价格</h2>
+    <p>车机版凭卡密激活使用，一车一码；激活、续费请联系商家 QQ <b>5643959</b>。</p>
+    <div class="price-grid">
+      <div class="price-cell">
+        <div class="tier">月卡</div>
+        <div class="amount"><small>¥</small>10</div>
+        <div class="sub">30天</div>
+      </div>
+      <div class="price-cell">
+        <div class="tier">季卡</div>
+        <div class="amount"><small>¥</small>25</div>
+        <div class="sub">90天</div>
+      </div>
+      <div class="price-cell hot">
+        <div class="price-tag">推荐</div>
+        <div class="tier">年卡</div>
+        <div class="amount"><small>¥</small>88</div>
+        <div class="sub">365天</div>
+      </div>
+      <div class="price-cell">
+        <div class="tier">永久卡</div>
+        <div class="amount"><small>¥</small>198</div>
+        <div class="sub">一次买断</div>
+      </div>
+    </div>
   </div>
 
   <div class="card">
