@@ -86,19 +86,37 @@
   <p class="note">智车管家官方下载页 · 本页按钮始终指向最新版本<br>安装时如提示「未知来源」，请允许安装后继续。</p>
 </div>
 <script>
-  // Buttons always fetch the latest release: read the version JSONs hosted
-  // next to this page and point the buttons at their apkUrl.
-  function wire(jsonUrl, btnId, verId, label) {
-    fetch(jsonUrl + "?t=" + Date.now(), { cache: "no-store" })
-      .then(function (r) { return r.json(); })
-      .then(function (o) {
-        if (o && o.apkUrl) document.getElementById(btnId).href = o.apkUrl;
-        if (o && o.versionName) {
-          document.getElementById(verId).textContent =
-            label + " · 最新版 v" + o.versionName;
-        }
+  // Buttons always fetch the latest release. The GitHub Pages copy of the
+  // version JSONs lags a few minutes behind each publish, so read them from
+  // the GitHub API first (freshest), then raw, then the page-relative copy.
+  var REPO = "huchenchen1124/carstore-updates";
+  function applyMeta(o, btnId, verId, label) {
+    if (o && o.apkUrl) document.getElementById(btnId).href = o.apkUrl;
+    if (o && o.versionName) {
+      document.getElementById(verId).textContent =
+        label + " · 最新版 v" + o.versionName;
+    }
+  }
+  function wire(file, btnId, verId, label) {
+    var api = "https://api.github.com/repos/" + REPO + "/contents/" + file;
+    var raw = "https://raw.githubusercontent.com/" + REPO + "/main/" + file;
+    fetch(api, { cache: "no-store", headers: { "Accept": "application/vnd.github+json" } })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (d) {
+        var text = decodeURIComponent(escape(atob(d.content.replace(/\n/g, ""))));
+        applyMeta(JSON.parse(text), btnId, verId, label);
       })
-      .catch(function () { /* keep fallback href */ });
+      .catch(function () {
+        fetch(raw + "?t=" + Date.now(), { cache: "no-store" })
+          .then(function (r) { return r.json(); })
+          .then(function (o) { applyMeta(o, btnId, verId, label); })
+          .catch(function () {
+            fetch(file + "?t=" + Date.now(), { cache: "no-store" })
+              .then(function (r) { return r.json(); })
+              .then(function (o) { applyMeta(o, btnId, verId, label); })
+              .catch(function () { /* keep fallback href */ });
+          });
+      });
   }
   wire("version-car.json", "dl-car", "ver-car", "装在车机上使用");
   wire("version-phone.json", "dl-phone", "ver-phone", "装在手机上，可发送应用到车机");
