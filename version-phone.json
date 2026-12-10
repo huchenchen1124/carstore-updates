@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/phone.apk","notes":"首个支持软件内检查更新的版本；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。","versionCode":6,"versionName":"1.1.4"}
+{"apkUrl": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/phone.apk", "notes": "修复标题栏版本号写死、显示旧版本的问题，现读取真实版本号；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。", "versionCode": 7, "versionName": "1.1.5"}
