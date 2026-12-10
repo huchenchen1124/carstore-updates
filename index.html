@@ -50,6 +50,16 @@
   .dl-phone { background: linear-gradient(90deg, #2EE6A8, #0EA5B7); box-shadow: 0 10px 24px rgba(20,184,166,.30); }
   .steps { color: #C4D0F0; font-size: 15px; line-height: 1.9; padding-left: 20px; }
   .note { color: #92A3D6; font-size: 13px; text-align: center; line-height: 1.7; margin-top: 22px; }
+  .contact-qq { font-size: 26px; font-weight: 800; letter-spacing: 1px; margin: 4px 0 14px; }
+  .contact-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .contact-btn {
+    flex: 1 1 180px; text-align: center; text-decoration: none; color: #fff;
+    font-size: 16px; font-weight: 700; padding: 14px; border-radius: 999px;
+    border: 0; cursor: pointer; font-family: inherit;
+    box-shadow: 0 10px 24px rgba(0,0,0,.35);
+  }
+  .contact-copy { background: linear-gradient(90deg, #FFC93C, #FF7A18); }
+  .contact-chat { background: linear-gradient(90deg, #2EE6A8, #0EA5B7); }
 </style>
 </head>
 <body>
@@ -77,10 +87,20 @@
     <h2>怎么用</h2>
     <ol class="steps">
       <li>车机版下载后装到车机上（首次安装请联系商家协助）。</li>
-      <li>打开智车管家，把屏幕上显示的<b>机器码</b>发给商家，换取<b>卡密</b>。</li>
+      <li>打开智车管家，把屏幕上显示的<b>机器码</b>通过 QQ <b>5643959</b> 发给商家，换取<b>卡密</b>（激活、续费都联系这个 QQ）。</li>
       <li>在「激活」页输入卡密激活，之后即可一键下载安装应用。</li>
       <li>手机版装在自己手机上，可以浏览清单、把应用发送到车机。</li>
     </ol>
+  </div>
+
+  <div class="card">
+    <h2>联系商家</h2>
+    <p>激活、续费或使用问题，请联系商家 QQ：</p>
+    <div class="contact-qq">QQ：5643959</div>
+    <div class="contact-btns">
+      <button class="contact-btn contact-copy" id="copy-qq" type="button">复制QQ号</button>
+      <a class="contact-btn contact-chat" href="https://wpa.qq.com/msgrd?v=3&uin=5643959&site=qq&menu=yes" target="_blank" rel="noopener">QQ联系商家</a>
+    </div>
   </div>
 
   <p class="note">智车管家官方下载页 · 本页按钮始终指向最新版本<br>安装时如提示「未知来源」，请允许安装后继续。</p>
@@ -120,6 +140,25 @@
   }
   wire("version-car.json", "dl-car", "ver-car", "装在车机上使用");
   wire("version-phone.json", "dl-phone", "ver-phone", "装在手机上，可发送应用到车机");
+</script>
+<script>
+  document.getElementById("copy-qq").addEventListener("click", function () {
+    var btn = this;
+    function done() { btn.textContent = "已复制：5643959"; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText("5643959").then(done).catch(function () { fallback(); });
+    } else { fallback(); }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = "5643959";
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch (e) { btn.textContent = "请手动复制：5643959"; }
+      document.body.removeChild(ta);
+    }
+  });
 </script>
 </body>
 </html>
