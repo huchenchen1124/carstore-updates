@@ -232,6 +232,294 @@
       "version": "v9.5.37.3",
       "size": "约169MB",
       "updated": "2026-12-10"
+    },
+    {
+      "name": "哔哩哔哩云视听",
+      "desc": "B站大屏版，番剧、纪录片与UP主视频",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.xiaodianshi.tv.yst.png",
+      "info": "云视听TV版 · 下载陆续开放",
+      "url": "",
+      "intro": "哔哩哔哩官方大屏版（云视听小电视），为电视与车机大屏设计，横屏界面、遥控式操作。番剧、纪录片、知识区与UP主视频都能在大屏上看，停车休息时刷一刷很舒服。下载链接陆续开放，敬请期待。",
+      "features": [
+        "B站官方大屏版，横屏适配",
+        "番剧、纪录片资源丰富",
+        "UP主视频大屏观看",
+        "登录同步收藏与追番",
+        "停车休息娱乐首选"
+      ],
+      "category": "视频影音",
+      "resolution": "车机横屏大屏适配（TV版）",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "腾讯视频云视听极光",
+      "desc": "腾讯视频大屏版，热剧、电影、综艺",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.ktcp.video.png",
+      "info": "云视听TV版 · 下载陆续开放",
+      "url": "",
+      "intro": "腾讯视频官方大屏版（云视听极光），专为电视与车载大屏适配，横屏大字、操作简单。热播剧、电影、综艺、体育赛事齐全，会员权益与手机互通。下载链接陆续开放，敬请期待。",
+      "features": [
+        "腾讯视频官方大屏版",
+        "热剧、电影、综艺齐全",
+        "会员权益与手机互通",
+        "横屏大屏，操作简单",
+        "体育赛事直播"
+      ],
+      "category": "视频影音",
+      "resolution": "车机横屏大屏适配（TV版）",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "爱奇艺云视听奇异果",
+      "desc": "爱奇艺大屏版，海量影视综艺",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.gitvvideo.qiyi.png",
+      "info": "云视听TV版 · 下载陆续开放",
+      "url": "",
+      "intro": "爱奇艺官方大屏版（云视听奇异果），为电视与车机大屏设计。电视剧、电影、综艺、动漫资源丰富，登录后会员与观看记录同步。下载链接陆续开放，敬请期待。",
+      "features": [
+        "爱奇艺官方大屏版",
+        "影视综艺资源丰富",
+        "会员与记录云端同步",
+        "横屏大屏适配",
+        "动漫、少儿专区齐全"
+      ],
+      "category": "视频影音",
+      "resolution": "车机横屏大屏适配（TV版）",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "优酷云视听酷喵",
+      "desc": "优酷大屏版，剧集、电影、少儿",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.cibn.tv.png",
+      "info": "云视听TV版 · 下载陆续开放",
+      "url": "",
+      "intro": "优酷官方大屏版（云视听酷喵），适配电视与车载大屏。独播剧、电影、综艺与少儿内容齐全，会员权益与手机互通。下载链接陆续开放，敬请期待。",
+      "features": [
+        "优酷官方大屏版",
+        "独播剧与电影齐全",
+        "少儿内容专区",
+        "会员权益与手机互通",
+        "横屏大屏适配"
+      ],
+      "category": "视频影音",
+      "resolution": "车机横屏大屏适配（TV版）",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "芒果TV",
+      "desc": "湖南卫视综艺、热剧大屏看",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.hunantv.imgo.activity.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "芒果TV是湖南广电旗下视频平台，综艺与热播剧是强项。本条目为通用版，车机上可安装使用，横屏播放；界面为手机版布局，大屏适配程度一般。下载链接陆续开放，敬请期待。",
+      "features": [
+        "湖南卫视综艺独家",
+        "热播剧、真人秀齐全",
+        "会员权益与手机互通",
+        "横屏播放",
+        "停车休息看综艺"
+      ],
+      "category": "视频影音",
+      "resolution": "手机版布局 · 横屏可播，适配有限",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "抖音",
+      "desc": "短视频刷不停，停车休息看",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.ss.android.ugc.aweme.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "抖音通用版，短视频、直播与同城内容。本条目为手机版，在车机上可安装使用，但为竖屏布局、横屏适配有限，建议仅停车时使用，行车中请勿观看。下载链接陆续开放，敬请期待。",
+      "features": [
+        "短视频海量内容",
+        "直播与同城频道",
+        "登录同步关注与收藏",
+        "竖屏布局，适配有限",
+        "仅建议停车时使用"
+      ],
+      "category": "视频影音",
+      "resolution": "竖屏布局 · 横屏适配有限",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "蜻蜓FM",
+      "desc": "电台、相声、评书、有声节目",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/fm.qingting.qtradio.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "蜻蜓FM是老牌网络电台应用，全国广播电台、相声评书、脱口秀与有声节目齐全，长途开车听广播解闷。通用版车机可用。下载链接陆续开放，敬请期待。",
+      "features": [
+        "全国广播电台在线听",
+        "相声、评书、脱口秀",
+        "有声节目资源丰富",
+        "长途驾驶解闷",
+        "收听记录同步"
+      ],
+      "category": "音乐娱乐",
+      "resolution": "横竖屏通用 · 车机可用",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "番茄畅听",
+      "desc": "免费听书、听剧、听相声",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.xs.fm.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "番茄畅听是字节跳动旗下免费听书应用，小说听书、广播剧、相声评书资源多，多数内容免费。通用版车机可用，长途听书不无聊。下载链接陆续开放，敬请期待。",
+      "features": [
+        "小说听书免费畅听",
+        "广播剧、相声评书齐全",
+        "书架与进度同步",
+        "长途开车听书",
+        "界面简洁易操作"
+      ],
+      "category": "音乐娱乐",
+      "resolution": "横竖屏通用 · 车机可用",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "全民K歌",
+      "desc": "车内K歌，练歌、合唱、录歌",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.karaoke.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "腾讯全民K歌通用版，曲库丰富，可练歌、合唱、录制分享。车机上安装后连接车内音响，停车时全家K歌娱乐。下载链接陆续开放，敬请期待。",
+      "features": [
+        "海量K歌曲库",
+        "练歌、合唱、录歌",
+        "连接车内音响效果佳",
+        "作品分享到社交平台",
+        "停车娱乐首选"
+      ],
+      "category": "音乐娱乐",
+      "resolution": "手机版布局 · 车机可用，适配有限",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "腾讯地图车机版",
+      "desc": "腾讯导航，路况与微信位置互通",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.wecarnavi.png",
+      "info": "车机版 · 下载陆续开放",
+      "url": "",
+      "intro": "腾讯地图车机版为车载大屏设计的导航应用，横屏大字、实时路况，并可与微信位置共享互通，家人发来的位置直接导航。下载链接陆续开放，敬请期待。",
+      "features": [
+        "车机横屏大字导航",
+        "实时路况避堵",
+        "微信位置一键导航",
+        "电子眼与限行提醒",
+        "语音交互"
+      ],
+      "category": "导航地图",
+      "resolution": "车机横屏大屏适配",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "百度CarLife",
+      "desc": "手机连接车机，导航音乐投屏",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.baidu.carlife.png",
+      "info": "车载互联 · 下载陆续开放",
+      "url": "",
+      "intro": "百度CarLife是手机与车机的互联应用，手机连接车机后可在大屏上用百度地图导航、听音乐、接电话。需车机支持CarLife互联协议，不同车型支持情况不同。下载链接陆续开放，敬请期待。",
+      "features": [
+        "手机导航投到车机大屏",
+        "大屏听歌、接电话",
+        "语音控制更安全",
+        "需车机支持CarLife协议",
+        "支持情况因车型而异"
+      ],
+      "category": "导航地图",
+      "resolution": "车载互联 · 需车型支持",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "Via浏览器",
+      "desc": "小巧快速的浏览器，看网页查资料",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/mark.via.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "Via浏览器以小巧、快速、简洁著称，安装包小、启动快、无多余推送。车机上查资料、看网页、打开下载页都很方便。下载链接陆续开放，敬请期待。",
+      "features": [
+        "体积小巧，启动飞快",
+        "界面简洁无推送",
+        "支持夜间模式",
+        "车机查资料方便",
+        "占用资源少"
+      ],
+      "category": "实用工具",
+      "resolution": "横竖屏通用 · 车机可用",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "讯飞输入法",
+      "desc": "语音输入强，车机打字更方便",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.iflytek.inputmethod.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "科大讯飞输入法以语音识别见长，普通话与方言识别准确，车机上搜索地址、输入文字时用语音更方便安全。下载链接陆续开放，敬请期待。",
+      "features": [
+        "语音输入识别准确",
+        "支持方言识别",
+        "手写、拼音输入齐全",
+        "车机搜索更方便",
+        "词库云端同步"
+      ],
+      "category": "实用工具",
+      "resolution": "横竖屏通用 · 车机可用",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "墨迹天气",
+      "desc": "天气预报、降雨提醒、空气质量",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.moji.mjweather.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "墨迹天气提供逐小时天气预报、降雨提醒、空气质量与生活指数，出行前看一眼天气更安心。通用版车机可用。下载链接陆续开放，敬请期待。",
+      "features": [
+        "逐小时天气预报",
+        "降雨提前提醒",
+        "空气质量指数",
+        "出行生活指数",
+        "多城市天气切换"
+      ],
+      "category": "实用工具",
+      "resolution": "手机版布局 · 车机可用，适配有限",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "微信",
+      "desc": "聊天、语音、位置共享",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.mm.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "微信通用版，聊天、语音通话、位置共享。本条目为手机版，车机上可安装使用但为竖屏布局、横屏适配有限；行车中请勿操作手机应用，注意驾驶安全。下载链接陆续开放，敬请期待。",
+      "features": [
+        "聊天与语音通话",
+        "位置共享发到车机",
+        "朋友圈与小程序",
+        "竖屏布局，适配有限",
+        "行车中请勿操作"
+      ],
+      "category": "其他应用",
+      "resolution": "竖屏布局 · 横屏适配有限",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "QQ",
+      "desc": "聊天、文件传输、QQ音乐互通",
+      "icon": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.mobileqq.png",
+      "info": "通用版 · 下载陆续开放",
+      "url": "",
+      "intro": "QQ通用版，聊天、语音视频、文件传输。本条目为手机版，车机上可安装使用但横屏适配有限；行车中请勿操作，注意驾驶安全。下载链接陆续开放，敬请期待。",
+      "features": [
+        "聊天与语音视频",
+        "文件传输方便",
+        "与QQ音乐账号互通",
+        "横屏适配有限",
+        "行车中请勿操作"
+      ],
+      "category": "其他应用",
+      "resolution": "手机版布局 · 横屏适配有限",
+      "updated": "2026-12-11"
     }
   ],
   "blockedPackages": [
