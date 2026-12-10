@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/phone.apk", "notes": "修复下载被误拦的问题：存储权限明明已全部开启仍提示需要存储权限。现下载不再做存储权限门控（由 DownloadManager 写入下载文件夹），点下载/立即更新直接开始；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。", "versionCode": 9, "versionName": "1.1.7"}
+{"apkUrl": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/phone.apk", "notes": "新增高德地图车机版（官方 v9.5.0.600013）与高德地图飞屏魔改版（第三方魔改 v7.5.0.600082，飞屏待实测；与官方版同包名，二选一安装），均可一键下载；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。", "versionCode": 10, "versionName": "1.1.8"}
