@@ -77,6 +77,33 @@
     background: linear-gradient(90deg, #FFC93C, #FF7A18);
     box-shadow: 0 6px 16px rgba(255,122,24,.4);
   }
+  .shots-card { overflow: hidden; }
+  .shots-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .shots-head h2 { margin-bottom: 0; }
+  .shots-nav { display: flex; gap: 8px; }
+  .shots-nav button {
+    width: 38px; height: 38px; border-radius: 50%; border: 1px solid #485C9E;
+    background: rgba(21,30,72,.75); color: #fff; font-size: 22px; line-height: 1;
+    cursor: pointer; font-family: inherit;
+  }
+  .shots {
+    display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding: 18px 2px 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .shots::-webkit-scrollbar { display: none; }
+  .shot { flex: 0 0 min(78%, 330px); scroll-snap-align: center; text-align: center; }
+  .shot img {
+    display: block; width: 100%; aspect-ratio: 930 / 1930; object-fit: cover;
+    border-radius: 24px; border: 1px solid #485C9E;
+    box-shadow: 0 14px 30px rgba(0,0,0,.45); background: #10183C;
+  }
+  .shot figcaption { color: #C4D0F0; font-size: 15px; font-weight: 700; margin-top: 10px; }
+  .shots-dots { display: flex; justify-content: center; gap: 8px; padding-top: 8px; }
+  .shots-dots button {
+    width: 9px; height: 9px; padding: 0; border: 0; border-radius: 999px;
+    background: #485C9E; cursor: pointer; transition: all .25s ease;
+  }
+  .shots-dots button.active { width: 26px; background: linear-gradient(90deg,#FFC93C,#FF7A18); }
 </style>
 </head>
 <body>
@@ -88,6 +115,35 @@
 
   <a class="dl dl-car" id="dl-car" href="car.apk">下载车机版<small id="ver-car">装在车机上使用</small></a>
   <a class="dl dl-phone" id="dl-phone" href="phone.apk">下载手机版<small id="ver-phone">装在手机上，可发送应用到车机</small></a>
+
+  <div class="card shots-card">
+    <div class="shots-head">
+      <h2>软件截图</h2>
+      <div class="shots-nav">
+        <button id="shots-prev" type="button" aria-label="上一张截图">‹</button>
+        <button id="shots-next" type="button" aria-label="下一张截图">›</button>
+      </div>
+    </div>
+    <div class="shots" id="shots">
+      <figure class="shot">
+        <img src="screenshots/phone/store.jpg" alt="智车管家手机版商店清单截图" loading="lazy">
+        <figcaption>商店清单</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screenshots/phone/detail.jpg" alt="智车管家手机版应用详情截图" loading="lazy">
+        <figcaption>应用详情</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screenshots/phone/custom.jpg" alt="智车管家手机版自定义下载截图" loading="lazy">
+        <figcaption>自定义下载</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screenshots/phone/send.jpg" alt="智车管家手机版手机发车机截图" loading="lazy">
+        <figcaption>手机发车机</figcaption>
+      </figure>
+    </div>
+    <div class="shots-dots" id="shots-dots" aria-label="截图切换"></div>
+  </div>
 
   <div class="card">
     <div class="feature"><div class="dot" style="background:linear-gradient(135deg,#FFC93C,#FF7A18)"></div>
@@ -204,6 +260,63 @@
       document.body.removeChild(ta);
     }
   });
+</script>
+<script>
+  (function () {
+    var track = document.getElementById("shots");
+    var dotsBox = document.getElementById("shots-dots");
+    if (!track || !dotsBox) return;
+    var slides = track.querySelectorAll(".shot");
+    var index = 0, timer = null, pausedUntil = 0;
+    function go(next, smooth) {
+      index = (next + slides.length) % slides.length;
+      var left = slides[index].offsetLeft - (track.clientWidth - slides[index].clientWidth) / 2;
+      track.scrollTo({ left: left, behavior: smooth === false ? "auto" : "smooth" });
+      var dots = dotsBox.querySelectorAll("button");
+      for (var i = 0; i < dots.length; i++) dots[i].className = i === index ? "active" : "";
+    }
+    for (var i = 0; i < slides.length; i++) {
+      var dot = document.createElement("button");
+      dot.type = "button";
+      dot.setAttribute("aria-label", "查看第" + (i + 1) + "张截图");
+      (function (n) {
+        dot.addEventListener("click", function () {
+          pausedUntil = Date.now() + 8000;
+          go(n);
+        });
+      })(i);
+      dotsBox.appendChild(dot);
+    }
+    document.getElementById("shots-prev").addEventListener("click", function () {
+      pausedUntil = Date.now() + 8000;
+      go(index - 1);
+    });
+    document.getElementById("shots-next").addEventListener("click", function () {
+      pausedUntil = Date.now() + 8000;
+      go(index + 1);
+    });
+    track.addEventListener("touchstart", function () {
+      pausedUntil = Date.now() + 8000;
+    }, { passive: true });
+    track.addEventListener("scroll", function () {
+      var center = track.scrollLeft + track.clientWidth / 2;
+      var best = 0, bestDist = Infinity;
+      for (var j = 0; j < slides.length; j++) {
+        var slideCenter = slides[j].offsetLeft + slides[j].clientWidth / 2;
+        var dist = Math.abs(slideCenter - center);
+        if (dist < bestDist) { bestDist = dist; best = j; }
+      }
+      if (best !== index) {
+        index = best;
+        var dots = dotsBox.querySelectorAll("button");
+        for (var k = 0; k < dots.length; k++) dots[k].className = k === index ? "active" : "";
+      }
+    }, { passive: true });
+    timer = setInterval(function () {
+      if (!document.hidden && Date.now() >= pausedUntil) go(index + 1);
+    }, 3500);
+    go(0, false);
+  })();
 </script>
 </body>
 </html>
