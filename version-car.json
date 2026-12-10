@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/car.apk", "notes": "修复标题栏版本号写死、显示旧版本的问题，现读取真实版本号；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。", "versionCode": 7, "versionName": "1.1.5"}
+{"apkUrl": "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/car.apk", "notes": "修复检查更新可能读到 CDN 缓存旧版本、误报已是最新版本的问题，现每次检查与下载都绕过缓存；清单带应用图标；QQ音乐/酷我车机版、汽水、网易云、喜马拉雅可一键下载。", "versionCode": 8, "versionName": "1.1.6"}
