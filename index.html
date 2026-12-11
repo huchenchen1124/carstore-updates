@@ -46,6 +46,13 @@
   .dl small { display: block; font-size: 13px; font-weight: 400; opacity: .9; margin-top: 3px; }
   .dl-car { background: linear-gradient(90deg, #FFC93C, #FF7A18); box-shadow: 0 10px 24px rgba(255,122,24,.35); }
   .dl-phone { background: linear-gradient(90deg, #2EE6A8, #0EA5B7); box-shadow: 0 10px 24px rgba(20,184,166,.30); }
+  .dl-count {
+    display: none; text-align: center; margin: 2px auto 20px; width: fit-content;
+    padding: 8px 22px; border-radius: 999px; font-size: 15px; color: #C4D0F0;
+    background: rgba(34,48,99,.65); border: 1px solid #485C9E;
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+  }
+  .dl-count b { color: #FFC93C; font-size: 19px; font-weight: 800; }
   .steps { color: #C4D0F0; font-size: 15px; line-height: 1.9; padding-left: 20px; }
   .note { color: #92A3D6; font-size: 13px; text-align: center; line-height: 1.7; margin-top: 22px; }
   .contact-qq { font-size: 26px; font-weight: 800; letter-spacing: 1px; margin: 4px 0 14px; }
@@ -117,6 +124,7 @@
 
   <a class="dl dl-car" id="dl-car" href="car.apk">下载车机版<small id="ver-car">装在车机上使用</small></a>
   <a class="dl dl-phone" id="dl-phone" href="phone.apk">下载手机版<small id="ver-phone">装在手机上，可发送应用到车机</small></a>
+  <p class="dl-count" id="dl-count">已有 <b id="dl-count-num">0</b> 人下载</p>
 
   <div class="card shots-card">
     <div class="shots-head">
@@ -271,6 +279,34 @@
   }
   wire("version-car.json", "dl-car", "ver-car", "装在车机上使用");
   wire("version-phone.json", "dl-phone", "ver-phone", "装在手机上，可发送应用到车机");
+
+  // Real download counter: sum GitHub Release download_count over the
+  // versioned car-*.apk / phone-*.apk assets only (catalog app APKs such as
+  // gaode/kugou are excluded). No baseline, no inflation; stays hidden if
+  // the fetch fails or is rate-limited.
+  fetch("https://api.github.com/repos/" + REPO + "/releases/tags/apps-v1",
+        { headers: { "Accept": "application/vnd.github+json" } })
+    .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (rel) {
+      var total = 0;
+      (rel.assets || []).forEach(function (a) {
+        if (/^(car|phone)-.+\.apk$/.test(a.name)) total += (a.download_count || 0);
+      });
+      if (!total) return;
+      var box = document.getElementById("dl-count");
+      var num = document.getElementById("dl-count-num");
+      box.style.display = "block";
+      var start = null, dur = 1200;
+      function step(ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        num.textContent = Math.round(total * eased).toLocaleString("zh-CN");
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    })
+    .catch(function () { /* counter stays hidden */ });
 </script>
 <script>
   document.getElementById("copy-qq").addEventListener("click", function () {
