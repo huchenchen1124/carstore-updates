@@ -95,6 +95,33 @@
    "updated": "2026-12-10"
   },
   {
+   "desc": "第三方魔改：仪表多屏投屏待实测；与官方版同包名，二选一，切换需先卸载",
+   "icon": "icons/com.autonavi.amapauto.feiping.png",
+   "info": "第三方魔改 · v9.5.0.600013 多屏v6 · 约159MB",
+   "name": "高德地图多屏魔改版",
+   "url": "https://ghfast.top/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/gaode-multi-v6.apk",
+   "intro": "社区第三方魔改的高德车机版（非官方），基于 9.5 版多屏修改，带仪表多屏投屏代码。仪表投屏未经实测确认，不同车型效果不同，车机需把仪表识别为第二块屏才可能生效，装前请知悉。与官方版同包名，二选一安装，切换需先卸载官方版。",
+   "features": [
+    "第三方魔改，非官方出品",
+    "仪表多屏投屏代码",
+    "飞屏待实测，效果因车而异",
+    "64位版本，车机大屏适配",
+    "与官方版同包名，二选一安装",
+    "切换需先卸载官方版"
+   ],
+   "screenshots": [
+    "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/1.jpg",
+    "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/2.jpg",
+    "https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/3.jpg"
+   ],
+   "category": "导航地图",
+   "minAndroid": "Android 5.0+（64位）",
+   "resolution": "车机横屏大屏适配",
+   "version": "v9.5.0.600013",
+   "size": "约159MB",
+   "updated": "2026-12-15"
+  },
+  {
    "desc": "在线音乐，歌单同步，适合车内听歌",
    "icon": "icons/com.luna.music.png",
    "info": "手机版 · v22.0.0 · 约125MB",
