@@ -1,1 +1,1 @@
-{"versionCode": 3, "versionName": "1.2", "notes": "【新增】自动检查更新：启动自动检查，登录页和文件页可手动检查更新，下载校验后安装", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/musecloud.apk", "size": 111425, "md5": "f95c18110b1ce5cd8acca940cbdae31d", "forceUpdate": false}
+{"versionCode": 4, "versionName": "1.3", "notes": "【修复】登录页输入框提示文字看不见：提示和输入文字改深色，服务器/用户名/应用密码加标签", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/musecloud.apk", "size": 111425, "md5": "67c63b3272db7ce1ea524f924e11584a", "forceUpdate": false}
