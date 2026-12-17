@@ -1,1 +1,1 @@
-{"versionCode": 31, "versionName": "1.30", "notes": "Magic 1.30 修订阅同步127.0.0.1：DoH直连绕fake-ip/私有DNS，内核DoH IP直连，开屏无闪", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27403064, "md5": "6c5e793f30cc10d2d5efa8c9e4140c21", "forceUpdate": false}
+{"versionCode": 32, "versionName": "1.31", "notes": "Magic 1.31 深查连接：端口避开FlClash、TUN阻塞fd、节点域名fake-ip白名单、Reality字段补全、15秒超时自动关VPN、人话报错+断开重试、一键诊断", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27407160, "md5": "29a3aa87e4dcbce6f5a5b0fde06a921e", "forceUpdate": false}
