@@ -1,1 +1,1 @@
-{"versionCode": 30, "versionName": "1.29", "notes": "Magic 1.29 修连接后没网：TUN网关与内核fake-ip段对齐198.18.0.1、MTU9000、DNS劫持补TCP", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27398968, "md5": "defdd5b0439f8e3ffa2b5d1b8d6846b6", "forceUpdate": false}
+{"versionCode": 31, "versionName": "1.30", "notes": "Magic 1.30 修订阅同步127.0.0.1：DoH直连绕fake-ip/私有DNS，内核DoH IP直连，开屏无闪", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27403064, "md5": "6c5e793f30cc10d2d5efa8c9e4140c21", "forceUpdate": false}
