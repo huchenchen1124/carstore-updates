@@ -1,1 +1,1 @@
-{"versionCode": 43, "versionName": "1.42", "notes": "Magic 1.42 彻底修复保活断网：断网自动恢复、自动换节点、重建通道", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27509883, "md5": "36b5678a5dd00b0e10de24301297b483", "forceUpdate": false}
+{"versionCode": 44, "versionName": "1.43", "notes": "Magic 1.43 修复已连接还弹连接失败：自检等节点加载、恢复成功自动取消弹窗", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27509883, "md5": "fc9ddec44ad2af2894c10687b3c7172f", "forceUpdate": false}
