@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Magic 官网</title>
-<meta name="description" content="Magic 安卓客户端：立体玻璃界面、四套主题、智能分流、节点延迟测速、自动更新。">
+<meta name="description" content="Magic 安卓客户端：连上节点即可畅用 Telegram 电报、GPT、Grok、Gemini、Claude、Muse、谷歌。一键连接、选最快节点、智能分流国内不绕路、四主题玻璃界面、免费下载自动更新。">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 button,a{-webkit-tap-highlight-color:transparent;outline:none;-webkit-user-select:none;user-select:none}
@@ -58,6 +58,9 @@ h2{text-align:center;font-size:clamp(28px,5vw,40px);margin-top:72px;letter-spaci
 .num{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;background:linear-gradient(135deg,var(--a),var(--b))}
 .step p{color:var(--sub);line-height:1.6}
 .step b{color:var(--ink)}
+.apps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:30px auto 0;max-width:760px}
+.app{background:var(--card);border:1px solid var(--line);backdrop-filter:blur(18px);border-radius:999px;padding:11px 22px;font-size:16px;font-weight:600;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 30px rgba(60,70,160,.14)}
+.appnote{margin-top:16px;font-size:14px;color:var(--sub)}
 footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-height:1.9}
 </style>
 </head>
@@ -68,8 +71,12 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 
 <section class="hero">
 <h1>Magic <span>官网</span></h1>
-<p class="tag">清透 · 轻盈 · 智能分流。立体玻璃界面，四套主题随心换。国内直连，国外走节点；节点延迟一键测速，选最快的再连。</p>
-<a class="dl" href="magic.apk" download>下载 Magic 安卓版</a>
+<p class="tag">连上节点，世界打开。<br>Telegram 电报、GPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。</p>
+<div class="apps">
+<span class="app">✈️ Telegram 电报</span><span class="app">🤖 GPT</span><span class="app">🚀 Grok</span><span class="app">✨ Gemini</span><span class="app">🧠 Claude</span><span class="app">🪄 Muse</span><span class="app">🔍 谷歌</span>
+</div>
+<p class="appnote">一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。</p>
+<a class="dl" href="magic.apk" download>免费下载 Magic 安卓版</a>
 <div class="dlnote" id="dlnote">安卓 arm64 · 免费下载 · 应用内自动更新</div>
 
 <div class="themes" id="themes"></div>
@@ -79,7 +86,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="grid">
 <div class="card"><div class="ic">🧊</div><h3>立体玻璃</h3><p>柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。</p></div>
 <div class="card"><div class="ic">🎨</div><h3>四套主题</h3><p>冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。</p></div>
-<div class="card"><div class="ic">🧭</div><h3>智能分流</h3><p>国内直连、国外走节点，也可全局或直连。连上后地区中文显示，一目了然。</p></div>
+<div class="card"><div class="ic">🧭</div><h3>智能分流</h3><p>国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。</p></div>
 <div class="card"><div class="ic">⚡</div><h3>真实测速</h3><p>不用先连接，一键测每个节点真实延迟，自动标出最低的，选好再连不踩坑。</p></div>
 <div class="card"><div class="ic">🔗</div><h3>订阅导入</h3><p>粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。</p></div>
 <div class="card"><div class="ic">🔄</div><h3>自动更新</h3><p>启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。</p></div>
@@ -92,7 +99,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="step"><div class="num">3</div><p><b>测速连接</b> — 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。</p></div>
 </div>
 
-<footer>Magic · 清透 · 轻盈 · 智能分流<br><span id="footver"></span></footer>
+<footer>Magic · 清透 · 轻盈 · 智能分流<br>实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。<br><span id="footver"></span></footer>
 </div>
 
 <script>
