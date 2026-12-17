@@ -53,9 +53,10 @@ display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink);transit
 .theme:focus,.theme:focus-visible{outline:none}
 .theme.on{box-shadow:0 0 0 2px var(--a)}
 .dot{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 2px 5px rgba(255,255,255,.7),0 6px 14px rgba(0,0,0,.18)}
-.shot{margin:34px auto 0;max-width:880px;border-radius:32px;padding:14px;background:var(--card);border:1px solid var(--line);
+.shot{margin:34px auto 0;max-width:440px;border-radius:32px;padding:14px;background:var(--card);border:1px solid var(--line);
 backdrop-filter:blur(24px);box-shadow:0 30px 70px rgba(60,70,160,.22)}
-.shot img{width:100%;max-width:100%;height:auto;display:block;border-radius:22px}
+.shot img{width:100%;max-width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top center;display:block;border-radius:22px;transition:opacity .25s}
+.shotcap{margin-top:12px;font-size:15px;font-weight:700;color:var(--sub)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:18px;margin-top:54px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;backdrop-filter:blur(22px);
 box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 22px 48px rgba(60,70,160,.16)}
@@ -69,9 +70,7 @@ h2{text-align:center;font-size:clamp(28px,5vw,40px);margin-top:72px;letter-spaci
 .step p{color:var(--sub);line-height:1.6}
 .step b{color:var(--ink)}
 .apps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:30px auto 0;max-width:760px}
-.app{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(18px);border-radius:999px;padding:8px 20px 8px 9px;font-size:16px;font-weight:600;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 30px rgba(60,70,160,.14)}
-.appicon{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:0 0 32px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 14px rgba(0,0,0,.18)}
-.appicon svg{width:19px;height:19px;display:block}
+.app{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(18px);border-radius:999px;padding:10px 22px;font-size:16px;font-weight:600;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 30px rgba(60,70,160,.14)}
 .appnote{margin-top:16px;font-size:14px;color:var(--sub)}
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:18px;margin-top:34px;align-items:stretch}
 .plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 24px;backdrop-filter:blur(22px);
@@ -82,8 +81,9 @@ font-size:12px;font-weight:700;padding:5px 16px;border-radius:999px;white-space:
 .plan h3{font-size:21px;letter-spacing:-.3px}
 .plan .traffic{margin-top:6px;font-size:15px;color:var(--sub);font-weight:600}
 .plan .price{margin-top:18px;font-size:15px;color:var(--sub);line-height:2}
-.plan .price b{font-size:30px;color:var(--ink);letter-spacing:-1px}
+.plan .price b{font-size:clamp(20px,5vw,30px);white-space:nowrap;color:var(--ink);letter-spacing:-1px}
 .plan .price .per{font-size:14px}
+.plan .diff{margin-top:12px;font-size:13px;line-height:1.6;color:var(--sub)}
 .plan ul{list-style:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:14px;line-height:2}
 .plan ul li::before{content:"✓ ";color:var(--a);font-weight:800}
 .plannote{text-align:center;margin-top:20px;font-size:14px;color:var(--sub)}
@@ -117,34 +117,35 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <h1>Magic <span>官网</span></h1>
 <p class="tag">连上节点，世界打开。<br>Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。</p>
 <div class="apps">
-<span class="app"><span class="appicon" style="background:linear-gradient(135deg,#37AEE2,#1E96C8)"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.6 18.8 19.3c-.2 1-.9 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1.1.5l.4-5.1L18 6.2c.4-.4-.1-.6-.6-.2L6.2 13.1 1.4 11.6c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.8Z"/></svg></span>Telegram 电报</span><span class="app"><span class="appicon" style="background:#10A37F"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4Z"/><path d="M12 2.8v9.2m8-4.6L12 12m8 4.6L12 12m0 9.2V12m-8 4.6L12 12M4 7.4 12 12"/></svg></span>ChatGPT</span><span class="app"><span class="appicon" style="background:#111"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M4 4l7 8-7 8M20 4l-4.5 5.2M20 20l-7-8"/></svg></span>Grok</span><span class="app"><span class="appicon" style="background:linear-gradient(135deg,#4285F4,#9B72CB,#D96570)"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2c.7 5.8 3.5 8.6 9.3 9.3-5.8.7-8.6 3.5-9.3 9.3-.7-5.8-3.5-8.6-9.3-9.3C8.5 10.6 11.3 7.8 12 2Z"/></svg></span>Gemini</span><span class="app"><span class="appicon" style="background:#D97757"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M7 4.5l10 15M17 4.5l-10 15"/></svg></span>Claude</span><span class="app"><span class="appicon" style="background:linear-gradient(135deg,#8B7CF6,#5B7CF0);color:#fff;font-weight:800;font-size:17px">M</span>Muse</span><span class="app"><span class="appicon" style="background:#fff"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.4a4.6 4.6 0 0 1-2 3v2.6h3.2c1.9-1.8 3-4.4 3-7.5Z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.6c-.9.6-2 1-3.4 1a6 6 0 0 1-5.7-4.1H3v2.7A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.3 13.9a6 6 0 0 1 0-3.8V7.4H3a10 10 0 0 0 0 9.2l3.3-2.7Z"/><path fill="#EA4335" d="M12 6c1.5 0 2.9.5 3.9 1.5l2.9-2.9A10 10 0 0 0 3 7.4l3.3 2.7C7.1 7.7 9.4 6 12 6Z"/></svg></span>谷歌</span>
+<span class="app">Telegram 电报</span><span class="app">ChatGPT</span><span class="app">Grok</span><span class="app">Gemini</span><span class="app">Claude</span><span class="app">Muse</span><span class="app">谷歌</span>
 </div>
 <p class="appnote">一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。</p>
 <a class="dl" href="magic.apk" download>免费下载 Magic 安卓版</a>
 <div class="dlnote" id="dlnote">安卓 arm64 · 免费下载 · 应用内自动更新</div>
 
 <div class="themes" id="themes"></div>
-<div class="shot"><img src="magic-themes.png" alt="Magic 四套主题预览"></div>
+<div class="shot"><img id="themeShot" src="magic-theme-ice.jpg" alt="Magic Ice Blue theme screenshot"><div class="shotcap" id="shotCap">冰蓝青</div></div>
 </section>
 
 <h2>套餐价格</h2>
 <div class="plans">
 <div class="plan"><h3>轻量版</h3><div class="traffic">128 GB / 月</div>
-<div class="price"><b>¥39</b> <span class="per">/ 年付</span><br><b>¥59</b> <span class="per">/ 两年付</span></div>
+<div class="price"><b class="priceval" data-cny="39">¥39</b> <span class="per">/ 年付</span><br><b class="priceval" data-cny="59">¥59</b> <span class="per">/ 两年付</span></div>
 <ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
 <div class="plan"><h3>标准版</h3><div class="traffic">512 GB / 月</div>
-<div class="price"><b>¥29</b> <span class="per">/ 季付</span><br><b>¥69</b> <span class="per">/ 年付</span></div>
+<div class="price"><b class="priceval" data-cny="29">¥29</b> <span class="per">/ 季付</span><br><b class="priceval" data-cny="69">¥69</b> <span class="per">/ 年付</span></div>
 <ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
-<div class="plan hot"><div class="badge">推荐</div><h3>高级版</h3><div class="traffic">1 TB / 月</div>
-<div class="price"><b>¥19</b> <span class="per">/ 月付</span><br><b>¥119</b> <span class="per">/ 年付</span></div>
+<div class="plan hot"><div class="badge">年付推荐</div><h3>高级版</h3><div class="traffic">1024 GB / 月</div>
+<div class="price"><b class="priceval" data-cny="19">¥19</b> <span class="per">/ 月付</span><br><b class="priceval" data-cny="119">¥119</b> <span class="per">/ 年付</span></div>
+<p class="diff">年付折合每月约 ¥9.9，比自选月付更划算，适合长期用。</p>
 <ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
 <div class="plan"><h3>自选版</h3><div class="traffic" id="customTraffic">1024 GB / 月</div>
-<div class="price"><b id="customPrice">¥15</b> <span class="per">/ 月付</span></div>
+<div class="price"><b id="customPrice" class="priceval" data-cny="15">¥15</b> <span class="per">/ 月付</span></div>
 <div class="sliderwrap"><input type="range" id="customRange" min="1024" max="10240" step="512" value="1024" aria-label="自选流量">
-<div class="sliderends"><span>1024 GB</span><span>10240 GB</span></div></div>
+<div class="sliderends"><span>1024 GB</span><span>10240 GB</span></div></div><p class="diff">只按月付，流量随滑块增减：每加 512 GB，月价加 ¥5。适合需要超过 1024 GB 或想灵活加量的人。</p>
 <ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
 </div>
-<p class="plannote">所有套餐均解锁流媒体与 AI、不限速、不限设备。</p>
+<p class="plannote">所有套餐均解锁流媒体与 AI、不限速、不限设备。高级版与自选版同为 1024 GB 起：高级年付更便宜，自选只月付、加量灵活。</p>
 
 <div class="grid">
 <div class="card"><div class="ic">🧊</div><h3>立体玻璃</h3><p>柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。</p></div>
@@ -169,15 +170,27 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="hint" id="qqHint">点一下复制 QQ 号</div>
 </div>
 
-<footer>Magic · 清透 · 轻盈 · 智能分流<br>实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。<br><span id="footver"></span></footer>
+<footer>Magic · 清透 · 轻盈 · 智能分流<br>实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。<br>本页提及的 Telegram、ChatGPT、Grok、Gemini、Claude、Google 等名称均为其各自权利人的商标，与 Magic 无隶属或背书关系。<br><span id="footver"></span></footer>
 </div>
 
 <script>
 var THEMES=[
-{name:"冰蓝青",a:"#4F8CFF",b:"#22D3EE",s:["#9CC9FF","#A7F3D0","#FFE2CC","#D8C8FF"],dark:false},
-{name:"薄荷绿",a:"#059669",b:"#0284C7",s:["#A7F3D0","#BAE6FD","#FBCFE8","#FEF3C7"],dark:false},
-{name:"日落橙粉",a:"#F2845C",b:"#E0568A",s:["#FFC3A0","#FFB3D1","#FFE5D0","#D9C2FF"],dark:false},
-{name:"深空黑紫",a:"#8B5CF6",b:"#3B82F6",s:["#3B82F6","#06B6D4","#D946EF","#8B5CF6"],dark:true}];
+{name:"冰蓝青",img:"magic-theme-ice.jpg",a:"#4F8CFF",b:"#22D3EE",s:["#9CC9FF","#A7F3D0","#FFE2CC","#D8C8FF"],dark:false},
+{name:"薄荷绿",img:"magic-theme-mint.jpg",a:"#059669",b:"#0284C7",s:["#A7F3D0","#BAE6FD","#FBCFE8","#FEF3C7"],dark:false},
+{name:"日落橙粉",img:"magic-theme-sunset.jpg",a:"#F2845C",b:"#E0568A",s:["#FFC3A0","#FFB3D1","#FFE5D0","#D9C2FF"],dark:false},
+{name:"深空黑紫",img:"magic-theme-deep.jpg",a:"#8B5CF6",b:"#3B82F6",s:["#3B82F6","#06B6D4","#D946EF","#8B5CF6"],dark:true}];
+window.__themeIdx=0;
+var SHOTNAMES={zh:["冰蓝青","薄荷绿","日落橙粉","深空黑紫"],en:["Ice Blue","Mint Green","Sunset","Deep Space"],ja:["アイスブルー","ミントグリーン","サンセット","ディープスペース"],ko:["아이스 블루","민트 그린","선셋","딥 스페이스"]};
+function updShot(){
+  var t=THEMES[window.__themeIdx||0],img=document.getElementById("themeShot");
+  if(img&&img.getAttribute("src")!==t.img){img.style.opacity="0";img.onload=function(){img.style.opacity="1"};img.src=t.img;}
+  var lg=localStorage.getItem("magic_lang_v2")||"en";
+  var cap=document.getElementById("shotCap");
+  if(cap)cap.textContent=(SHOTNAMES[lg]||SHOTNAMES.en)[window.__themeIdx||0];
+  if(img)img.alt="Magic "+(SHOTNAMES.en[window.__themeIdx||0])+" theme screenshot";
+}
+window.updShot=updShot;
+THEMES.forEach(function(t){var im=new Image();im.src=t.img;});
 var box=document.getElementById("themes");
 THEMES.forEach(function(t,i){
   var el=document.createElement("button");el.className="theme"+(i===0?" on":"");
@@ -189,14 +202,27 @@ THEMES.forEach(function(t,i){
     r.setProperty("--a",t.a);r.setProperty("--b",t.b);
     t.s.forEach(function(c,j){r.setProperty("--s"+(j+1),c)});
     document.body.classList.toggle("dark",t.dark);
+    window.__themeIdx=i;updShot();
   };
   box.appendChild(el);
 });
 var cr=document.getElementById("customRange");
+function fmtPrice(cny){
+  var lg=localStorage.getItem("magic_lang_v2")||"en";
+  if(lg==="zh")return "¥"+cny;
+  return "CNY "+cny+" (≈US$"+(cny/7.2).toFixed(1)+")";
+}
+window.renderPrices=function(){
+  document.querySelectorAll(".priceval").forEach(function(el){
+    if(el.id!=="customPrice")el.textContent=fmtPrice(+el.dataset.cny);
+  });
+};
 function updCustom(){
   var gb=+cr.value;
   var _lg=localStorage.getItem("magic_lang_v2")||"en";var _per={zh:" / 月",en:" / month",ja:" / 月",ko:" / 월"}[_lg]||" / 月";document.getElementById("customTraffic").textContent=gb+" GB"+_per;
-  document.getElementById("customPrice").textContent="¥"+(Math.round(gb*0.01)+5);
+  var price=Math.round(gb*0.01)+5;
+  var cp=document.getElementById("customPrice");cp.dataset.cny=price;cp.textContent=fmtPrice(price);
+  if(window.renderPrices)window.renderPrices();
 }
 cr.addEventListener("input",updCustom);updCustom();
 fetch("version-magic.json?t="+Date.now()).then(function(r){return r.json()}).then(function(m){
@@ -239,12 +265,15 @@ en:{
 "免费下载 Magic 安卓版":"Download Magic for Android — Free",
 "安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · Free download · In-app auto-update",
 "冰蓝青":"Ice Blue","薄荷绿":"Mint Green","日落橙粉":"Sunset","深空黑紫":"Deep Space",
-"套餐价格":"Pricing","轻量版":"Lite","标准版":"Standard","高级版":"Premium","自选版":"Custom","推荐":"Recommended",
-"128 GB / 月":"128 GB / month","512 GB / 月":"512 GB / month","1 TB / 月":"1 TB / month","1024 GB / 月":"1024 GB / month",
+"套餐价格":"Pricing","轻量版":"Lite","标准版":"Standard","高级版":"Premium","自选版":"Custom","年付推荐":"Best annual value",
+"128 GB / 月":"128 GB / month","512 GB / 月":"512 GB / month","1024 GB / 月":"1024 GB / month",
 "/ 年付":"/ year","/ 两年付":"/ 2 years","/ 季付":"/ quarter","/ 月付":"/ month",
 "节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等":"Node regions: USA / Malaysia / Singapore / Japan / Korea / Netherlands / UK / Hong Kong and more",
 "解锁流媒体与 AI":"Unlock streaming & AI","不限速":"No speed limit","不限设备":"Unlimited devices",
-"所有套餐均解锁流媒体与 AI、不限速、不限设备。":"All plans unlock streaming & AI, with no speed limit and unlimited devices.",
+"所有套餐均解锁流媒体与 AI、不限速、不限设备。高级版与自选版同为 1024 GB 起：高级年付更便宜，自选只月付、加量灵活。":"All plans unlock streaming & AI, with no speed limit and unlimited devices. Premium and Custom both start at 1024 GB: Premium annual is cheaper; Custom is monthly-only with flexible top-ups.",
+"年付折合每月约 ¥9.9，比自选月付更划算，适合长期用。":"Annual works out to about CNY 9.9/month — cheaper than Custom monthly, best for long-term use.",
+"只按月付，流量随滑块增减：每加 512 GB，月价加 ¥5。适合需要超过 1024 GB 或想灵活加量的人。":"Monthly only. Drag the slider: every extra 512 GB adds CNY 5/month. For anyone needing over 1024 GB or flexible top-ups.",
+"本页提及的 Telegram、ChatGPT、Grok、Gemini、Claude、Google 等名称均为其各自权利人的商标，与 Magic 无隶属或背书关系。":"Telegram, ChatGPT, Grok, Gemini, Claude, Google and other names mentioned on this page are trademarks of their respective owners. Magic is not affiliated with or endorsed by them.",
 "立体玻璃":"Glass Design","柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。":"Soft light field, clear glass cards, concentric corners and droplet capsule animations at a smooth 120fps.",
 "四套主题":"Four Themes","冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。":"Ice Blue, Mint Green, Sunset and Deep Space — switch in one tap, remembered, or follow your system.",
 "智能分流":"Smart Routing","国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。":"Domestic traffic goes direct, overseas traffic uses a node. Global and direct modes are also available, with regions shown clearly.",
@@ -269,12 +298,15 @@ ja:{
 "免费下载 Magic 安卓版":"Magic Android版を無料ダウンロード",
 "安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · 無料ダウンロード · アプリ内自動更新",
 "冰蓝青":"アイスブルー","薄荷绿":"ミントグリーン","日落橙粉":"サンセット","深空黑紫":"ディープスペース",
-"套餐价格":"料金プラン","轻量版":"ライト","标准版":"スタンダード","高级版":"プレミアム","自选版":"カスタム","推荐":"おすすめ",
-"128 GB / 月":"128 GB / 月","512 GB / 月":"512 GB / 月","1 TB / 月":"1 TB / 月","1024 GB / 月":"1024 GB / 月",
+"套餐价格":"料金プラン","轻量版":"ライト","标准版":"スタンダード","高级版":"プレミアム","自选版":"カスタム","年付推荐":"年払いがおすすめ",
+"128 GB / 月":"128 GB / 月","512 GB / 月":"512 GB / 月","1024 GB / 月":"1024 GB / 月",
 "/ 年付":"/ 年払い","/ 两年付":"/ 2年払い","/ 季付":"/ 四半期","/ 月付":"/ 月払い",
 "节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等":"ノード地域：アメリカ / マレーシア / シンガポール / 日本 / 韓国 / オランダ / イギリス / 香港など",
 "解锁流媒体与 AI":"ストリーミング＆AI対応","不限速":"速度制限なし","不限设备":"端末数無制限",
-"所有套餐均解锁流媒体与 AI、不限速、不限设备。":"全プラン、ストリーミング＆AI対応・速度制限なし・端末数無制限。",
+"所有套餐均解锁流媒体与 AI、不限速、不限设备。高级版与自选版同为 1024 GB 起：高级年付更便宜，自选只月付、加量灵活。":"全プラン、ストリーミング＆AI対応・速度制限なし・端末数無制限。プレミアムとカスタムはどちらも1024 GBから：プレミアム年払いが安く、カスタムは月払いのみで柔軟に増量できます。",
+"年付折合每月约 ¥9.9，比自选月付更划算，适合长期用。":"年払いは月あたり約CNY 9.9。カスタム月払いよりお得で、長期利用におすすめです。",
+"只按月付，流量随滑块增减：每加 512 GB，月价加 ¥5。适合需要超过 1024 GB 或想灵活加量的人。":"月払いのみ。スライダーで調整でき、512 GB増えるごとに月額CNY 5追加。1024 GB超や柔軟な増量が必要な方に。",
+"本页提及的 Telegram、ChatGPT、Grok、Gemini、Claude、Google 等名称均为其各自权利人的商标，与 Magic 无隶属或背书关系。":"本ページに記載のTelegram、ChatGPT、Grok、Gemini、Claude、Google等の名称は各権利者の商標です。Magicは提携・推奨関係にありません。",
 "立体玻璃":"立体ガラス","柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。":"柔らかな光のフィールドに透明感のあるガラスカード。同心円の角丸と水滴カプセルアニメーション、120fpsで滑らか。",
 "四套主题":"4つのテーマ","冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。":"アイスブルー、ミントグリーン、サンセット、ディープスペース。ワンタップ切替・選択を記憶・システム追従も可能。",
 "智能分流":"スマート振り分け","国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。":"国内は直接接続、海外はノード経由。グローバル／直接モードも選べ、地域も分かりやすく表示。",
@@ -299,12 +331,15 @@ ko:{
 "免费下载 Magic 安卓版":"Magic 안드로이드 무료 다운로드",
 "安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · 무료 다운로드 · 앱 내 자동 업데이트",
 "冰蓝青":"아이스 블루","薄荷绿":"민트 그린","日落橙粉":"선셋","深空黑紫":"딥 스페이스",
-"套餐价格":"요금제","轻量版":"라이트","标准版":"스탠다드","高级版":"프리미엄","自选版":"커스텀","推荐":"추천",
-"128 GB / 月":"128 GB / 월","512 GB / 月":"512 GB / 월","1 TB / 月":"1 TB / 월","1024 GB / 月":"1024 GB / 월",
+"套餐价格":"요금제","轻量版":"라이트","标准版":"스탠다드","高级版":"프리미엄","自选版":"커스텀","年付推荐":"연간 추천",
+"128 GB / 月":"128 GB / 월","512 GB / 月":"512 GB / 월","1024 GB / 月":"1024 GB / 월",
 "/ 年付":"/ 연간","/ 两年付":"/ 2년","/ 季付":"/ 분기","/ 月付":"/ 월간",
 "节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等":"노드 지역: 미국 / 말레이시아 / 싱가포르 / 일본 / 한국 / 네덜란드 / 영국 / 홍콩 등",
 "解锁流媒体与 AI":"스트리밍 & AI 지원","不限速":"속도 제한 없음","不限设备":"기기 무제한",
-"所有套餐均解锁流媒体与 AI、不限速、不限设备。":"모든 요금제 스트리밍 & AI 지원, 속도 제한 없음, 기기 무제한.",
+"所有套餐均解锁流媒体与 AI、不限速、不限设备。高级版与自选版同为 1024 GB 起：高级年付更便宜，自选只月付、加量灵活。":"모든 요금제 스트리밍 & AI 지원, 속도 제한 없음, 기기 무제한. 프리미엄과 커스텀 모두 1024 GB부터: 프리미엄 연간이 더 저렴하고, 커스텀은 월간 전용으로 유연하게 추가할 수 있습니다.",
+"年付折合每月约 ¥9.9，比自选月付更划算，适合长期用。":"연간 결제 시 월 약 CNY 9.9로 커스텀 월간보다 저렴해 장기 사용에 적합합니다.",
+"只按月付，流量随滑块增减：每加 512 GB，月价加 ¥5。适合需要超过 1024 GB 或想灵活加量的人。":"월간 전용입니다. 슬라이더로 조절하며 512 GB 추가마다 월 CNY 5가 더해집니다. 1024 GB 초과나 유연한 추가가 필요한 분께 적합합니다.",
+"本页提及的 Telegram、ChatGPT、Grok、Gemini、Claude、Google 等名称均为其各自权利人的商标，与 Magic 无隶属或背书关系。":"이 페이지에 언급된 Telegram, ChatGPT, Grok, Gemini, Claude, Google 등의 명칭은 각 권리자의 상표입니다. Magic은 제휴 또는 보증 관계가 없습니다.",
 "立体玻璃":"입체 글래스","柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。":"부드러운 빛 필드와 투명한 글래스 카드, 동심 라운드와 물방울 캡슐 애니메이션, 120fps의 부드러움.",
 "四套主题":"4가지 테마","冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。":"아이스 블루, 민트 그린, 선셋, 딥 스페이스. 원탭 전환, 선택 기억, 시스템 설정 따르기 가능.",
 "智能分流":"스마트 라우팅","国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。":"국내 트래픽은 직접, 해외 트래픽은 노드 경유. 글로벌/직접 모드도 가능하고 지역도 명확히 표시.",
@@ -352,7 +387,7 @@ function apply(code){
   document.documentElement.lang=meta.html;document.title=meta.title;
   walk(document.body);
   document.querySelectorAll(".lang").forEach(function(b){b.classList.toggle("on",b.dataset.code===code)});
-  if(window.updCustom)try{updCustom()}catch(e){}
+  if(window.updCustom)try{updCustom()}catch(e){} if(window.renderPrices)try{renderPrices()}catch(e){} if(window.updShot)try{updShot()}catch(e){}
   window.renderVer();
 }
 var bar=document.getElementById("langbar");
