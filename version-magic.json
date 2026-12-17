@@ -1,1 +1,1 @@
-{"versionCode": 17, "versionName": "1.16", "notes": "Magic 1.16：每个节点显示延迟，未测显示待测，测速后逐个更新 ms 并按快慢变色；含全局组节点空白修复", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27374392, "md5": "5c3a89e39c69fdbc6a3a0176492509d8", "forceUpdate": false}
+{"versionCode": 18, "versionName": "1.17", "notes": "Magic 1.17：节点详情顶部加一键测速按钮，点后逐个显示延迟；连接按钮恢复饱满紫蓝、卡片透出粉紫光斑、配置卡加流量进度条和到期提醒、底部导航选中胶囊去奶油色", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27374392, "md5": "d78cbda7d91852c2bde9ee10a5544042", "forceUpdate": false}
