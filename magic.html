@@ -179,7 +179,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="contact">
 <p>购买套餐、开通节点或使用问题，加 QQ 咨询。</p>
 <div class="contactbtns"><button class="qqbtn" id="qqBtn" type="button" aria-label="复制 QQ 号 5643959">💬 QQ <span class="qqnum">5643959</span></button>
-<a class="qqbtn tgbtn" id="tgBtn" href="#" aria-label="Telegram">✈ Telegram</a></div>
+<a class="qqbtn tgbtn" id="tgBtn" href="https://t.me/huchen1114" target="_blank" rel="noopener" aria-label="Telegram">✈ Telegram</a></div>
 <div class="hint" id="qqHint">点一下复制 QQ 号</div>
 </div>
 
@@ -260,9 +260,6 @@ document.getElementById("qqBtn").addEventListener("click",function(){
   if(navigator.clipboard&&navigator.clipboard.writeText){
     navigator.clipboard.writeText(QQ).then(done).catch(fallback);
   }else{fallback();}
-});
-document.getElementById("tgBtn").addEventListener("click",function(e){
-  if(this.getAttribute("href")==="#"){e.preventDefault();showToast("Telegram 链接待补充");}
 });
 </script>
 <script>
