@@ -63,6 +63,20 @@ h2{text-align:center;font-size:clamp(28px,5vw,40px);margin-top:72px;letter-spaci
 .appicon{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:0 0 32px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 14px rgba(0,0,0,.18)}
 .appicon svg{width:19px;height:19px;display:block}
 .appnote{margin-top:16px;font-size:14px;color:var(--sub)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px;align-items:stretch}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 24px;backdrop-filter:blur(22px);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 22px 48px rgba(60,70,160,.16);display:flex;flex-direction:column}
+.plan.hot{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 0 0 2px var(--a),0 26px 56px rgba(80,110,255,.3)}
+.plan .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--a),var(--b));color:#fff;
+font-size:12px;font-weight:700;padding:5px 16px;border-radius:999px;white-space:nowrap;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.plan h3{font-size:21px;letter-spacing:-.3px}
+.plan .traffic{margin-top:6px;font-size:15px;color:var(--sub);font-weight:600}
+.plan .price{margin-top:18px;font-size:15px;color:var(--sub);line-height:2}
+.plan .price b{font-size:30px;color:var(--ink);letter-spacing:-1px}
+.plan .price .per{font-size:14px}
+.plan ul{list-style:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:14px;line-height:2}
+.plan ul li::before{content:"✓ ";color:var(--a);font-weight:800}
+.plannote{text-align:center;margin-top:20px;font-size:14px;color:var(--sub)}
 footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-height:1.9}
 </style>
 </head>
@@ -93,6 +107,23 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="card"><div class="ic">🔗</div><h3>订阅导入</h3><p>粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。</p></div>
 <div class="card"><div class="ic">🔄</div><h3>自动更新</h3><p>启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。</p></div>
 </div>
+
+<h2>套餐价格</h2>
+<div class="plans">
+<div class="plan"><h3>Air</h3><div class="traffic">128 GB / 月</div>
+<div class="price"><b>¥24</b> <span class="per">/ 年付</span><br><b>¥36</b> <span class="per">/ 两年付</span></div>
+<ul><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<div class="plan"><h3>Standard</h3><div class="traffic">512 GB / 月</div>
+<div class="price"><b>¥15</b> <span class="per">/ 季付</span><br><b>¥50</b> <span class="per">/ 年付</span></div>
+<ul><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<div class="plan hot"><div class="badge">推荐</div><h3>Premium</h3><div class="traffic">1 TB / 月</div>
+<div class="price"><b>¥9</b> <span class="per">/ 月付</span><br><b>¥90</b> <span class="per">/ 年付</span></div>
+<ul><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<div class="plan"><h3>Custom 自选</h3><div class="traffic">1024 – 10240 GB / 月</div>
+<div class="price"><b>¥9</b> <span class="per">起 / 月付</span><br><span class="per">流量自选，按需搭配</span></div>
+<ul><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+</div>
+<p class="plannote">所有套餐均解锁流媒体与 AI、不限速、不限设备。</p>
 
 <h2>三步开始</h2>
 <div class="steps">
