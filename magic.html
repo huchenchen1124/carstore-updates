@@ -124,7 +124,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="dlnote" id="dlnote">安卓 arm64 · 免费下载 · 应用内自动更新</div>
 
 <div class="themes" id="themes"></div>
-<div class="shot"><img id="themeShot" src="magic-theme-ice.jpg" alt="Magic Ice Blue theme screenshot"><div class="shotcap" id="shotCap">冰蓝青</div></div>
+<div class="shot"><img id="themeShot" src="magic-theme-ice-en.jpg" alt="Magic Ice Blue theme screenshot"><div class="shotcap" id="shotCap">冰蓝青</div></div>
 </section>
 
 <h2>套餐价格</h2>
@@ -183,14 +183,15 @@ window.__themeIdx=0;
 var SHOTNAMES={zh:["冰蓝青","薄荷绿","日落橙粉","深空黑紫"],en:["Ice Blue","Mint Green","Sunset","Deep Space"],ja:["アイスブルー","ミントグリーン","サンセット","ディープスペース"],ko:["아이스 블루","민트 그린","선셋","딥 스페이스"]};
 function updShot(){
   var t=THEMES[window.__themeIdx||0],img=document.getElementById("themeShot");
-  if(img&&img.getAttribute("src")!==t.img){img.style.opacity="0";img.onload=function(){img.style.opacity="1"};img.src=t.img;}
   var lg=localStorage.getItem("magic_lang_v2")||"en";
+  var src=(lg==="zh")?t.img:t.img.replace(".jpg","-en.jpg");
+  if(img&&img.getAttribute("src")!==src){img.style.opacity="0";img.onload=function(){img.style.opacity="1"};img.src=src;}
   var cap=document.getElementById("shotCap");
   if(cap)cap.textContent=(SHOTNAMES[lg]||SHOTNAMES.en)[window.__themeIdx||0];
   if(img)img.alt="Magic "+(SHOTNAMES.en[window.__themeIdx||0])+" theme screenshot";
 }
 window.updShot=updShot;
-THEMES.forEach(function(t){var im=new Image();im.src=t.img;});
+THEMES.forEach(function(t){var im=new Image();im.src=t.img;var im2=new Image();im2.src=t.img.replace(".jpg","-en.jpg");});
 var box=document.getElementById("themes");
 THEMES.forEach(function(t,i){
   var el=document.createElement("button");el.className="theme"+(i===0?" on":"");
