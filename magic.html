@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magic — 清透 · 轻盈 · 智能分流</title>
+<meta name="description" content="Magic 安卓客户端：立体玻璃界面、四套主题、智能分流、节点延迟测速、自动更新。">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--a:#4F8CFF;--b:#22D3EE;--ink:#1A1A2E;--sub:rgba(26,26,46,.65);--card:rgba(255,255,255,.22);--line:rgba(255,255,255,.65)}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);min-height:100vh;overflow-x:hidden;transition:background .4s,color .4s;
+background:linear-gradient(160deg,#dbe9ff,#f3e8ff 45%,#ffe9d6)}
+body.dark{--ink:#fff;--sub:rgba(255,255,255,.7);--card:rgba(255,255,255,.09);--line:rgba(255,255,255,.3);
+background:linear-gradient(160deg,#0B1020,#141a33 55%,#1d1033)}
+.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.75;pointer-events:none;z-index:0;transition:background .4s}
+.o1{width:46vw;height:46vw;left:-12vw;top:-14vw;background:var(--s1,#9CC9FF)}
+.o2{width:40vw;height:40vw;right:-10vw;top:8vh;background:var(--s2,#A7F3D0)}
+.o3{width:42vw;height:42vw;left:-8vw;bottom:-16vw;background:var(--s3,#FFE2CC)}
+.o4{width:34vw;height:34vw;right:-6vw;bottom:6vh;background:var(--s4,#D8C8FF)}
+.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 20px 70px}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;gap:12px;align-items:center;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.mark{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;font-size:24px;font-weight:800;
+background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 12px 30px rgba(80,110,255,.35);text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.ver{font-size:13px;color:var(--sub);background:var(--card);border:1px solid var(--line);padding:7px 14px;border-radius:999px;backdrop-filter:blur(18px)}
+.hero{text-align:center;padding:64px 0 34px}
+h1{font-size:clamp(52px,10vw,96px);letter-spacing:-2px;line-height:1.02}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{margin:18px auto 8px;font-size:clamp(17px,3vw,22px);color:var(--sub);max-width:640px;line-height:1.6}
+.dl{display:inline-block;margin-top:26px;padding:17px 46px;border-radius:999px;color:#fff;font-size:19px;font-weight:700;text-decoration:none;
+background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 18px 42px rgba(80,110,255,.4);text-shadow:0 1px 2px rgba(0,0,0,.18);transition:transform .25s}
+.dl:active{transform:scale(.97)}
+.dlnote{margin-top:14px;font-size:13px;color:var(--sub)}
+.themes{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:38px 0 10px}
+.theme{cursor:pointer;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(18px);border-radius:999px;padding:9px 18px 9px 10px;
+display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink);transition:transform .2s}
+.theme:active{transform:scale(.96)}
+.theme.on{outline:2px solid var(--a);outline-offset:2px}
+.dot{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 2px 5px rgba(255,255,255,.7),0 6px 14px rgba(0,0,0,.18)}
+.shot{margin:34px auto 0;max-width:880px;border-radius:32px;padding:14px;background:var(--card);border:1px solid var(--line);
+backdrop-filter:blur(24px);box-shadow:0 30px 70px rgba(60,70,160,.22)}
+.shot img{width:100%;display:block;border-radius:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:54px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;backdrop-filter:blur(22px);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 22px 48px rgba(60,70,160,.16)}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{color:var(--sub);line-height:1.65;font-size:15px}
+.ic{font-size:26px;margin-bottom:14px}
+h2{text-align:center;font-size:clamp(28px,5vw,40px);margin-top:72px;letter-spacing:-1px}
+.steps{max-width:680px;margin:30px auto 0;display:grid;gap:14px}
+.step{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;backdrop-filter:blur(20px)}
+.num{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;background:linear-gradient(135deg,var(--a),var(--b))}
+.step p{color:var(--sub);line-height:1.6}
+.step b{color:var(--ink)}
+footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div>
+<div class="wrap">
+<nav><div class="logo"><div class="mark">M</div>Magic</div><div class="ver" id="ver">最新版 …</div></nav>
+
+<section class="hero">
+<h1>清透 · 轻盈<br><span>智能分流</span></h1>
+<p class="tag">立体玻璃界面，四套主题随心换。国内直连，国外走节点；节点延迟一键测速，选最快的再连。</p>
+<a class="dl" href="magic.apk" download>下载 Magic 安卓版</a>
+<div class="dlnote" id="dlnote">安卓 arm64 · 免费下载 · 应用内自动更新</div>
+
+<div class="themes" id="themes"></div>
+<div class="shot"><img src="magic-themes.png" alt="Magic 四套主题预览"></div>
+</section>
+
+<div class="grid">
+<div class="card"><div class="ic">🧊</div><h3>立体玻璃</h3><p>柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。</p></div>
+<div class="card"><div class="ic">🎨</div><h3>四套主题</h3><p>冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。</p></div>
+<div class="card"><div class="ic">🧭</div><h3>智能分流</h3><p>国内直连、国外走节点，也可全局或直连。连上后地区中文显示，一目了然。</p></div>
+<div class="card"><div class="ic">⚡</div><h3>真实测速</h3><p>不用先连接，一键测每个节点真实延迟，自动标出最低的，选好再连不踩坑。</p></div>
+<div class="card"><div class="ic">🔗</div><h3>订阅导入</h3><p>粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。</p></div>
+<div class="card"><div class="ic">🔄</div><h3>自动更新</h3><p>启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。</p></div>
+</div>
+
+<h2>三步开始</h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><p><b>下载安装</b> — 点上方按钮下载 APK 安装，首次连接时允许 VPN 授权。</p></div>
+<div class="step"><div class="num">2</div><p><b>导入订阅</b> — 到「配置」页粘贴你的订阅链接，节点自动列出。</p></div>
+<div class="step"><div class="num">3</div><p><b>测速连接</b> — 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。</p></div>
+</div>
+
+<footer>Magic · 清透 · 轻盈 · 智能分流<br><span id="footver"></span></footer>
+</div>
+
+<script>
+var THEMES=[
+{name:"冰蓝青",a:"#4F8CFF",b:"#22D3EE",s:["#9CC9FF","#A7F3D0","#FFE2CC","#D8C8FF"],dark:false},
+{name:"薄荷绿",a:"#059669",b:"#0284C7",s:["#A7F3D0","#BAE6FD","#FBCFE8","#FEF3C7"],dark:false},
+{name:"日落橙粉",a:"#F97362",b:"#EC4899",s:["#FFC3A0","#FFB3D1","#FFE5D0","#D9C2FF"],dark:false},
+{name:"深空黑紫",a:"#8B5CF6",b:"#3B82F6",s:["#3B82F6","#06B6D4","#D946EF","#8B5CF6"],dark:true}];
+var box=document.getElementById("themes");
+THEMES.forEach(function(t,i){
+  var el=document.createElement("button");el.className="theme"+(i===0?" on":"");
+  el.innerHTML='<span class="dot" style="background:linear-gradient(135deg,'+t.a+','+t.b+')"></span>'+t.name;
+  el.onclick=function(){
+    document.querySelectorAll(".theme").forEach(function(x){x.classList.remove("on")});
+    el.classList.add("on");
+    var r=document.documentElement.style;
+    r.setProperty("--a",t.a);r.setProperty("--b",t.b);
+    t.s.forEach(function(c,j){r.setProperty("--s"+(j+1),c)});
+    document.body.classList.toggle("dark",t.dark);
+  };
+  box.appendChild(el);
+});
+fetch("version-magic.json?t="+Date.now()).then(function(r){return r.json()}).then(function(m){
+  var mb=(m.size/1048576).toFixed(1);
+  document.getElementById("ver").textContent="最新版 v"+m.versionName;
+  document.getElementById("dlnote").textContent="安卓 arm64 · v"+m.versionName+" · "+mb+" MB · 应用内自动更新";
+  document.getElementById("footver").textContent="当前版本 v"+m.versionName;
+}).catch(function(){document.getElementById("ver").textContent="安卓版";});
+</script>
+</body>
+</html>
