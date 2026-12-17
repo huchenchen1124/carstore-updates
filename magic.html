@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Magic 官网</title>
 <meta name="description" content="Magic 安卓客户端：连上节点即可畅用 Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌。一键连接、选最快节点、智能分流国内不绕路、四主题玻璃界面、免费下载自动更新。">
+<link rel="icon" type="image/png" sizes="64x64" href="magic-favicon.png">
+<link rel="apple-touch-icon" sizes="192x192" href="magic-icon-192.png">
+<meta property="og:image" content="magic-icon.png">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 button,a{-webkit-tap-highlight-color:transparent;outline:none;-webkit-user-select:none;user-select:none}
@@ -27,8 +30,8 @@ background:linear-gradient(160deg,#0B1020,#141a33 55%,#1d1033)}
 .wrap{position:relative;z-index:1;width:100%;max-width:1080px;margin:0 auto;padding:28px 20px 70px;overflow-x:clip}
 nav{display:flex;justify-content:space-between;align-items:center}
 .logo{display:flex;gap:12px;align-items:center;font-weight:800;font-size:22px;letter-spacing:-.5px}
-.mark{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;font-size:24px;font-weight:800;
-background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 12px 30px rgba(80,110,255,.35);text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.mark{width:44px;height:44px;border-radius:13px;display:block;object-fit:cover;
+box-shadow:0 12px 30px rgba(80,110,255,.35)}
 .ver{font-size:13px;color:var(--sub);background:var(--card);border:1px solid var(--line);padding:7px 14px;border-radius:999px;backdrop-filter:blur(18px)}
 .hero{text-align:center;padding:64px 0 34px}
 h1{font-size:clamp(52px,10vw,96px);letter-spacing:-2px;line-height:1.02}
@@ -102,7 +105,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <body>
 <div class="bg"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div></div>
 <div class="wrap">
-<nav><div class="logo"><div class="mark">M</div>Magic</div><div class="ver" id="ver">最新版 …</div></nav>
+<nav><div class="logo"><img class="mark" src="magic-icon-192.png" alt="Magic 玻璃 M 图标">Magic</div><div class="ver" id="ver">最新版 …</div></nav>
 
 <section class="hero">
 <h1>Magic <span>官网</span></h1>
