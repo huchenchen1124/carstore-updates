@@ -1,1 +1,1 @@
-{"versionCode": 42, "versionName": "1.41", "notes": "Magic 1.41 去掉左下角多余长方形、隐藏滚动条", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27505787, "md5": "cb1810e0145d2a35e30ca048a062fc5a", "forceUpdate": false}
+{"versionCode": 43, "versionName": "1.42", "notes": "Magic 1.42 彻底修复保活断网：断网自动恢复、自动换节点、重建通道", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27509883, "md5": "36b5678a5dd00b0e10de24301297b483", "forceUpdate": false}
