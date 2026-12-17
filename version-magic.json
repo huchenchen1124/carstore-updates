@@ -1,1 +1,1 @@
-{"versionCode": 36, "versionName": "1.35", "notes": "Magic 1.35 修复首页底部导航遮挡与白色渐变遮罩", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27411256, "md5": "a0e4a9e5141552990c4526094489f3d2", "forceUpdate": false}
+{"versionCode": 37, "versionName": "1.36", "notes": "Magic 1.36 保活修复：网络切换自动恢复、核心看门狗自动重启不中断VPN、防后台杀进程", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27415352, "md5": "87992d049579e93afe01809ae3f1f3e3", "forceUpdate": false}
