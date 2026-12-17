@@ -1,1 +1,1 @@
-{"versionCode": 44, "versionName": "1.43", "notes": "Magic 1.43 修复已连接还弹连接失败：自检等节点加载、恢复成功自动取消弹窗", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27509883, "md5": "fc9ddec44ad2af2894c10687b3c7172f", "forceUpdate": false}
+{"versionCode": 45, "versionName": "1.44", "notes": "Magic 1.44 修复下载更新没反应：进度显示+国内镜像加速+自动弹安装；关于页只保留软件介绍", "apkUrl": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/magic.apk", "size": 27509883, "md5": "febc31afd28c109dbc233b2319db1343", "forceUpdate": false}
