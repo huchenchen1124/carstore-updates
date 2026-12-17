@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Magic 官网</title>
-<meta name="description" content="Magic 安卓客户端：连上节点即可畅用 Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌。多国节点随意切换、一键连接、选最快节点、智能分流国内不绕路、四主题玻璃界面、免费下载自动更新。">
+<meta name="description" content="Magic 安卓客户端：连上节点即可畅用 Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌。一键连接、选最快节点、智能分流国内不绕路、四主题玻璃界面、免费下载自动更新。">
 <link rel="icon" type="image/png" sizes="64x64" href="magic-favicon.png">
 <link rel="apple-touch-icon" sizes="192x192" href="magic-icon-192.png">
 <meta property="og:image" content="magic-icon.png">
@@ -32,6 +32,10 @@ nav{display:flex;justify-content:space-between;align-items:center}
 .logo{display:flex;gap:12px;align-items:center;font-weight:800;font-size:22px;letter-spacing:-.5px}
 .mark{width:44px;height:44px;border-radius:13px;display:block;object-fit:cover;
 box-shadow:0 12px 30px rgba(80,110,255,.35)}
+.langbar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:22px 0 0}
+.lang{cursor:pointer;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(18px);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--ink);font-family:inherit;-webkit-appearance:none;appearance:none;transition:transform .2s,box-shadow .2s}
+.lang:active{transform:scale(.96)}
+.lang.on{box-shadow:0 0 0 2px var(--a);font-weight:700}
 .ver{font-size:13px;color:var(--sub);background:var(--card);border:1px solid var(--line);padding:7px 14px;border-radius:999px;backdrop-filter:blur(18px)}
 .hero{text-align:center;padding:64px 0 34px}
 h1{font-size:clamp(52px,10vw,96px);letter-spacing:-2px;line-height:1.02}
@@ -113,7 +117,9 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="apps">
 <span class="app"><span class="appicon" style="background:linear-gradient(135deg,#37AEE2,#1E96C8)"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.6 18.8 19.3c-.2 1-.9 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1.1.5l.4-5.1L18 6.2c.4-.4-.1-.6-.6-.2L6.2 13.1 1.4 11.6c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.8Z"/></svg></span>Telegram 电报</span><span class="app"><span class="appicon" style="background:#10A37F"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4Z"/><path d="M12 2.8v9.2m8-4.6L12 12m8 4.6L12 12m0 9.2V12m-8 4.6L12 12M4 7.4 12 12"/></svg></span>ChatGPT</span><span class="app"><span class="appicon" style="background:#111"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M4 4l7 8-7 8M20 4l-4.5 5.2M20 20l-7-8"/></svg></span>Grok</span><span class="app"><span class="appicon" style="background:linear-gradient(135deg,#4285F4,#9B72CB,#D96570)"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2c.7 5.8 3.5 8.6 9.3 9.3-5.8.7-8.6 3.5-9.3 9.3-.7-5.8-3.5-8.6-9.3-9.3C8.5 10.6 11.3 7.8 12 2Z"/></svg></span>Gemini</span><span class="app"><span class="appicon" style="background:#D97757"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M7 4.5l10 15M17 4.5l-10 15"/></svg></span>Claude</span><span class="app"><span class="appicon" style="background:linear-gradient(135deg,#8B7CF6,#5B7CF0);color:#fff;font-weight:800;font-size:17px">M</span>Muse</span><span class="app"><span class="appicon" style="background:#fff"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.4a4.6 4.6 0 0 1-2 3v2.6h3.2c1.9-1.8 3-4.4 3-7.5Z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.6c-.9.6-2 1-3.4 1a6 6 0 0 1-5.7-4.1H3v2.7A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.3 13.9a6 6 0 0 1 0-3.8V7.4H3a10 10 0 0 0 0 9.2l3.3-2.7Z"/><path fill="#EA4335" d="M12 6c1.5 0 2.9.5 3.9 1.5l2.9-2.9A10 10 0 0 0 3 7.4l3.3 2.7C7.1 7.7 9.4 6 12 6Z"/></svg></span>谷歌</span>
 </div>
-<p class="appnote">多国节点可以随意切换，一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。</p>
+<p class="appnote">一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。</p>
+<div class="langbar" id="langbar" aria-label="语言切换 / Language"></div>
+<p class="appnote" id="langnote">多国语言可以随意切换</p>
 <a class="dl" href="magic.apk" download>免费下载 Magic 安卓版</a>
 <div class="dlnote" id="dlnote">安卓 arm64 · 免费下载 · 应用内自动更新</div>
 
@@ -125,20 +131,20 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="plans">
 <div class="plan"><h3>轻量版</h3><div class="traffic">128 GB / 月</div>
 <div class="price"><b>¥39</b> <span class="per">/ 年付</span><br><b>¥59</b> <span class="per">/ 两年付</span></div>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>多国节点随意切换</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
 <div class="plan"><h3>标准版</h3><div class="traffic">512 GB / 月</div>
 <div class="price"><b>¥29</b> <span class="per">/ 季付</span><br><b>¥69</b> <span class="per">/ 年付</span></div>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>多国节点随意切换</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
 <div class="plan hot"><div class="badge">推荐</div><h3>高级版</h3><div class="traffic">1 TB / 月</div>
 <div class="price"><b>¥19</b> <span class="per">/ 月付</span><br><b>¥119</b> <span class="per">/ 年付</span></div>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>多国节点随意切换</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
 <div class="plan"><h3>自选版</h3><div class="traffic" id="customTraffic">1024 GB / 月</div>
 <div class="price"><b id="customPrice">¥15</b> <span class="per">/ 月付</span></div>
 <div class="sliderwrap"><input type="range" id="customRange" min="1024" max="10240" step="512" value="1024" aria-label="自选流量">
 <div class="sliderends"><span>1024 GB</span><span>10240 GB</span></div></div>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>多国节点随意切换</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
 </div>
-<p class="plannote">所有套餐均可多国节点随意切换、解锁流媒体与 AI、不限速、不限设备。</p>
+<p class="plannote">所有套餐均解锁流媒体与 AI、不限速、不限设备。</p>
 
 <div class="grid">
 <div class="card"><div class="ic">🧊</div><h3>立体玻璃</h3><p>柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。</p></div>
@@ -189,16 +195,13 @@ THEMES.forEach(function(t,i){
 var cr=document.getElementById("customRange");
 function updCustom(){
   var gb=+cr.value;
-  document.getElementById("customTraffic").textContent=gb+" GB / 月";
+  var _lg=localStorage.getItem("magic_lang")||"zh";var _per={zh:" / 月",en:" / month",ja:" / 月",ko:" / 월"}[_lg]||" / 月";document.getElementById("customTraffic").textContent=gb+" GB"+_per;
   document.getElementById("customPrice").textContent="¥"+(Math.round(gb*0.01)+5);
 }
 cr.addEventListener("input",updCustom);updCustom();
 fetch("version-magic.json?t="+Date.now()).then(function(r){return r.json()}).then(function(m){
-  var mb=(m.size/1048576).toFixed(1);
-  document.getElementById("ver").textContent="最新版 v"+m.versionName;
-  document.getElementById("dlnote").textContent="安卓 arm64 · v"+m.versionName+" · "+mb+" MB · 应用内自动更新";
-  document.getElementById("footver").textContent="当前版本 v"+m.versionName;
-}).catch(function(){document.getElementById("ver").textContent="安卓版";});
+  window.__verInfo=m; if(window.renderVer)window.renderVer();
+}).catch(function(){window.__verInfo=null; if(window.renderVer)window.renderVer();});
 var QQ="5643959";
 function showToast(msg){
   var t=document.getElementById("toast");
@@ -218,6 +221,149 @@ document.getElementById("qqBtn").addEventListener("click",function(){
     navigator.clipboard.writeText(QQ).then(done).catch(fallback);
   }else{fallback();}
 });
+</script>
+<script>
+(function(){
+var LANGS=[{code:"zh",label:"中文",html:"zh-CN",title:"Magic 官网"},
+{code:"en",label:"English",html:"en",title:"Magic Official Site"},
+{code:"ja",label:"日本語",html:"ja",title:"Magic 公式サイト"},
+{code:"ko",label:"한국어",html:"ko",title:"Magic 공식 사이트"}];
+var T={
+en:{
+"最新版 …":"Latest …","官网":"Official Site",
+"连上节点，世界打开。":"Connect to a node, open the world.",
+"Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。":"Telegram, ChatGPT, Grok, Gemini, Claude, Muse and Google — connect easily and browse smoothly.",
+"Telegram 电报":"Telegram","谷歌":"Google",
+"一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。":"One-tap speed test to pick the fastest node, one-tap connect; smart routing keeps domestic traffic direct.",
+"多国语言可以随意切换":"Switch freely between multiple languages",
+"免费下载 Magic 安卓版":"Download Magic for Android — Free",
+"安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · Free download · In-app auto-update",
+"冰蓝青":"Ice Blue","薄荷绿":"Mint Green","日落橙粉":"Sunset","深空黑紫":"Deep Space",
+"套餐价格":"Pricing","轻量版":"Lite","标准版":"Standard","高级版":"Premium","自选版":"Custom","推荐":"Recommended",
+"128 GB / 月":"128 GB / month","512 GB / 月":"512 GB / month","1 TB / 月":"1 TB / month","1024 GB / 月":"1024 GB / month",
+"/ 年付":"/ year","/ 两年付":"/ 2 years","/ 季付":"/ quarter","/ 月付":"/ month",
+"节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等":"Node regions: USA / Malaysia / Singapore / Japan / Korea / Netherlands / UK / Hong Kong and more",
+"解锁流媒体与 AI":"Unlock streaming & AI","不限速":"No speed limit","不限设备":"Unlimited devices",
+"所有套餐均解锁流媒体与 AI、不限速、不限设备。":"All plans unlock streaming & AI, with no speed limit and unlimited devices.",
+"立体玻璃":"Glass Design","柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。":"Soft light field, clear glass cards, concentric corners and droplet capsule animations at a smooth 120fps.",
+"四套主题":"Four Themes","冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。":"Ice Blue, Mint Green, Sunset and Deep Space — switch in one tap, remembered, or follow your system.",
+"智能分流":"Smart Routing","国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。":"Domestic traffic goes direct, overseas traffic uses a node. Global and direct modes are also available, with regions shown clearly.",
+"真实测速":"Real Speed Test","不用先连接，一键测每个节点真实延迟，自动标出最低的，选好再连不踩坑。":"No need to connect first — test every node's real latency in one tap and pick the lowest before connecting.",
+"订阅导入":"Import Subscription","粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。":"Paste your subscription link to import; nodes, groups, traffic and expiry are shown clearly.",
+"自动更新":"Auto Update","启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。":"Silent update check on launch, one-tap check in Tools, verified download and install without losing data.",
+"三步开始":"Get Started in 3 Steps","下载安装":"Download & Install","— 点上方按钮下载 APK 安装，首次连接时允许 VPN 授权。":"— Tap the button above to download and install the APK, and allow VPN permission on first connect.",
+"导入订阅":"Import Subscription","— 到「配置」页粘贴你的订阅链接，节点自动列出。":"— Paste your subscription link on the Config page; nodes are listed automatically.",
+"测速连接":"Test & Connect","— 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。":"— Run the speed test on the Proxy page, pick the lowest-latency node, then connect from the dashboard.",
+"联系我们":"Contact Us","购买套餐、开通节点或使用问题，加 QQ 咨询。":"For plans, node activation or support, contact us on QQ.",
+"点一下复制 QQ 号":"Tap to copy the QQ number",
+"Magic · 清透 · 轻盈 · 智能分流":"Magic · Clear · Light · Smart Routing",
+"实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。":"Actual speed and availability depend on your node quality; choose the lowest-latency node for the best experience."
+},
+ja:{
+"最新版 …":"最新版 …","官网":"公式サイト",
+"连上节点，世界打开。":"ノードにつなげば、世界が開く。",
+"Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。":"Telegram、ChatGPT、Grok、Gemini、Claude、Muse、Google——かんたんに接続、快適にネット。",
+"Telegram 电报":"Telegram","谷歌":"Google",
+"一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。":"ワンタップ速度テストで最速ノードを選び、ワンタップ接続。スマート振り分けで国内は直接接続。",
+"多国语言可以随意切换":"多言語を自由に切り替えできます",
+"免费下载 Magic 安卓版":"Magic Android版を無料ダウンロード",
+"安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · 無料ダウンロード · アプリ内自動更新",
+"冰蓝青":"アイスブルー","薄荷绿":"ミントグリーン","日落橙粉":"サンセット","深空黑紫":"ディープスペース",
+"套餐价格":"料金プラン","轻量版":"ライト","标准版":"スタンダード","高级版":"プレミアム","自选版":"カスタム","推荐":"おすすめ",
+"128 GB / 月":"128 GB / 月","512 GB / 月":"512 GB / 月","1 TB / 月":"1 TB / 月","1024 GB / 月":"1024 GB / 月",
+"/ 年付":"/ 年払い","/ 两年付":"/ 2年払い","/ 季付":"/ 四半期","/ 月付":"/ 月払い",
+"节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等":"ノード地域：アメリカ / マレーシア / シンガポール / 日本 / 韓国 / オランダ / イギリス / 香港など",
+"解锁流媒体与 AI":"ストリーミング＆AI対応","不限速":"速度制限なし","不限设备":"端末数無制限",
+"所有套餐均解锁流媒体与 AI、不限速、不限设备。":"全プラン、ストリーミング＆AI対応・速度制限なし・端末数無制限。",
+"立体玻璃":"立体ガラス","柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。":"柔らかな光のフィールドに透明感のあるガラスカード。同心円の角丸と水滴カプセルアニメーション、120fpsで滑らか。",
+"四套主题":"4つのテーマ","冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。":"アイスブルー、ミントグリーン、サンセット、ディープスペース。ワンタップ切替・選択を記憶・システム追従も可能。",
+"智能分流":"スマート振り分け","国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。":"国内は直接接続、海外はノード経由。グローバル／直接モードも選べ、地域も分かりやすく表示。",
+"真实测速":"リアル速度テスト","不用先连接，一键测每个节点真实延迟，自动标出最低的，选好再连不踩坑。":"接続前に各ノードの実遅延をワンタップ測定。最小値を選んでから接続できます。",
+"订阅导入":"サブスクリプション取込","粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。":"サブスクリプションリンクを貼るだけで取込。ノード、グループ、通信量、期限を分かりやすく表示。",
+"自动更新":"自動更新","启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。":"起動時に静かに更新確認、ツールでワンタップ確認。検証後に上書きインストールし、データは保持。",
+"三步开始":"3ステップで開始","下载安装":"ダウンロード＆インストール","— 点上方按钮下载 APK 安装，首次连接时允许 VPN 授权。":"— 上のボタンからAPKをダウンロードしてインストールし、初回接続時にVPNを許可してください。",
+"导入订阅":"サブスクリプション取込","— 到「配置」页粘贴你的订阅链接，节点自动列出。":"— 「設定」ページにサブスクリプションリンクを貼ると、ノードが自動表示されます。",
+"测速连接":"テスト＆接続","— 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。":"— 「プロキシ」ページで速度テストし、最小遅延のノードを選んでダッシュボードから接続。",
+"联系我们":"お問い合わせ","购买套餐、开通节点或使用问题，加 QQ 咨询。":"プラン購入、ノード開通、サポートはQQでお問い合わせください。",
+"点一下复制 QQ 号":"タップしてQQ番号をコピー",
+"Magic · 清透 · 轻盈 · 智能分流":"Magic · 透明感 · 軽やか · スマート振り分け",
+"实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。":"実際の速度と可用性はノード品質によります。最小遅延のノードがおすすめです。"
+},
+ko:{
+"最新版 …":"최신 버전 …","官网":"공식 사이트",
+"连上节点，世界打开。":"노드에 연결하면, 세상이 열립니다.",
+"Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。":"Telegram, ChatGPT, Grok, Gemini, Claude, Muse, Google——쉽게 연결하고 쾌적하게 사용하세요.",
+"Telegram 电报":"Telegram","谷歌":"Google",
+"一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。":"원탭 속도 테스트로 가장 빠른 노드를 고르고 원탭 연결. 스마트 라우팅으로 국내 트래픽은 직접 연결.",
+"多国语言可以随意切换":"여러 언어를 자유롭게 전환할 수 있습니다",
+"免费下载 Magic 安卓版":"Magic 안드로이드 무료 다운로드",
+"安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · 무료 다운로드 · 앱 내 자동 업데이트",
+"冰蓝青":"아이스 블루","薄荷绿":"민트 그린","日落橙粉":"선셋","深空黑紫":"딥 스페이스",
+"套餐价格":"요금제","轻量版":"라이트","标准版":"스탠다드","高级版":"프리미엄","自选版":"커스텀","推荐":"추천",
+"128 GB / 月":"128 GB / 월","512 GB / 月":"512 GB / 월","1 TB / 月":"1 TB / 월","1024 GB / 月":"1024 GB / 월",
+"/ 年付":"/ 연간","/ 两年付":"/ 2년","/ 季付":"/ 분기","/ 月付":"/ 월간",
+"节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等":"노드 지역: 미국 / 말레이시아 / 싱가포르 / 일본 / 한국 / 네덜란드 / 영국 / 홍콩 등",
+"解锁流媒体与 AI":"스트리밍 & AI 지원","不限速":"속도 제한 없음","不限设备":"기기 무제한",
+"所有套餐均解锁流媒体与 AI、不限速、不限设备。":"모든 요금제 스트리밍 & AI 지원, 속도 제한 없음, 기기 무제한.",
+"立体玻璃":"입체 글래스","柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。":"부드러운 빛 필드와 투명한 글래스 카드, 동심 라운드와 물방울 캡슐 애니메이션, 120fps의 부드러움.",
+"四套主题":"4가지 테마","冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。":"아이스 블루, 민트 그린, 선셋, 딥 스페이스. 원탭 전환, 선택 기억, 시스템 설정 따르기 가능.",
+"智能分流":"스마트 라우팅","国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。":"국내 트래픽은 직접, 해외 트래픽은 노드 경유. 글로벌/직접 모드도 가능하고 지역도 명확히 표시.",
+"真实测速":"실제 속도 테스트","不用先连接，一键测每个节点真实延迟，自动标出最低的，选好再连不踩坑。":"연결 전에 각 노드의 실제 지연을 원탭 측정하고 가장 낮은 노드를 골라 연결하세요.",
+"订阅导入":"구독 가져오기","粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。":"구독 링크를 붙여넣으면 가져오기 완료. 노드, 그룹, 트래픽, 만료 정보를 명확히 표시.",
+"自动更新":"자동 업데이트","启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。":"실행 시 조용히 업데이트 확인, 도구에서 원탭 확인. 검증 후 덮어 설치해도 데이터 유지.",
+"三步开始":"3단계로 시작","下载安装":"다운로드 & 설치","— 点上方按钮下载 APK 安装，首次连接时允许 VPN 授权。":"— 위 버튼으로 APK를 다운로드해 설치하고, 첫 연결 시 VPN 권한을 허용하세요.",
+"导入订阅":"구독 가져오기","— 到「配置」页粘贴你的订阅链接，节点自动列出。":"— '설정' 페이지에 구독 링크를 붙여넣으면 노드가 자동으로 표시됩니다.",
+"测速连接":"테스트 & 연결","— 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。":"— '프록시' 페이지에서 속도 테스트 후 가장 낮은 지연 노드를 골라 대시보드에서 연결하세요.",
+"联系我们":"문의하기","购买套餐、开通节点或使用问题，加 QQ 咨询。":"요금제 구매, 노드 개통, 사용 문의는 QQ로 연락하세요.",
+"点一下复制 QQ 号":"탭하여 QQ 번호 복사",
+"Magic · 清透 · 轻盈 · 智能分流":"Magic · 투명함 · 가벼움 · 스마트 라우팅",
+"实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。":"실제 속도와 가용성은 노드 품질에 따라 다릅니다. 가장 낮은 지연 노드를 선택하세요."
+}};
+var cur=localStorage.getItem("magic_lang")||"zh";
+if(!LANGS.some(function(l){return l.code===cur}))cur="zh";
+var orig=new WeakMap();
+function walk(node){
+  if(node.nodeType===3){
+    if(!orig.has(node))orig.set(node,node.nodeValue);
+    var o=orig.get(node),key=o.trim();
+    if(cur!=="zh"&&T[cur]&&T[cur][key])node.nodeValue=o.replace(key,T[cur][key]);
+    else node.nodeValue=o;
+    return;
+  }
+  if(node.nodeType!==1)return;
+  if(node.id==="langbar")return;
+  for(var i=0;i<node.childNodes.length;i++)walk(node.childNodes[i]);
+}
+window.renderVer=function(){
+  var m=window.__verInfo;
+  var L={zh:["最新版 v","安卓 arm64 · v"," · 应用内自动更新","当前版本 v","安卓版"],
+  en:["Latest v","Android arm64 · v"," · In-app auto-update","Current version v","Android"],
+  ja:["最新版 v","Android arm64 · v"," · アプリ内自動更新","現在のバージョン v","Android版"],
+  ko:["최신 버전 v","Android arm64 · v"," · 앱 내 자동 업데이트","현재 버전 v","Android"]}[cur];
+  if(m){var mb=(m.size/1048576).toFixed(1);
+    document.getElementById("ver").textContent=L[0]+m.versionName;
+    document.getElementById("dlnote").textContent=L[1]+m.versionName+" · "+mb+" MB"+L[2];
+    document.getElementById("footver").textContent=L[3]+m.versionName;
+  }else if(window.__verInfo===null){document.getElementById("ver").textContent=L[4];}
+};
+function apply(code){
+  cur=code;localStorage.setItem("magic_lang",code);
+  var meta=LANGS.filter(function(l){return l.code===code})[0];
+  document.documentElement.lang=meta.html;document.title=meta.title;
+  walk(document.body);
+  document.querySelectorAll(".lang").forEach(function(b){b.classList.toggle("on",b.dataset.code===code)});
+  if(window.updCustom)try{updCustom()}catch(e){}
+  window.renderVer();
+}
+var bar=document.getElementById("langbar");
+LANGS.forEach(function(l){
+  var b=document.createElement("button");b.className="lang";b.type="button";b.dataset.code=l.code;b.textContent=l.label;
+  b.setAttribute("aria-label",l.label);
+  b.onclick=function(){apply(l.code)};
+  bar.appendChild(b);
+});
+apply(cur);
+})();
 </script>
 </body>
 </html>
