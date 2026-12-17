@@ -12,16 +12,19 @@ button:focus,button:active,a:focus,a:active{outline:none}
 button::selection,a::selection{background:transparent}
 .theme::selection,.theme *::selection{background:transparent}
 :root{--a:#4F8CFF;--b:#22D3EE;--ink:#1A1A2E;--sub:rgba(26,26,46,.65);--card:rgba(255,255,255,.22);--line:rgba(255,255,255,.65)}
-body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);min-height:100vh;overflow-x:hidden;transition:background .4s,color .4s;
+html,body{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
+html{position:relative}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);min-height:100vh;position:relative;touch-action:pan-y;transition:background .4s,color .4s;
 background:linear-gradient(160deg,#dbe9ff,#f3e8ff 45%,#ffe9d6)}
 body.dark{--ink:#fff;--sub:rgba(255,255,255,.7);--card:rgba(255,255,255,.09);--line:rgba(255,255,255,.3);
 background:linear-gradient(160deg,#0B1020,#141a33 55%,#1d1033)}
-.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.75;pointer-events:none;z-index:0;transition:background .4s}
+.bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;pointer-events:none;transition:background .4s}
 .o1{width:46vw;height:46vw;left:-12vw;top:-14vw;background:var(--s1,#9CC9FF)}
 .o2{width:40vw;height:40vw;right:-10vw;top:8vh;background:var(--s2,#A7F3D0)}
 .o3{width:42vw;height:42vw;left:-8vw;bottom:-16vw;background:var(--s3,#FFE2CC)}
 .o4{width:34vw;height:34vw;right:-6vw;bottom:6vh;background:var(--s4,#D8C8FF)}
-.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:28px 20px 70px}
+.wrap{position:relative;z-index:1;width:100%;max-width:1080px;margin:0 auto;padding:28px 20px 70px;overflow-x:clip}
 nav{display:flex;justify-content:space-between;align-items:center}
 .logo{display:flex;gap:12px;align-items:center;font-weight:800;font-size:22px;letter-spacing:-.5px}
 .mark{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;font-size:24px;font-weight:800;
@@ -45,8 +48,8 @@ display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink);transit
 .dot{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 2px 5px rgba(255,255,255,.7),0 6px 14px rgba(0,0,0,.18)}
 .shot{margin:34px auto 0;max-width:880px;border-radius:32px;padding:14px;background:var(--card);border:1px solid var(--line);
 backdrop-filter:blur(24px);box-shadow:0 30px 70px rgba(60,70,160,.22)}
-.shot img{width:100%;display:block;border-radius:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:54px}
+.shot img{width:100%;max-width:100%;height:auto;display:block;border-radius:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:18px;margin-top:54px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;backdrop-filter:blur(22px);
 box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 22px 48px rgba(60,70,160,.16)}
 .card h3{font-size:19px;margin-bottom:10px}
@@ -63,7 +66,7 @@ h2{text-align:center;font-size:clamp(28px,5vw,40px);margin-top:72px;letter-spaci
 .appicon{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:0 0 32px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 14px rgba(0,0,0,.18)}
 .appicon svg{width:19px;height:19px;display:block}
 .appnote{margin-top:16px;font-size:14px;color:var(--sub)}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px;align-items:stretch}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:18px;margin-top:34px;align-items:stretch}
 .plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 24px;backdrop-filter:blur(22px);
 box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 22px 48px rgba(60,70,160,.16);display:flex;flex-direction:column}
 .plan.hot{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 0 0 2px var(--a),0 26px 56px rgba(80,110,255,.3)}
@@ -77,8 +80,8 @@ font-size:12px;font-weight:700;padding:5px 16px;border-radius:999px;white-space:
 .plan ul{list-style:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:14px;line-height:2}
 .plan ul li::before{content:"✓ ";color:var(--a);font-weight:800}
 .plannote{text-align:center;margin-top:20px;font-size:14px;color:var(--sub)}
-.sliderwrap{margin-top:16px}
-.sliderwrap input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:999px;outline:none;cursor:pointer;
+.sliderwrap{margin-top:16px;max-width:100%;overflow:hidden;padding:4px 2px}
+.sliderwrap input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;max-width:100%;height:8px;border-radius:999px;outline:none;cursor:pointer;touch-action:pan-y;
 background:linear-gradient(90deg,var(--a),var(--b))}
 .sliderwrap input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:50%;
 background:#fff;border:2px solid var(--a);box-shadow:0 6px 16px rgba(60,70,160,.35);cursor:pointer}
@@ -89,7 +92,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 </style>
 </head>
 <body>
-<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div>
+<div class="bg"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div></div>
 <div class="wrap">
 <nav><div class="logo"><div class="mark">M</div>Magic</div><div class="ver" id="ver">最新版 …</div></nav>
 
