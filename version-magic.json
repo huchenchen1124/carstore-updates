@@ -1,1 +1,1 @@
-{"versionCode": 16, "versionName": "1.15", "notes": "Magic 1.15：修复全局组节点空白，订阅节点解析兼容 name 非首字段/BOM/引用组，节点列表不再空白", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27370296, "md5": "347a3a87086ffd15027d435d95e2dd59", "forceUpdate": false}
+{"versionCode": 17, "versionName": "1.16", "notes": "Magic 1.16：每个节点显示延迟，未测显示待测，测速后逐个更新 ms 并按快慢变色；含全局组节点空白修复", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27374392, "md5": "5c3a89e39c69fdbc6a3a0176492509d8", "forceUpdate": false}
