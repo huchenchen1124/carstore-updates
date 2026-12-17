@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google" content="notranslate">
 <title>Magic Official Site</title>
 <meta name="description" content="Magic Android client: connect to a node and easily use Telegram, ChatGPT, Grok, Gemini, Claude, Muse and Google. One-tap connect, fastest-node speed test, smart routing, four glass themes, free download with auto-update.">
 <meta property="og:title" content="Magic Official Site">
@@ -128,7 +129,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="langbar" id="langbar" aria-label="Language"></div>
 
 <section class="hero">
-<h1>Magic <span>官网</span></h1>
+<h1>Magic <span id="heroSuffix">官网</span></h1>
 <p class="tag">连上节点，世界打开。<br>Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。</p>
 <div class="apps">
 <span class="app">Telegram 电报</span><span class="app">ChatGPT</span><span class="app">Grok</span><span class="app">Gemini</span><span class="app">Claude</span><span class="app">Muse</span><span class="app">谷歌</span>
@@ -205,9 +206,9 @@ var THEMES=[
 {name:"深空黑紫",img:"magic-theme-deep.jpg",a:"#8B5CF6",b:"#3B82F6",s:["#3B82F6","#06B6D4","#D946EF","#8B5CF6"],dark:true}];
 window.__themeIdx=0;
 var SHOTNAMES={zh:["冰蓝青","薄荷绿","日落橙粉","深空黑紫"],en:["Ice Blue","Mint Green","Sunset","Deep Space"],ja:["アイスブルー","ミントグリーン","サンセット","ディープスペース"],ko:["아이스 블루","민트 그린","선셋","딥 스페이스"]};
-function updShot(){
+function updShot(lang){
   var t=THEMES[window.__themeIdx||0],img=document.getElementById("themeShot");
-  var lg=localStorage.getItem("magic_lang_v2")||"en";
+  var lg=lang||window.__lang||"en";try{if(!lang&&!window.__lang)lg=localStorage.getItem("magic_lang_v2")||"en";}catch(e){}
   var src=(lg==="zh")?t.img:t.img.replace(".jpg","-en.jpg");
   if(img&&img.getAttribute("src")!==src){img.style.opacity="0";img.onload=function(){img.style.opacity="1"};img.src=src;}
   var cap=document.getElementById("shotCap");
@@ -233,7 +234,7 @@ THEMES.forEach(function(t,i){
 });
 var cr=document.getElementById("customRange");
 function fmtPrice(cny){
-  var lg=localStorage.getItem("magic_lang_v2")||"en";
+  var lg=window.__lang||"en";try{if(!window.__lang)lg=localStorage.getItem("magic_lang_v2")||"en";}catch(e){}
   if(lg==="zh")return "¥"+cny;
   return "CNY "+cny+" (≈US$"+(cny/7.2).toFixed(1)+")";
 }
@@ -244,7 +245,7 @@ window.renderPrices=function(){
 };
 function updCustom(){
   var gb=+cr.value;
-  var _lg=localStorage.getItem("magic_lang_v2")||"en";var _per={zh:" / 月",en:" / month",ja:" / 月",ko:" / 월"}[_lg]||" / 月";document.getElementById("customTraffic").textContent=gb+" GB"+_per;
+  var _lg=window.__lang||"en";try{if(!window.__lang)_lg=localStorage.getItem("magic_lang_v2")||"en";}catch(e){}var _per={zh:" / 月",en:" / month",ja:" / 月",ko:" / 월"}[_lg]||" / 月";document.getElementById("customTraffic").textContent=gb+" GB"+_per;
   var price=Math.round(gb*0.01)+5;
   var cp=document.getElementById("customPrice");cp.dataset.cny=price;cp.textContent=fmtPrice(price);
   if(window.renderPrices)window.renderPrices();
@@ -415,14 +416,18 @@ ko:{
 "Magic · 清透 · 轻盈 · 智能分流":"Magic · 투명함 · 가벼움 · 스마트 라우팅",
 "实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。":"실제 속도와 가용성은 노드 품질에 따라 다릅니다. 가장 낮은 지연 노드를 선택하세요."
 }};
-var cur=localStorage.getItem("magic_lang_v2")||"en";
+var cur="en";try{cur=localStorage.getItem("magic_lang_v2")||"en";}catch(e){}
 if(!LANGS.some(function(l){return l.code===cur}))cur="en";
 var orig=new WeakMap();
+var REV={};
+Object.keys(T).forEach(function(lg){Object.keys(T[lg]).forEach(function(k){var v=T[lg][k];if(!(v in REV))REV[v]=k;});});
 function walk(node){
   if(node.nodeType===3){
     if(!orig.has(node))orig.set(node,node.nodeValue);
     var o=orig.get(node),key=o.trim();
-    if(cur!=="zh"&&T[cur]&&T[cur][key])node.nodeValue=o.replace(key,T[cur][key]);
+    var src=(key in REV&&!(T.en&&key in T.en))?REV[key]:key;
+    if(cur==="zh")node.nodeValue=(src!==key)?o.replace(key,src):o;
+    else if(T[cur]&&T[cur][src])node.nodeValue=o.replace(key,T[cur][src]);
     else node.nodeValue=o;
     return;
   }
@@ -445,14 +450,15 @@ window.renderVer=function(){
   }else if(window.__verInfo===null){document.getElementById("ver").textContent=L[4];}
 };
 function apply(code){
-  cur=code;localStorage.setItem("magic_lang_v2",code);
+  cur=code;window.__lang=code;try{localStorage.setItem("magic_lang_v2",code);}catch(e){}
   var meta=LANGS.filter(function(l){return l.code===code})[0];
   document.documentElement.lang=meta.html;document.title=meta.title;
   ["description","og:description","twitter:description"].forEach(function(n){var m=document.querySelector('meta[name="'+n+'"],meta[property="'+n+'"]');if(m)m.setAttribute("content",meta.desc);});
   ["og:title","twitter:title"].forEach(function(n){var m=document.querySelector('meta[name="'+n+'"],meta[property="'+n+'"]');if(m)m.setAttribute("content",meta.title);});
   walk(document.body);
+  var hs=document.getElementById("heroSuffix");if(hs)hs.textContent={zh:"官网",en:"Official Site",ja:"公式サイト",ko:"공식 사이트"}[code]||"Official Site";
   document.querySelectorAll(".lang").forEach(function(b){b.classList.toggle("on",b.dataset.code===code)});
-  if(window.updCustom)try{updCustom()}catch(e){} if(window.renderPrices)try{renderPrices()}catch(e){} if(window.updShot)try{updShot()}catch(e){}
+  if(window.updCustom)try{updCustom()}catch(e){} if(window.renderPrices)try{renderPrices()}catch(e){} if(window.updShot)try{updShot(code)}catch(e){}
   window.renderVer();
 }
 var bar=document.getElementById("langbar");
