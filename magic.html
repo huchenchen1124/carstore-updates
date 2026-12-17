@@ -88,6 +88,14 @@ background:#fff;border:2px solid var(--a);box-shadow:0 6px 16px rgba(60,70,160,.
 .sliderwrap input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid var(--a);
 box-shadow:0 6px 16px rgba(60,70,160,.35);cursor:pointer}
 .sliderends{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);margin-top:8px}
+.contact{max-width:680px;margin:30px auto 0;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px 26px;backdrop-filter:blur(22px);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 22px 48px rgba(60,70,160,.16)}
+.contact p{color:var(--sub);font-size:15px;line-height:1.65;margin-bottom:20px}
+.qqbtn{display:inline-flex;align-items:center;gap:12px;cursor:pointer;border:none;border-radius:999px;padding:16px 34px;color:#fff;font-size:18px;font-weight:700;font-family:inherit;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 18px 42px rgba(80,110,255,.4);text-shadow:0 1px 2px rgba(0,0,0,.18);transition:transform .25s;-webkit-appearance:none;appearance:none}
+.qqbtn:active{transform:scale(.97)}
+.qqbtn .qqnum{letter-spacing:1px}
+.contact .hint{margin-top:14px;font-size:13px;color:var(--sub)}
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:10;background:rgba(26,26,46,.88);color:#fff;font-size:15px;font-weight:600;padding:13px 26px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
 footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-height:1.9}
 </style>
 </head>
@@ -145,6 +153,13 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="step"><div class="num">3</div><p><b>测速连接</b> — 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。</p></div>
 </div>
 
+<h2>联系我们</h2>
+<div class="contact">
+<p>购买套餐、开通节点或使用问题，加 QQ 咨询。</p>
+<button class="qqbtn" id="qqBtn" type="button" aria-label="复制 QQ 号 5643959">💬 QQ <span class="qqnum">5643959</span></button>
+<div class="hint" id="qqHint">点一下复制 QQ 号</div>
+</div>
+
 <footer>Magic · 清透 · 轻盈 · 智能分流<br>实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。<br><span id="footver"></span></footer>
 </div>
 
@@ -181,6 +196,25 @@ fetch("version-magic.json?t="+Date.now()).then(function(r){return r.json()}).the
   document.getElementById("dlnote").textContent="安卓 arm64 · v"+m.versionName+" · "+mb+" MB · 应用内自动更新";
   document.getElementById("footver").textContent="当前版本 v"+m.versionName;
 }).catch(function(){document.getElementById("ver").textContent="安卓版";});
+var QQ="5643959";
+function showToast(msg){
+  var t=document.getElementById("toast");
+  if(!t){t=document.createElement("div");t.id="toast";t.className="toast";document.body.appendChild(t);}
+  t.textContent=msg;t.classList.add("show");
+  clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2200);
+}
+document.getElementById("qqBtn").addEventListener("click",function(){
+  function done(){showToast("QQ 号已复制："+QQ);document.getElementById("qqHint").textContent="已复制，去 QQ 添加好友吧";}
+  function fallback(){
+    var ta=document.createElement("textarea");ta.value=QQ;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");done();}catch(e){showToast("复制失败，请长按记下："+QQ);}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(QQ).then(done).catch(fallback);
+  }else{fallback();}
+});
 </script>
 </body>
 </html>
