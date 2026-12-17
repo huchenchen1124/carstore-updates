@@ -1,1 +1,1 @@
-{"versionCode": 24, "versionName": "1.23", "notes": "Magic 1.23 测速只转圈+Magic官网+长按配置卡同步订阅", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27390776, "md5": "86c6bcea67e9f90c92731b0c182c4f75", "forceUpdate": false}
+{"versionCode": 25, "versionName": "1.24", "notes": "Magic 1.24 修复未连接测速内核启动失败：同主内核启动方式+动态端口+重试+日志", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27394872, "md5": "8cdd76ef0054c5b2aed0deca44f263c5", "forceUpdate": false}
