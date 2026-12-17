@@ -7,19 +7,23 @@
 <meta name="description" content="Magic 安卓客户端：连上节点即可畅用 Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌。一键连接、选最快节点、智能分流国内不绕路、四主题玻璃界面、免费下载自动更新。">
 <link rel="icon" type="image/png" sizes="64x64" href="magic-favicon.png">
 <link rel="apple-touch-icon" sizes="192x192" href="magic-icon-192.png">
-<meta property="og:image" content="magic-icon.png">
+<meta property="og:image" content="magic-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 button,a{-webkit-tap-highlight-color:transparent;outline:none;-webkit-user-select:none;user-select:none}
 button:focus,button:active,a:focus,a:active{outline:none}
 button::selection,a::selection{background:transparent}
 .theme::selection,.theme *::selection{background:transparent}
-:root{--a:#4F8CFF;--b:#22D3EE;--ink:#1A1A2E;--sub:rgba(26,26,46,.65);--card:rgba(255,255,255,.22);--line:rgba(255,255,255,.65)}
+:root{--a:#4F8CFF;--b:#22D3EE;--ink:#1A1A2E;--sub:rgba(26,26,46,.65);--cardsub:rgba(26,26,46,.86);--card:rgba(255,255,255,.22);--line:rgba(255,255,255,.65)}
 html,body{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
 html{position:relative}
 body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);min-height:100vh;position:relative;touch-action:pan-y;transition:background .4s,color .4s;
 background:linear-gradient(160deg,#dbe9ff,#f3e8ff 45%,#ffe9d6)}
-body.dark{--ink:#fff;--sub:rgba(255,255,255,.7);--card:rgba(255,255,255,.09);--line:rgba(255,255,255,.3);
+body.dark{--ink:#fff;--sub:rgba(255,255,255,.7);--cardsub:rgba(255,255,255,.88);--card:rgba(255,255,255,.09);--line:rgba(255,255,255,.3);
 background:linear-gradient(160deg,#0B1020,#141a33 55%,#1d1033)}
 .bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;pointer-events:none;transition:background .4s}
@@ -41,7 +45,7 @@ box-shadow:0 12px 30px rgba(80,110,255,.35)}
 h1{font-size:clamp(52px,10vw,96px);letter-spacing:-2px;line-height:1.02}
 h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
 .tag{margin:18px auto 8px;font-size:clamp(17px,3vw,22px);color:var(--sub);max-width:640px;line-height:1.6}
-.dl{display:inline-block;margin-top:26px;padding:17px 46px;border-radius:999px;color:#fff;font-size:19px;font-weight:700;text-decoration:none;
+.dl{display:inline-block;white-space:nowrap;margin-top:26px;padding:17px 46px;border-radius:999px;color:#fff;font-size:19px;font-weight:700;text-decoration:none;
 background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 18px 42px rgba(80,110,255,.4);text-shadow:0 1px 2px rgba(0,0,0,.18);transition:transform .25s}
 .dl:active{transform:scale(.97)}
 .dlnote{margin-top:14px;font-size:13px;color:var(--sub)}
@@ -55,14 +59,15 @@ display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink);transit
 .dot{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 2px 5px rgba(255,255,255,.7),0 6px 14px rgba(0,0,0,.18)}
 .shot{margin:34px auto 0;max-width:440px;border-radius:32px;padding:14px;background:var(--card);border:1px solid var(--line);
 backdrop-filter:blur(24px);box-shadow:0 30px 70px rgba(60,70,160,.22)}
-.shot img{width:100%;max-width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top center;display:block;border-radius:22px;transition:opacity .25s}
+.shot img{width:100%;max-width:100%;height:auto;object-fit:contain;display:block;border-radius:22px;transition:opacity .25s}
 .shotcap{margin-top:12px;font-size:15px;font-weight:700;color:var(--sub)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:18px;margin-top:54px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:54px}
+@media(max-width:640px){.grid{gap:12px}.card{padding:18px}.card h3{font-size:16px}.card p{font-size:13.5px}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;backdrop-filter:blur(22px);
 box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 22px 48px rgba(60,70,160,.16)}
 .card h3{font-size:19px;margin-bottom:10px}
-.card p{color:var(--sub);line-height:1.65;font-size:15px}
-.ic{font-size:26px;margin-bottom:14px}
+.card p{color:var(--cardsub);line-height:1.65;font-size:15px}
+.ic{margin-bottom:14px;color:var(--a)}.ic svg{width:36px;height:36px;display:block;fill:rgba(255,255,255,.22);stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 6px 12px rgba(80,110,255,.28))}
 h2{text-align:center;font-size:clamp(28px,5vw,40px);margin-top:72px;letter-spacing:-1px}
 .steps{max-width:680px;margin:30px auto 0;display:grid;gap:14px}
 .step{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;backdrop-filter:blur(20px)}
@@ -104,6 +109,7 @@ box-shadow:0 6px 16px rgba(60,70,160,.35);cursor:pointer}
 .toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:10;background:rgba(26,26,46,.88);color:#fff;font-size:15px;font-weight:600;padding:13px 26px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 16px 40px rgba(0,0,0,.3)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .trust{max-width:680px;margin:30px auto 0;display:grid;gap:14px;text-align:left}.trust details{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 22px;backdrop-filter:blur(20px)}.trust summary{cursor:pointer;font-weight:700;font-size:16px}.trust p{color:var(--sub);line-height:1.7;font-size:14px;margin-top:10px;word-break:break-all}
+.planfaq{max-width:760px;margin:14px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 20px;backdrop-filter:blur(20px)}.planfaq summary{cursor:pointer;font-weight:700}.planfaq p{color:var(--sub);line-height:1.7;font-size:14px;margin-top:8px}.contactbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.tgbtn{text-decoration:none}
 footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-height:1.9}
 </style>
 </head>
@@ -112,7 +118,6 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <div class="wrap">
 <nav><div class="logo"><img class="mark" src="magic-icon-192.png" alt="Magic 玻璃 M 图标">Magic</div><div class="ver" id="ver">最新版 …</div></nav>
 <div class="langbar" id="langbar" aria-label="Language"></div>
-<p class="appnote" id="langnote" style="text-align:center">连上节点，世界打开。</p>
 
 <section class="hero">
 <h1>Magic <span>官网</span></h1>
@@ -121,7 +126,7 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <span class="app">Telegram 电报</span><span class="app">ChatGPT</span><span class="app">Grok</span><span class="app">Gemini</span><span class="app">Claude</span><span class="app">Muse</span><span class="app">谷歌</span>
 </div>
 <p class="appnote">一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。</p>
-<a class="dl" href="magic.apk" download>免费下载 Magic 安卓版</a>
+<a class="dl" href="magic.apk" download>下载安卓版</a>
 <div class="dlnote" id="dlnote">安卓 arm64 · 免费下载 · 应用内自动更新</div>
 <div class="dlnote">软件免费，节点需订阅套餐</div>
 
@@ -132,31 +137,27 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <h2>套餐价格</h2>
 <div class="plans">
 <div class="plan"><h3>轻量版</h3><div class="traffic">128 GB / 月</div>
-<div class="price"><b class="priceval" data-cny="39">¥39</b> <span class="per">/ 年付</span><br><b class="priceval" data-cny="59">¥59</b> <span class="per">/ 两年付</span></div>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<div class="price"><b class="priceval" data-cny="39">¥39</b> <span class="per">/ 年付</span><br><b class="priceval" data-cny="59">¥59</b> <span class="per">/ 两年付</span></div></div>
 <div class="plan"><h3>标准版</h3><div class="traffic">512 GB / 月</div>
-<div class="price"><b class="priceval" data-cny="29">¥29</b> <span class="per">/ 季付</span><br><b class="priceval" data-cny="69">¥69</b> <span class="per">/ 年付</span></div>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<div class="price"><b class="priceval" data-cny="29">¥29</b> <span class="per">/ 季付</span><br><b class="priceval" data-cny="69">¥69</b> <span class="per">/ 年付</span></div></div>
 <div class="plan hot"><div class="badge">年付推荐</div><h3>高级版</h3><div class="traffic">1024 GB / 月</div>
-<div class="price"><b class="priceval" data-cny="19">¥19</b> <span class="per">/ 月付</span><br><b class="priceval" data-cny="119">¥119</b> <span class="per">/ 年付</span></div>
-<p class="diff">年付折合每月约 ¥9.9，比自选月付更划算，适合长期用。</p>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<div class="price"><b class="priceval" data-cny="119">¥119</b> <span class="per">/ 年付</span></div>
+<p class="diff">年付折合每月约 ¥9.9，比自选月付更划算，适合长期用。</p></div>
 <div class="plan"><h3>自选版</h3><div class="traffic" id="customTraffic">1024 GB / 月</div>
 <div class="price"><b id="customPrice" class="priceval" data-cny="15">¥15</b> <span class="per">/ 月付</span></div>
 <div class="sliderwrap"><input type="range" id="customRange" min="1024" max="10240" step="512" value="1024" aria-label="自选流量">
-<div class="sliderends"><span>1024 GB</span><span>10240 GB</span></div></div><p class="diff">只按月付，流量随滑块增减：每加 512 GB，月价加 ¥5。适合需要超过 1024 GB 或想灵活加量的人。</p>
-<ul><li>节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等</li><li>解锁流媒体与 AI</li><li>不限速</li><li>不限设备</li></ul></div>
+<div class="sliderends"><span>1024 GB</span><span>10240 GB</span></div></div></div>
 </div>
-<p class="plannote">所有套餐均解锁流媒体与 AI、不限速、不限设备。高级版与自选版同为 1024 GB 起：高级年付更便宜，自选只月付、加量灵活。</p>
-<p class="plannote">「不限速」指套餐不设速率上限，「不限设备」指不限制同时使用的设备数量；实际速度与可用性取决于节点质量、本地网络与所选地区，选延迟最低的节点体验最佳。</p>
+<p class="plannote">节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等 · 所有套餐均解锁流媒体与 AI、不限速、不限设备 · 高级版与自选版同为 1024 GB 起，高级年付更便宜，自选只月付、每加 512 GB 月价加 ¥5。</p>
+<details class="planfaq"><summary>不限速 / 不限设备是什么意思？</summary><p>「不限速」指套餐不设速率上限，「不限设备」指不限制同时使用的设备数量；实际速度与可用性取决于节点质量、本地网络与所选地区，选延迟最低的节点体验最佳。</p></details>
 
 <div class="grid">
-<div class="card"><div class="ic">🧊</div><h3>立体玻璃</h3><p>柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。</p></div>
-<div class="card"><div class="ic">🎨</div><h3>四套主题</h3><p>冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。</p></div>
-<div class="card"><div class="ic">🧭</div><h3>智能分流</h3><p>国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。</p></div>
-<div class="card"><div class="ic">⚡</div><h3>真实测速</h3><p>不用先连接，一键测每个节点真实延迟，自动标出最低的，选好再连不踩坑。</p></div>
-<div class="card"><div class="ic">🔗</div><h3>订阅导入</h3><p>粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。</p></div>
-<div class="card"><div class="ic">🔄</div><h3>自动更新</h3><p>启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 41 14v20L24 43 7 34V14Z"/><path d="M7 14l17 9 17-9M24 23v20"/></svg></div><h3>立体玻璃</h3><p>柔和光场打底，玻璃卡片清透透色，同心圆角与水滴胶囊动画，120fps 丝滑流畅。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="17" r="9"/><circle cx="32" cy="17" r="9"/><circle cx="17" cy="32" r="9"/><circle cx="32" cy="32" r="9"/></svg></div><h3>四套主题</h3><p>冰蓝青、薄荷绿、日落橙粉、深空黑紫，一键切换记住选择，也可跟随系统深浅。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="m31 17-4 10-10 4 4-10Z"/></svg></div><h3>智能分流</h3><p>国内直连不绕路、国外走节点，刷国内应用不卡、开国外应用顺畅。也可全局或直连，地区中文显示。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M27 4 11 27h11l-3 17 18-25H25Z"/></svg></div><h3>真实测速</h3><p>不用先连接，一键测每个节点真实延迟，自动标出最低的，选好再连不踩坑。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 28a8 8 0 0 0 11 0l7-7a8 8 0 1 0-11-11l-3 3"/><path d="M28 20a8 8 0 0 0-11 0l-7 7a8 8 0 1 0 11 11l3-3"/></svg></div><h3>订阅导入</h3><p>粘贴你的订阅链接即可导入，节点、策略组、流量与到期信息全中文展示。</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M40 24a16 16 0 1 1-5-11"/><path d="M40 5v9h-9"/></svg></div><h3>自动更新</h3><p>启动静默检查新版，工具页一键检查更新，下载校验后覆盖安装，数据不丢。</p></div>
 </div>
 
 <h2>三步开始</h2>
@@ -171,13 +172,14 @@ footer{text-align:center;margin-top:76px;color:var(--sub);font-size:13px;line-he
 <details><summary>隐私政策</summary><p>Magic 不要求注册账号，不收集姓名、手机号等身份信息。订阅链接与节点配置只保存在你的设备本地，用于连接你自己的节点；请勿把订阅链接发给他人。应用内检查更新时会请求更新服务器获取版本号与安装包。连接产生的流量经你所选节点转发，节点服务方可能按其自身政策记录连接信息，使用前请确认你信任该节点来源。</p></details>
 <details><summary>用户协议</summary><p>Magic 是免费提供的安卓客户端软件，节点服务需另行订阅套餐后使用。你应合法合规使用本软件与节点服务，不得用于违法活动；因违规使用产生的后果由使用者自行承担。软件按现状提供，我们会持续修复问题，但不对第三方节点速度、可用性作保证。</p></details>
 <details><summary>退款规则</summary><p>套餐开通后如节点无法使用，先联系客服排查；确认是我们这边的问题且无法修复的，可按未使用天数比例退款。已正常使用、流量已消耗或因本地网络/设备原因无法使用的，原则上不退款，具体以客服核实结果为准。</p></details>
-<details open><summary>下载校验</summary><p><span id="trustver">版本号 …</span><br><span id="trustsize">文件大小 …</span><br><span id="trustmd5">安装包 MD5 校验值 …</span></p></details>
+<details open><summary>下载校验</summary><p><span id="trustver">版本号 …</span><br><span id="trustsize">文件大小 …</span><br><span id="trustmd5">安装包 MD5 校验值 …</span><br><span id="trustsha">SHA-256: 3a679911ded5669bf9b858d5eb470ea75784f777b4c77a8af3ac38bbde7a8795</span></p></details>
 </div>
 
 <h2>联系我们</h2>
 <div class="contact">
 <p>购买套餐、开通节点或使用问题，加 QQ 咨询。</p>
-<button class="qqbtn" id="qqBtn" type="button" aria-label="复制 QQ 号 5643959">💬 QQ <span class="qqnum">5643959</span></button>
+<div class="contactbtns"><button class="qqbtn" id="qqBtn" type="button" aria-label="复制 QQ 号 5643959">💬 QQ <span class="qqnum">5643959</span></button>
+<a class="qqbtn tgbtn" id="tgBtn" href="#" aria-label="Telegram">✈ Telegram</a></div>
 <div class="hint" id="qqHint">点一下复制 QQ 号</div>
 </div>
 
@@ -259,6 +261,9 @@ document.getElementById("qqBtn").addEventListener("click",function(){
     navigator.clipboard.writeText(QQ).then(done).catch(fallback);
   }else{fallback();}
 });
+document.getElementById("tgBtn").addEventListener("click",function(e){
+  if(this.getAttribute("href")==="#"){e.preventDefault();showToast("Telegram 链接待补充");}
+});
 </script>
 <script>
 (function(){
@@ -268,7 +273,7 @@ var LANGS=[{code:"zh",label:"中文",html:"zh-CN",title:"Magic 官网"},
 {code:"ko",label:"한국어",html:"ko",title:"Magic 공식 사이트"}];
 var T={
 en:{
-"软件免费，节点需订阅套餐":"The app is free; nodes require a subscription plan.",
+"软件免费，节点需订阅套餐":"Free app · nodes require a subscription plan",
 "「不限速」指套餐不设速率上限，「不限设备」指不限制同时使用的设备数量；实际速度与可用性取决于节点质量、本地网络与所选地区，选延迟最低的节点体验最佳。":"“No speed limit” means the plan sets no rate cap; “unlimited devices” means no limit on simultaneous devices. Actual speed and availability depend on node quality, your local network and chosen region — pick the lowest-latency node.",
 "隐私与条款":"Privacy & Terms","隐私政策":"Privacy Policy",
 "Magic 不要求注册账号，不收集姓名、手机号等身份信息。订阅链接与节点配置只保存在你的设备本地，用于连接你自己的节点；请勿把订阅链接发给他人。应用内检查更新时会请求更新服务器获取版本号与安装包。连接产生的流量经你所选节点转发，节点服务方可能按其自身政策记录连接信息，使用前请确认你信任该节点来源。":"Magic requires no account and collects no name, phone number or other identity information. Your subscription link and node configuration stay on your device and are used only to connect to your own nodes; do not share your subscription link. Update checks request the version and installer from the update server. Traffic is forwarded through your chosen node, whose provider may log connection data under its own policy — make sure you trust the node source.",
@@ -278,11 +283,11 @@ en:{
 "套餐开通后如节点无法使用，先联系客服排查；确认是我们这边的问题且无法修复的，可按未使用天数比例退款。已正常使用、流量已消耗或因本地网络/设备原因无法使用的，原则上不退款，具体以客服核实结果为准。":"If nodes do not work after activation, contact support first. If the fault is ours and cannot be fixed, we refund pro-rata for unused days. Plans already used normally, traffic consumed, or issues caused by your local network/device are generally non-refundable, subject to support verification.",
 "下载校验":"Download Verification","版本号 …":"Version …","文件大小 …":"File size …","安装包 MD5 校验值 …":"Installer MD5 checksum …",
 "最新版 …":"Latest …","官网":"Official Site",
-"连上节点，世界打开。":"Connect to a node, open the world",
+"连上节点，世界打开。":"Connect to a node, open the world.",
 "Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。":"Telegram, ChatGPT, Grok, Gemini, Claude, Muse and Google — connect easily and browse smoothly.",
 "Telegram 电报":"Telegram","谷歌":"Google",
 "一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。":"One-tap speed test to pick the fastest node, one-tap connect; smart routing keeps domestic traffic direct.",
-"免费下载 Magic 安卓版":"Download Magic for Android — Free",
+"下载安卓版":"Download for Android",
 "安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · Free download · In-app auto-update",
 "冰蓝青":"Ice Blue","薄荷绿":"Mint Green","日落橙粉":"Sunset","深空黑紫":"Deep Space",
 "套餐价格":"Pricing","轻量版":"Lite","标准版":"Standard","高级版":"Premium","自选版":"Custom","年付推荐":"Best annual value",
@@ -305,6 +310,8 @@ en:{
 "测速连接":"Test & Connect","— 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。":"— Run the speed test on the Proxy page, pick the lowest-latency node, then connect from the dashboard.",
 "联系我们":"Contact Us","购买套餐、开通节点或使用问题，加 QQ 咨询。":"For plans, node activation or support, contact us on QQ.",
 "点一下复制 QQ 号":"Tap to copy the QQ number",
+"节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等 · 所有套餐均解锁流媒体与 AI、不限速、不限设备 · 高级版与自选版同为 1024 GB 起，高级年付更便宜，自选只月付、每加 512 GB 月价加 ¥5。":"Node regions: USA / Malaysia / Singapore / Japan / Korea / Netherlands / UK / Hong Kong and more · All plans unlock streaming & AI, with no speed limit and unlimited devices · Premium and Custom both start at 1024 GB; Premium annual is cheaper, Custom is monthly-only (+CNY 5/month per extra 512 GB).",
+"不限速 / 不限设备是什么意思？":"What do no speed limit / unlimited devices mean?",
 "Magic · 清透 · 轻盈 · 智能分流":"Magic · Clear · Light · Smart Routing",
 "实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。":"Actual speed and availability depend on your node quality; choose the lowest-latency node for the best experience."
 },
@@ -323,7 +330,7 @@ ja:{
 "Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。":"Telegram、ChatGPT、Grok、Gemini、Claude、Muse、Google——かんたんに接続、快適にネット。",
 "Telegram 电报":"Telegram","谷歌":"Google",
 "一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。":"ワンタップ速度テストで最速ノードを選び、ワンタップ接続。スマート振り分けで国内は直接接続。",
-"免费下载 Magic 安卓版":"Magic Android版を無料ダウンロード",
+"下载安卓版":"Android版をダウンロード",
 "安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · 無料ダウンロード · アプリ内自動更新",
 "冰蓝青":"アイスブルー","薄荷绿":"ミントグリーン","日落橙粉":"サンセット","深空黑紫":"ディープスペース",
 "套餐价格":"料金プラン","轻量版":"ライト","标准版":"スタンダード","高级版":"プレミアム","自选版":"カスタム","年付推荐":"年払いがおすすめ",
@@ -346,6 +353,8 @@ ja:{
 "测速连接":"テスト＆接続","— 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。":"— 「プロキシ」ページで速度テストし、最小遅延のノードを選んでダッシュボードから接続。",
 "联系我们":"お問い合わせ","购买套餐、开通节点或使用问题，加 QQ 咨询。":"プラン購入、ノード開通、サポートはQQでお問い合わせください。",
 "点一下复制 QQ 号":"タップしてQQ番号をコピー",
+"节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等 · 所有套餐均解锁流媒体与 AI、不限速、不限设备 · 高级版与自选版同为 1024 GB 起，高级年付更便宜，自选只月付、每加 512 GB 月价加 ¥5。":"ノード地域：アメリカ / マレーシア / シンガポール / 日本 / 韓国 / オランダ / イギリス / 香港など · 全プラン、ストリーミング＆AI対応・速度制限なし・端末数無制限 · プレミアムとカスタムはどちらも1024 GBから。プレミアム年払いが安く、カスタムは月払いのみ（512 GB追加ごとに月額CNY 5）。",
+"不限速 / 不限设备是什么意思？":"速度制限なし／端末数無制限とは？",
 "Magic · 清透 · 轻盈 · 智能分流":"Magic · 透明感 · 軽やか · スマート振り分け",
 "实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。":"実際の速度と可用性はノード品質によります。最小遅延のノードがおすすめです。"
 },
@@ -364,7 +373,7 @@ ko:{
 "Telegram 电报、ChatGPT、Grok、Gemini、Claude、Muse、谷歌——轻松连上，畅快上网。":"Telegram, ChatGPT, Grok, Gemini, Claude, Muse, Google——쉽게 연결하고 쾌적하게 사용하세요.",
 "Telegram 电报":"Telegram","谷歌":"Google",
 "一键测速选最快节点，一键连接；智能分流，国内不绕路、国外走节点。":"원탭 속도 테스트로 가장 빠른 노드를 고르고 원탭 연결. 스마트 라우팅으로 국내 트래픽은 직접 연결.",
-"免费下载 Magic 安卓版":"Magic 안드로이드 무료 다운로드",
+"下载安卓版":"Android용 다운로드",
 "安卓 arm64 · 免费下载 · 应用内自动更新":"Android arm64 · 무료 다운로드 · 앱 내 자동 업데이트",
 "冰蓝青":"아이스 블루","薄荷绿":"민트 그린","日落橙粉":"선셋","深空黑紫":"딥 스페이스",
 "套餐价格":"요금제","轻量版":"라이트","标准版":"스탠다드","高级版":"프리미엄","自选版":"커스텀","年付推荐":"연간 추천",
@@ -387,6 +396,8 @@ ko:{
 "测速连接":"테스트 & 연결","— 「代理」页一键测速选延迟最低的节点，回到仪表盘点连接。":"— '프록시' 페이지에서 속도 테스트 후 가장 낮은 지연 노드를 골라 대시보드에서 연결하세요.",
 "联系我们":"문의하기","购买套餐、开通节点或使用问题，加 QQ 咨询。":"요금제 구매, 노드 개통, 사용 문의는 QQ로 연락하세요.",
 "点一下复制 QQ 号":"탭하여 QQ 번호 복사",
+"节点地区：美国 / 马来西亚 / 新加坡 / 日本 / 韩国 / 荷兰 / 英国 / 香港等 · 所有套餐均解锁流媒体与 AI、不限速、不限设备 · 高级版与自选版同为 1024 GB 起，高级年付更便宜，自选只月付、每加 512 GB 月价加 ¥5。":"노드 지역: 미국 / 말레이시아 / 싱가포르 / 일본 / 한국 / 네덜란드 / 영국 / 홍콩 등 · 모든 요금제 스트리밍 & AI 지원, 속도 제한 없음, 기기 무제한 · 프리미엄과 커스텀 모두 1024 GB부터이며 프리미엄 연간이 더 저렴하고, 커스텀은 월간 전용입니다(512 GB 추가마다 월 CNY 5).",
+"不限速 / 不限设备是什么意思？":"속도 제한 없음 / 기기 무제한이란?",
 "Magic · 清透 · 轻盈 · 智能分流":"Magic · 투명함 · 가벼움 · 스마트 라우팅",
 "实际速度与可用性取决于你的节点质量，选延迟最低的节点体验最佳。":"실제 속도와 가용성은 노드 품질에 따라 다릅니다. 가장 낮은 지연 노드를 선택하세요."
 }};
@@ -416,7 +427,7 @@ window.renderVer=function(){
     document.getElementById("dlnote").textContent=L[1]+m.versionName+" · "+mb+" MB"+L[2];
     document.getElementById("footver").textContent=L[3]+m.versionName;
     var tv=document.getElementById("trustver"),ts=document.getElementById("trustsize"),tm=document.getElementById("trustmd5");
-    if(tv)tv.textContent=L[5]+m.versionName; if(ts)ts.textContent=L[6]+mb+" MB ("+m.size+" bytes)"; if(tm)tm.textContent="MD5: "+(m.md5||"—");
+    if(tv)tv.textContent=L[5]+m.versionName; if(ts)ts.textContent=L[6]+mb+" MB ("+m.size+" bytes)"; if(tm)tm.textContent="MD5: "+(m.md5||"—"); var tsh=document.getElementById("trustsha"); if(tsh&&m.sha256)tsh.textContent="SHA-256: "+m.sha256;
   }else if(window.__verInfo===null){document.getElementById("ver").textContent=L[4];}
 };
 function apply(code){
