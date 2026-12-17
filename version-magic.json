@@ -1,1 +1,1 @@
-{"versionCode": 33, "versionName": "1.32", "notes": "Magic 1.32 修复连接没网真根源：内核TUN读系统packages.xml被拒导致TUN监听失败，已重定向到应用自备包表", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27407160, "md5": "841eca5bdc028e917d5e8f4ff0386fb2", "forceUpdate": false}
+{"versionCode": 34, "versionName": "1.33", "notes": "Magic 1.33 工具页新增联系我们，点击复制 QQ 号", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27407160, "md5": "5f5e875d33a92aeb5b3a8f3ce79c03af", "forceUpdate": false}
