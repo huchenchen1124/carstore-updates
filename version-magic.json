@@ -1,1 +1,1 @@
-{"versionCode": 27, "versionName": "1.26", "notes": "Magic 1.26 修复连不上：补前台服务权限、连接失败彻底撤VPN不留图标、失败原因提示、节点选择同步到内核", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27394872, "md5": "bbd10b23a3f41ae931aa96d7f3c5227f", "forceUpdate": false}
+{"versionCode": 28, "versionName": "1.27", "notes": "Magic 1.27 四主题按钮明亮渐变去暗砖红、状态联动、内容穿过底部导航渐变遮罩、进度条与切换描边", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27394872, "md5": "0f7b90adf9b189ec371a00640f1933e0", "forceUpdate": false}
