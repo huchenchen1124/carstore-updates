@@ -1,1 +1,1 @@
-{"versionCode": 25, "versionName": "1.24", "notes": "Magic 1.24 修复未连接测速内核启动失败：同主内核启动方式+动态端口+重试+日志", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27394872, "md5": "8cdd76ef0054c5b2aed0deca44f263c5", "forceUpdate": false}
+{"versionCode": 26, "versionName": "1.25", "notes": "Magic 1.25 修复测速全部超时：DoH解析节点域名防其他VPN劫持DNS、测速超时放宽到8秒、https备用测速地址", "apkUrl": "https://huchenchen1124.github.io/carstore-updates/magic.apk", "size": 27394872, "md5": "6ed36a7a864d851791d99449aff0d29c", "forceUpdate": false}
