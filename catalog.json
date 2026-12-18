@@ -391,8 +391,8 @@
    "name": "芒果TV",
    "desc": "湖南卫视综艺、热剧大屏看",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.hunantv.imgo.activity.png",
-   "info": "通用版 · v9.5.0 · 约350MB",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/1A8A1C030138D9042E00AAFC271F1C8C.apk?fsname=com.hunantv.imgo.activity_9.5.0.apk",
+   "info": "通用版 · v9.5.1 · 约351MB",
+   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/76EEE7A58D3AB1D615567BEDD0D0C82D.apk?fsname=com.hunantv.imgo.activity_9.5.1.apk",
    "intro": "芒果TV是湖南广电旗下视频平台，综艺与热播剧是强项。本条目为通用版，车机上可安装使用，横屏播放；界面为手机版布局，大屏适配程度一般。",
    "features": [
     "湖南卫视综艺独家",
@@ -403,9 +403,9 @@
    ],
    "category": "视频影音",
    "resolution": "手机版布局 · 横屏可播，适配有限",
-   "updated": "2026-12-14",
-   "version": "v9.5.0",
-   "size": "约350MB",
+   "updated": "2026-12-18",
+   "version": "v9.5.1",
+   "size": "约351MB",
    "minAndroid": "Android 5.0+"
   },
   {
@@ -475,8 +475,8 @@
    "name": "全民K歌",
    "desc": "车内K歌，练歌、合唱、录歌",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.karaoke.png",
-   "info": "通用版 · v11.5.138 · 约150MB",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/8CDF7EDD7B263AE0BB5F1F6536351BD4.apk?fsname=com.tencent.karaoke_11.5.138.278.apk",
+   "info": "通用版 · v11.6.38 · 约181MB",
+   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/CDF4A309E91001BAF6607756181E8955.apk?fsname=com.tencent.karaoke_11.6.38.278.apk",
    "intro": "腾讯全民K歌通用版，曲库丰富，可练歌、合唱、录制分享。车机上安装后连接车内音响，停车时全家K歌娱乐。",
    "features": [
     "海量K歌曲库",
@@ -487,9 +487,9 @@
    ],
    "category": "音乐娱乐",
    "resolution": "手机版布局 · 车机可用，适配有限",
-   "updated": "2026-12-11",
-   "version": "v11.5.138",
-   "size": "约150MB",
+   "updated": "2026-12-18",
+   "version": "v11.6.38",
+   "size": "约181MB",
    "minAndroid": "Android 6.0+"
   },
   {
@@ -622,8 +622,8 @@
    "name": "QQ",
    "desc": "聊天、文件传输、QQ音乐互通",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.mobileqq.png",
-   "info": "通用版 · 64位 · v9.3.95 · 约387MB",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/3513DE2516AA7C03984D812267661844.apk?fsname=com.tencent.mobileqq_9.3.95.apk",
+   "info": "通用版 · 64位 · v9.5.0 · 约391MB",
+   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/26DD293592CAB1C3DFAC086E2A444D2C.apk?fsname=com.tencent.mobileqq_9.5.0.apk",
    "intro": "QQ通用版，聊天、语音视频、文件传输。本条目为手机版，车机上可安装使用但横屏适配有限；行车中请勿操作，注意驾驶安全。",
    "features": [
     "聊天与语音视频",
@@ -634,9 +634,9 @@
    ],
    "category": "其他应用",
    "resolution": "手机版布局 · 横屏适配有限",
-   "updated": "2026-12-11",
-   "version": "v9.3.95",
-   "size": "约387MB",
+   "updated": "2026-12-18",
+   "version": "v9.5.0",
+   "size": "约391MB",
    "minAndroid": "Android 7.0+（64位）"
   }
  ],
