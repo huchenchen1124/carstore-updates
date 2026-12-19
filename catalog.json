@@ -20,6 +20,27 @@
    "updated": "2026-12-14"
   },
   {
+   "name": "ADB多屏助手",
+   "desc": "本机ADB连接显示+多屏异显投屏测试",
+   "icon": "icons/com.sasaki.adbdisplay.png",
+   "info": "工具 · v1.0 · 25KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/adb-display.apk",
+   "intro": "连接ADB就会有显示：真实检测本机adbd（127.0.0.1:5555握手），连上显示已连接和端口，连不上如实显示未连接。还能列出车机全部显示器（id、分辨率、dpi），有副屏时一键投屏测试画面到仪表盘。",
+   "features": [
+    "本机ADB连接状态实时显示",
+    "尝试开启本机ADB",
+    "显示器列表（id/分辨率/dpi）",
+    "副屏投屏测试"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "25KB",
+   "updated": "2026-12-20"
+  },
+  {
    "name": "氢桌面",
    "desc": "车机桌面，装好的应用图标都显示",
    "icon": "icons/com.mcar.auto.png",
