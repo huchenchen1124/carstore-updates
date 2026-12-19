@@ -559,8 +559,8 @@
    "name": "讯飞输入法",
    "desc": "语音输入强，车机打字更方便",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.iflytek.inputmethod.png",
-   "info": "通用版 · v16.0.5 · 约73MB",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/23F10CABE2DE3B29AE1EA6F55DD79E6F.apk?fsname=com.iflytek.inputmethod_16.0.5.apk",
+   "info": "通用版 · v16.0.6 · 约73MB",
+   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/4C2192F0F9000625D3CD602F2BE0F87E.apk?fsname=com.iflytek.inputmethod_16.0.6.apk",
    "intro": "科大讯飞输入法以语音识别见长，普通话与方言识别准确，车机上搜索地址、输入文字时用语音更方便安全。",
    "features": [
     "语音输入识别准确",
@@ -571,8 +571,8 @@
    ],
    "category": "实用工具",
    "resolution": "横竖屏通用 · 车机可用",
-   "updated": "2026-12-11",
-   "version": "v16.0.5",
+   "updated": "2026-12-19",
+   "version": "v16.0.6",
    "size": "约73MB",
    "minAndroid": "Android 5.0+"
   },
