@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【修复】老车机更新报「解析软件包时出现问题」：安装包改兼容签名（v1+v2）、降低最低系统要求，更新下载改走直连通道不再绕镜像重定向；下载完成校验完整性、坏包自动重下。【新增】车机版悬浮小白点：点「返回」回上一级（首次需在设置→无障碍打开「智车管家返回」），点「桌面」回原车桌面，点「管家」进智车管家；开机自动显示悬浮球", "versionCode": 51, "versionName": "1.1.48"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【修复】应用商店里已下载安装的应用显示「打开」，点按直接打开，不再显示「下载」", "versionCode": 53, "versionName": "1.1.50"}
