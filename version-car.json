@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【优化】目录卡片点开放大成长页、返回缩回原卡片，图标和标题跟随飞过去，共享元素转场不再硬切", "versionCode": 55, "versionName": "1.1.52"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【修复】应用商店里已下载安装的应用显示「打开」，点按直接打开，不再显示「下载」", "versionCode": 56, "versionName": "1.1.53"}
