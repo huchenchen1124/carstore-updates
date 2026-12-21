@@ -576,6 +576,28 @@
    "pkg": "com.ss.android.ugc.aweme"
   },
   {
+   "name": "车鱼视听",
+   "desc": "抖音+汽水音乐一体，车机全屏版",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.bytedance.byteautoservice3.png",
+   "info": "车机全屏魔改版 · 64位 · v3.22.6 · 约43MB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/cheyu-3.22.6.apk",
+   "intro": "字节跳动车载影音应用车鱼视听的第三方全屏魔改版（非字节官方签名），一个软件整合抖音短视频、西瓜视频、头条音频和汽水音乐，横屏全屏适配车机大屏。登录抖音账号可同步关注与收藏。行车时可能自动切音频模式限制视频，建议仅停车时观看视频，行车中请勿观看。",
+   "features": [
+    "抖音+汽水音乐一体",
+    "西瓜长视频与头条音频",
+    "车机横屏全屏适配",
+    "登录同步关注与收藏",
+    "仅建议停车时看视频"
+   ],
+   "category": "视频影音",
+   "resolution": "车机横屏全屏适配",
+   "updated": "2026-12-21",
+   "version": "v3.22.6",
+   "size": "约43MB",
+   "minAndroid": "Android 7.0+（64位）",
+   "pkg": "com.bytedance.byteautoservice3"
+  },
+  {
    "name": "蜻蜓FM",
    "desc": "电台、相声、评书、有声节目",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/fm.qingting.qtradio.png",
