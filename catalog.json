@@ -708,6 +708,28 @@
    "pkg": "com.baidu.carlife"
   },
   {
+   "name": "DiPlay",
+   "desc": "苹果手机CarPlay互联，有线/无线",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.shihab.diplay.png",
+   "info": "苹果互联 · 开源预览版 · v0.2.22 · 约18MB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/diplay-0.2.22.apk",
+   "intro": "DiPlay是开源的CarPlay接收端，装在车机上，苹果手机不用装东西，连接后可把iPhone的导航、音乐、通话投到车机大屏。支持USB有线连接，无线连接需要车机WiFi热点。注意：这是第三方开源预览版，非Apple官方认证，未来iOS更新可能影响使用；奔腾B70上无线未验证、有线以实测为准。",
+   "features": [
+    "苹果手机CarPlay投屏",
+    "USB有线连接",
+    "无线需车机WiFi热点",
+    "iPhone不用装应用",
+    "非官方认证，以实测为准"
+   ],
+   "category": "导航地图",
+   "resolution": "车载互联 · 需iPhone实测",
+   "updated": "2026-12-21",
+   "version": "v0.2.22",
+   "size": "约18MB",
+   "minAndroid": "Android 7.0+",
+   "pkg": "com.shihab.diplay"
+  },
+  {
    "name": "讯飞输入法",
    "desc": "语音输入强，车机打字更方便",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.iflytek.inputmethod.png",
