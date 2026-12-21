@@ -392,7 +392,7 @@
   },
   {
    "desc": "车机专用导航，语音交互与实时路况",
-   "icon": "icons/placeholder.png",
+   "icon": "icons/com.baidu.naviauto.png",
    "info": "车机版 · 64位 · v21.19.1 · 约152MB",
    "name": "百度地图车机版",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/baidu-map-car.apk",
