@@ -149,6 +149,133 @@
    "pkg": "com.sasaki.tool.clock"
   },
   {
+   "name": "驾驶记录",
+   "desc": "GPS记录行程里程和时长",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.trip.png",
+   "info": "智车管家独家 · v1.0 · 20KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-trip-1.0.apk",
+   "intro": "智车管家独家工具。开车前点开始、到地方点结束，GPS自动记录里程、用时和平均速度，历史行程本地保存。车机没有GPS或定位没开时会如实提示，不编造里程。",
+   "features": [
+    "GPS里程/时长/平均速度",
+    "历史行程列表",
+    "无定位如实提示"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "20KB",
+   "updated": "2026-12-22",
+   "pkg": "com.sasaki.tool.trip"
+  },
+  {
+   "name": "一键求助",
+   "desc": "紧急联系人一键拨号+位置坐标",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.help.png",
+   "info": "智车管家独家 · v1.0 · 20KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-help-1.0.apk",
+   "intro": "智车管家独家工具。保存3个紧急联系人，遇到情况一键打开拨号；还能获取当前坐标复制或分享给家人。坐标只在本机显示，不上传。拨号需要车机连蓝牙手机或有电话功能。",
+   "features": [
+    "3个紧急联系人一键拨号",
+    "当前坐标复制/分享",
+    "坐标不上传"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "20KB",
+   "updated": "2026-12-22",
+   "pkg": "com.sasaki.tool.help"
+  },
+  {
+   "name": "轮胎保养",
+   "desc": "换胎补胎动平衡记录和提醒",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.tire.png",
+   "info": "智车管家独家 · v1.0 · 24KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-tire-1.0.apk",
+   "intro": "智车管家独家工具。换胎、补胎、动平衡、四轮定位、轮胎换位都记一笔，日期里程备注齐全，还能设下次提醒日期和里程，到期变色提醒。数据只存在车机本地。",
+   "features": [
+    "换胎/补胎/动平衡/四轮定位",
+    "下次日期+里程提醒",
+    "记录可删，本地保存"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "24KB",
+   "updated": "2026-12-22",
+   "pkg": "com.sasaki.tool.tire"
+  },
+  {
+   "name": "限行提醒",
+   "desc": "填尾号看今天限不限行",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.limit.png",
+   "info": "智车管家独家 · v1.0 · 24KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-limit-1.0.apk",
+   "intro": "智车管家独家工具。填城市和车牌尾号，按通用轮换模式显示今天、明天和未来7天是否限行。本工具不内置具体城市规则，各城市范围时段不同，请以当地交管部门最新公布为准。",
+   "features": [
+    "今日/明日/未来7天限行",
+    "星期轮换/单双号通用模式",
+    "以当地交管公布为准"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "24KB",
+   "updated": "2026-12-22",
+   "pkg": "com.sasaki.tool.limit"
+  },
+  {
+   "name": "白噪音",
+   "desc": "雨声海浪篝火风声离线播放",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.noise.png",
+   "info": "智车管家独家 · v1.0 · 16KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-noise-1.0.apk",
+   "intro": "智车管家独家工具。雨声、海浪、篝火、风声四种白噪音，程序实时生成，离线可用不占流量，停车休息助眠。支持15/30/60分钟定时关闭。",
+   "features": [
+    "四种声音离线播放",
+    "定时自动关闭",
+    "不联网不占流量"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "16KB",
+   "updated": "2026-12-22",
+   "pkg": "com.sasaki.tool.noise"
+  },
+  {
+   "name": "清理缓存",
+   "desc": "扫应用缓存大小，一键清理",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.clean.png",
+   "info": "智车管家独家 · v1.0 · 20KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-clean-1.0.apk",
+   "intro": "智车管家独家工具。扫描已装应用缓存大小并排序，一键清理本应用缓存并显示释放空间；其他应用引导到系统页清缓存。B70自动挂载、方控桥接、智车管家、原厂桌面/360/空调都在保护名单，不清理。只清缓存，绝不清数据、不卸载，卡密不受影响。",
+   "features": [
+    "缓存大小扫描排序",
+    "一键清理显示释放空间",
+    "挂载/桥接/原厂应用受保护",
+    "只清缓存不清数据"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "20KB",
+   "updated": "2026-12-22",
+   "pkg": "com.sasaki.tool.clean"
+  },
+  {
    "name": "氢桌面",
    "desc": "车机桌面，装好的应用图标都显示",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.mcar.auto.png",
