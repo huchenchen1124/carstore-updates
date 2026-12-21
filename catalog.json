@@ -3,7 +3,7 @@
   {
    "name": "开无线ADB",
    "desc": "一键开无线ADB，摆脱数据线",
-   "icon": "icons/com.mcar.auto.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.mcar.auto.png",
    "info": "工具 · v1.3 · 13KB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/adb-wifi-on.apk",
    "intro": "点一下开启无线ADB，显示车机IP，电脑adb connect连接。",
@@ -23,7 +23,7 @@
   {
    "name": "ADB多屏助手",
    "desc": "本机ADB连接显示+多屏异显投屏测试",
-   "icon": "icons/com.sasaki.adbdisplay.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.adbdisplay.png",
    "info": "工具 · v1.0 · 25KB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/adb-display.apk",
    "intro": "连接ADB就会有显示：真实检测本机adbd（127.0.0.1:5555握手），连上显示已连接和端口，连不上如实显示未连接。还能列出车机全部显示器（id、分辨率、dpi），有副屏时一键投屏测试画面到仪表盘。",
@@ -45,7 +45,7 @@
   {
    "name": "油耗记录",
    "desc": "记加油自动算百公里油耗",
-   "icon": "icons/com.sasaki.tool.fuel.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.fuel.png",
    "info": "智车管家独家 · v1.0 · 73KB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-fuel-1.0.apk",
    "intro": "智车管家独家工具。每次加油记一笔里程、升数、金额，两次加满自动算出百公里油耗，还有平均油耗、总花费一目了然。数据只存在车机本地。",
@@ -66,7 +66,7 @@
   {
    "name": "保养提醒",
    "desc": "保养年检保险到期提前提醒",
-   "icon": "icons/com.sasaki.tool.maintain.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.maintain.png",
    "info": "智车管家独家 · v1.0 · 81KB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-maintain-1.0.apk",
    "intro": "智车管家独家工具。保养、年检、保险到期日期记一次，剩余天数大字显示，快到期变黄、过期标红，还会发通知提醒，再也不怕忘年检。",
@@ -87,7 +87,7 @@
   {
    "name": "挪车二维码",
    "desc": "生成挪车牌，扫码呼叫车主",
-   "icon": "icons/com.sasaki.tool.movcar.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.movcar.png",
    "info": "智车管家独家 · v1.0 · 281KB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-movcar-1.0.apk",
    "intro": "智车管家独家工具。填手机号生成挪车二维码牌，保存图片打印贴在挡风玻璃上，别人扫码就能呼叫你挪车。简单版扫码者能看到手机号，介意隐私请勿使用。",
@@ -108,7 +108,7 @@
   {
    "name": "停车找车",
    "desc": "手机记停车位置，回来导航找车",
-   "icon": "icons/com.sasaki.tool.parking.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.parking.png",
    "info": "智车管家独家 · v1.0 · 33KB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-parking-1.0.apk",
    "intro": "智车管家独家工具，装在手机上用。停车时一键记录位置，可填楼层车位、拍照存档；回来显示距离和方向，一键跳高德步行导航到车旁。地下车库没定位也能靠备注照片找。",
@@ -130,7 +130,7 @@
   {
    "name": "息屏时钟",
    "desc": "全屏大字时钟，停车等人好看",
-   "icon": "icons/com.sasaki.tool.clock.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.clock.png",
    "info": "智车管家独家 · v1.0 · 21KB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-clock-1.0.apk",
    "intro": "智车管家独家工具。全屏大字时钟加日期星期，保持亮屏，停车等人、车里休息时当桌面时钟。有定位和网络时显示真实天气温度，点按任意处退出。",
@@ -151,7 +151,7 @@
   {
    "name": "氢桌面",
    "desc": "车机桌面，装好的应用图标都显示",
-   "icon": "icons/com.mcar.auto.png",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.mcar.auto.png",
    "info": "车机版 · v1.2.2 · 约12MB",
    "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/hydrogen-desktop.apk",
    "intro": "氢桌面是免费的车机桌面，原车桌面不显示第三方应用图标时用它：装好的应用自动出现在桌面上，dock栏常用应用一键打开，还能保留原车桌面入口。",
