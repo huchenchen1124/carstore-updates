@@ -43,6 +43,112 @@
    "pkg": "com.sasaki.adbdisplay"
   },
   {
+   "name": "油耗记录",
+   "desc": "记加油自动算百公里油耗",
+   "icon": "icons/com.sasaki.tool.fuel.png",
+   "info": "智车管家独家 · v1.0 · 73KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-fuel-1.0.apk",
+   "intro": "智车管家独家工具。每次加油记一笔里程、升数、金额，两次加满自动算出百公里油耗，还有平均油耗、总花费一目了然。数据只存在车机本地。",
+   "features": [
+    "两次加满自动算油耗",
+    "平均油耗和总花费统计",
+    "记录可删，数据本地保存"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "73KB",
+   "updated": "2026-12-21",
+   "pkg": "com.sasaki.tool.fuel"
+  },
+  {
+   "name": "保养提醒",
+   "desc": "保养年检保险到期提前提醒",
+   "icon": "icons/com.sasaki.tool.maintain.png",
+   "info": "智车管家独家 · v1.0 · 81KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-maintain-1.0.apk",
+   "intro": "智车管家独家工具。保养、年检、保险到期日期记一次，剩余天数大字显示，快到期变黄、过期标红，还会发通知提醒，再也不怕忘年检。",
+   "features": [
+    "保养/年检/保险/自定义项目",
+    "剩余天数变色提醒",
+    "到期通知，支持里程提醒"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "81KB",
+   "updated": "2026-12-21",
+   "pkg": "com.sasaki.tool.maintain"
+  },
+  {
+   "name": "挪车二维码",
+   "desc": "生成挪车牌，扫码呼叫车主",
+   "icon": "icons/com.sasaki.tool.movcar.png",
+   "info": "智车管家独家 · v1.0 · 281KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-movcar-1.0.apk",
+   "intro": "智车管家独家工具。填手机号生成挪车二维码牌，保存图片打印贴在挡风玻璃上，别人扫码就能呼叫你挪车。简单版扫码者能看到手机号，介意隐私请勿使用。",
+   "features": [
+    "一键生成挪车二维码",
+    "保存图片打印张贴",
+    "可分享挪车牌图片"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "281KB",
+   "updated": "2026-12-21",
+   "pkg": "com.sasaki.tool.movcar"
+  },
+  {
+   "name": "停车找车",
+   "desc": "手机记停车位置，回来导航找车",
+   "icon": "icons/com.sasaki.tool.parking.png",
+   "info": "智车管家独家 · v1.0 · 33KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-parking-1.0.apk",
+   "intro": "智车管家独家工具，装在手机上用。停车时一键记录位置，可填楼层车位、拍照存档；回来显示距离和方向，一键跳高德步行导航到车旁。地下车库没定位也能靠备注照片找。",
+   "features": [
+    "一键记录停车位置",
+    "楼层车位备注+拍照",
+    "距离方向+高德步行导航",
+    "桌面快捷方式一键记录"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "竖屏（手机）",
+   "version": "1.0",
+   "size": "33KB",
+   "updated": "2026-12-21",
+   "pkg": "com.sasaki.tool.parking"
+  },
+  {
+   "name": "息屏时钟",
+   "desc": "全屏大字时钟，停车等人好看",
+   "icon": "icons/com.sasaki.tool.clock.png",
+   "info": "智车管家独家 · v1.0 · 21KB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-clock-1.0.apk",
+   "intro": "智车管家独家工具。全屏大字时钟加日期星期，保持亮屏，停车等人、车里休息时当桌面时钟。有定位和网络时显示真实天气温度，点按任意处退出。",
+   "features": [
+    "全屏大字时钟",
+    "保持亮屏，点按退出",
+    "有定位时显示真实天气"
+   ],
+   "screenshots": [],
+   "category": "实用工具",
+   "minAndroid": "",
+   "resolution": "横屏",
+   "version": "1.0",
+   "size": "21KB",
+   "updated": "2026-12-21",
+   "pkg": "com.sasaki.tool.clock"
+  },
+  {
    "name": "氢桌面",
    "desc": "车机桌面，装好的应用图标都显示",
    "icon": "icons/com.mcar.auto.png",
