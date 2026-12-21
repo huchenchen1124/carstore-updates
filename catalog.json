@@ -580,28 +580,6 @@
    "pkg": "com.baidu.carlife"
   },
   {
-   "name": "Via浏览器",
-   "desc": "小巧快速的浏览器，看网页查资料",
-   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/mark.via.png",
-   "info": "通用版 · v7.6.2 · 约3MB",
-   "url": "https://res.viayoo.com/v1/via-release-cn.apk",
-   "intro": "Via浏览器以小巧、快速、简洁著称，安装包小、启动快、无多余推送。车机上查资料、看网页、打开下载页都很方便。",
-   "features": [
-    "体积小巧，启动飞快",
-    "界面简洁无推送",
-    "支持夜间模式",
-    "车机查资料方便",
-    "占用资源少"
-   ],
-   "category": "实用工具",
-   "resolution": "横竖屏通用 · 车机可用",
-   "updated": "2026-12-17",
-   "version": "v7.6.2",
-   "size": "约3MB",
-   "minAndroid": "Android 5.0+",
-   "pkg": "mark.via"
-  },
-  {
    "name": "讯飞输入法",
    "desc": "语音输入强，车机打字更方便",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.iflytek.inputmethod.png",
