@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【新增】百度CarLife横屏版：登录页强制横屏，修复官方版点登录变竖屏闪退\n【更新】应用目录共36款\n【提醒】横屏版为第三方改包非百度官方签名，装过官方版须先卸载，登录/互联以实测为准", "versionCode": 62, "versionName": "1.2.7"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【更新】检查更新下载新版时实时显示下载百分比和已下载/总大小，下完自动弹安装\n【更新】应用目录共36款", "versionCode": 63, "versionName": "1.2.8"}
