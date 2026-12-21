@@ -555,24 +555,24 @@
   },
   {
    "name": "抖音",
-   "desc": "短视频刷不停，停车休息看",
+   "desc": "短视频刷不停，车机版驻车观看",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.ss.android.ugc.aweme.png",
-   "info": "通用版 · 64位 · v41.6.0 · 约340MB",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/E4463EC114D5B30DFB8A220871CDFC66.apk?fsname=com.ss.android.ugc.aweme_41.6.0.apk",
-   "intro": "抖音通用版，短视频、直播与同城内容。本条目为手机版，在车机上可安装使用，但为竖屏布局、横屏适配有限，建议仅停车时使用，行车中请勿观看。",
+   "info": "车机版 · 横屏 · v9.9.2002 · 约31MB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/douyin-car-9.9.2002.apk",
+   "intro": "抖音车机版，横屏界面专为车机大屏设计，扫码登录同步关注与收藏。官方仅支持Tesla/长城/合众部分车型，仅停车/驻车时可观看，行车中请勿观看；其他车型能否播放以实测为准。注意：与手机版抖音同包名，装过手机版的必须先卸载手机版，才能安装车机版。",
    "features": [
-    "短视频海量内容",
-    "直播与同城频道",
-    "登录同步关注与收藏",
-    "竖屏布局，适配有限",
-    "仅建议停车时使用"
+    "车机横屏界面",
+    "扫码登录同步关注收藏",
+    "包小运行快，约31MB",
+    "仅停车/驻车时观看",
+    "装过手机版先卸载再装"
    ],
    "category": "视频影音",
-   "resolution": "竖屏布局 · 横屏适配有限",
-   "updated": "2026-12-17",
-   "version": "v41.6.0",
-   "size": "约340MB",
-   "minAndroid": "Android 6.0+（64位）",
+   "resolution": "车机横屏适配",
+   "updated": "2026-12-21",
+   "version": "v9.9.2002",
+   "size": "约31MB",
+   "minAndroid": "Android 5.0+（32位）",
    "pkg": "com.ss.android.ugc.aweme"
   },
   {
