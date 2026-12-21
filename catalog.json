@@ -712,8 +712,8 @@
    "desc": "登录页横屏修复版，手机连接车机投屏",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.baidu.carlife.landscape.png",
    "info": "车载互联 · 横屏改包 · 64位 · v8.9.7 · 约157MB",
-   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carlife-landscape-8.9.7.apk",
-   "intro": "百度CarLife v8.9.7的第三方横屏改包：官方版在横屏车机上点右上角登录会变竖屏闪退，这个版本把登录相关页面强制横屏修复。注意：非百度官方签名，装过官方版须先卸载官方版再装；登录和互联能否正常以实测为准。需车机支持CarLife互联协议，不同车型支持情况不同。",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carlife-landscape-8.9.7-v2.apk",
+   "intro": "百度CarLife v8.9.7的第三方横屏改包v2：官方版在横屏车机上点右上角登录会闪退，这个版本强制走百度SDK自带的横屏登录页修复。注意：非百度官方签名，装过官方版或旧横屏版须先卸载再装；登录和互联能否正常以实测为准。需车机支持CarLife互联协议，不同车型支持情况不同。",
    "features": [
     "登录页强制横屏，修复闪退",
     "手机导航投到车机大屏",
