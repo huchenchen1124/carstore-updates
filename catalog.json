@@ -44,6 +44,28 @@
   },
   {
    "category": "实用工具",
+   "desc": "测试软件 · 测导航能不能投到仪表盘，B70以实测为准",
+   "features": [
+    "测试软件，以实测为准",
+    "三种方式分开测：红色/绿色/蓝色",
+    "显示主屏和仪表副屏信息",
+    "哪种出画面就用哪条做正式飞屏"
+   ],
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.clusterdiag.png",
+   "info": "测试软件 · v1.1 · 17KB",
+   "intro": "【测试软件】测车机画面能不能投到仪表盘：车机有主屏和仪表副屏，普通投屏在B70上没反应，这个工具用三种方式（红色Presentation、绿色指定副屏、蓝色悬浮窗）分开测，哪种在仪表上出画面，就用哪条路做正式飞屏。奔腾B70上能不能投以实测为准，没测通不承诺。蓝色方式需先开悬浮窗权限。",
+   "minAndroid": "",
+   "name": "仪表飞屏测试",
+   "pkg": "com.sasaki.clusterdiag",
+   "resolution": "横屏",
+   "screenshots": [],
+   "size": "17KB",
+   "updated": "2026-12-22",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/clusterdiag-1.1.apk",
+   "version": "1.1"
+  },
+  {
+   "category": "实用工具",
    "desc": "记加油自动算百公里油耗",
    "features": [
     "两次加满自动算油耗",
@@ -263,17 +285,17 @@
     "只清缓存不清数据"
    ],
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.clean.png",
-   "info": "智车管家独家 · v1.0 · 20KB",
+   "info": "智车管家独家 · v1.1 · 21KB",
    "intro": "智车管家独家工具。扫描已装应用缓存大小并排序，一键清理本应用缓存并显示释放空间；其他应用引导到系统页清缓存。B70自动挂载、方控桥接、智车管家、原厂桌面/360/空调都在保护名单，不清理。只清缓存，绝不清数据、不卸载，卡密不受影响。",
    "minAndroid": "",
    "name": "清理缓存",
    "pkg": "com.sasaki.tool.clean",
    "resolution": "横屏",
    "screenshots": [],
-   "size": "20KB",
+   "size": "21KB",
    "updated": "2026-12-22",
-   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-clean-1.0.apk",
-   "version": "1.0"
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-clean-1.1.apk",
+   "version": "1.1"
   },
   {
    "category": "实用工具",
