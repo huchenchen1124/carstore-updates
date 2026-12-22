@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【修复】目录应用下载多源回退：主源失败自动切备用源，国内网络更稳\n【纠正】高德地图车机版说明：B70实测不支持车道级，已删相关宣称\n【更新】应用目录共42款，含11个独家工具", "versionCode": 69, "versionName": "1.3.1"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【新增】高德车道级共存版：第三方魔改，可与官方高德共存，车道级以实测为准\n【更新】应用目录共43款，含11个独家工具", "versionCode": 70, "versionName": "1.3.2"}
