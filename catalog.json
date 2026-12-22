@@ -947,6 +947,30 @@
    "version": "v0.9.2"
   },
   {
+   "category": "导航地图",
+   "desc": "测试软件 · 真车机接收器：手机插线CarLife投屏，B70以实测为准",
+   "features": [
+    "测试软件，以实测为准",
+    "真车机端接收器，不是手机端包",
+    "有线USB互联，定位用手机GPS",
+    "第三方大橙修改版，非官方出品",
+    "权限较多：USB/蓝牙/定位/悬浮窗/无障碍",
+    "B70能否互联以实测为准"
+   ],
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.baidu.carlifevehicle.png",
+   "info": "测试软件 · 车机接收器 · 2026.01.31 · 约4.3MB",
+   "intro": "【测试软件】大橙CarLife真车机版接收器（第三方修改版，非百度官方出品，百度签名包）：装在车机上，安卓手机插线后通过百度CarLife把导航、音乐投到车机大屏，定位用手机GPS，没GPS的低配车也能导航。与目录里157MB的百度CarLife手机端包不同，这个只有4.3MB，是车机接收端。注意：权限较多（USB、蓝牙、定位、悬浮窗、无障碍、录音、相机等），奔腾B70上能否互联以实测为准，没测通不承诺。用法：车机工程模式切USB HOST MODE重启，打开本软件允许权限选有线，手机切其他车载、CarLife+前台关Magic，插线后车机和手机都点允许。普通安装即可，不要推/system。",
+   "minAndroid": "Android 5.0+",
+   "name": "百度CarLife车机版",
+   "pkg": "com.baidu.carlifevehicle",
+   "resolution": "车载互联 · USB有线",
+   "screenshots": [],
+   "size": "约4.3MB",
+   "updated": "2026-12-22",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carlife-vehicle-20260131.apk",
+   "version": "2026.01.31.1511"
+  },
+  {
    "category": "实用工具",
    "desc": "语音输入强，车机打字更方便",
    "features": [
