@@ -901,6 +901,30 @@
    "pkg": "com.shihab.diplay"
   },
   {
+   "name": "QPlay互联接收器",
+   "desc": "测试软件 · 开源接收器：CarLife有线互联投屏，B70以实测为准",
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.qplay.app.png",
+   "info": "测试软件 · 开源接收器 · v0.9.2 · 约13MB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/qplay-0.9.2.apk",
+   "intro": "【测试软件】QPlay是开源的车机互联接收器（AGPL-3.0开源协议），装在车机上，安卓手机插线后通过百度CarLife把导航、音乐投到车机大屏，定位用手机GPS，没GPS的低配车也能导航。还支持CarLink、CarPlay、HiCar。注意：第三方开源软件，非百度/苹果官方认证，项目声明仅供研究学习、不面向商业分发；奔腾B70上能否互联以实测为准。用法：车机工程模式切USB HOST MODE，打开QPlay选CarLife有线，再插线，手机选连接车辆，车机弹USB权限点允许。",
+   "features": [
+    "测试软件，以实测为准",
+    "CarLife有线互联投屏",
+    "定位用手机GPS，低配也能导航",
+    "还支持CarLink/CarPlay/HiCar",
+    "开源软件，非官方认证",
+    "B70能否互联以实测为准"
+   ],
+   "screenshots": [],
+   "category": "导航地图",
+   "resolution": "车载互联 · USB有线",
+   "updated": "2026-12-22",
+   "version": "v0.9.2",
+   "size": "约13MB",
+   "minAndroid": "Android 6.0+",
+   "pkg": "com.qplay.app"
+  },
+  {
    "name": "讯飞输入法",
    "desc": "语音输入强，车机打字更方便",
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.iflytek.inputmethod.png",
