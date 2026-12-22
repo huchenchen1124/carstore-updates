@@ -1014,6 +1014,29 @@
    "updated": "2026-12-18",
    "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/26DD293592CAB1C3DFAC086E2A444D2C.apk?fsname=com.tencent.mobileqq_9.5.0.apk",
    "version": "v9.5.0"
+  },
+  {
+   "category": "实用工具",
+   "desc": "测试软件 · 一键切USB HOST互联/DEVICE电脑ADB，B70以实测为准",
+   "features": [
+    "测试软件，以实测为准",
+    "一键切HOST（手机互联）",
+    "一键切DEVICE（电脑ADB）",
+    "只读检测+快照对比定位",
+    "成功/被拒如实显示不假报"
+   ],
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.usbmode.png",
+   "info": "测试软件 · v1.0 · 25KB",
+   "intro": "【测试软件】一键切换车机USB模式：切HOST插手机有线互联，切DEVICE插电脑ADB，不用每次进工程模式。注意：工程模式底层动的属性/节点还没实车定位，普通应用可能没权限，工具会如实显示成功/被拒，不会假报，B70上能不能切以实测为准。用法：先打开看只读检测，点保存快照，去工程模式切一次回来对比变化截图；再拔线试一键切HOST插手机互联、切DEVICE插电脑看adb。只写usb_role节点和sys.usb.config并回读，不删文件、不改系统分区、不碰360/空调/桌面。切换前先拔线。",
+   "minAndroid": "",
+   "name": "USB模式切换",
+   "pkg": "com.sasaki.usbmode",
+   "resolution": "横屏",
+   "screenshots": [],
+   "size": "25KB",
+   "updated": "2026-12-22",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/usbmode-1.0.apk",
+   "version": "1.0"
   }
  ],
  "blockedPackages": [
