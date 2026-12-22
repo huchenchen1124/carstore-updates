@@ -1014,29 +1014,6 @@
    "updated": "2026-12-18",
    "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/26DD293592CAB1C3DFAC086E2A444D2C.apk?fsname=com.tencent.mobileqq_9.5.0.apk",
    "version": "v9.5.0"
-  },
-  {
-   "category": "实用工具",
-   "desc": "测试软件 · v1.2一键直写ci_hdrc.0/role切HOST/DEVICE，B70以实测为准",
-   "features": [
-    "测试软件，以实测为准",
-    "v1.2直写ci_hdrc.0/role节点",
-    "一键切HOST互联/DEVICE电脑ADB",
-    "写入后回读验证",
-    "成功/被拒如实显示不假报"
-   ],
-   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.usbmode.png",
-   "info": "测试软件 · v1.2 · 29KB",
-   "intro": "【测试软件】USB模式切换：不用进工程模式，一键切HOST插手机互联、切DEVICE插电脑ADB。v1.1快照对比已抓到工程模式动的节点 ci_hdrc.0/role（gadget=DEVICE，host=HOST），v1.2一键直写该节点并回读验证，普通应用可能没权限，被拒会如实显示。用法：拔掉USB线，打开点切HOST或切DEVICE，看日志回读是否切到目标值，再重新插线试。只写该role节点（DEVICE顺带开adb_enabled），不删文件、不改系统分区、不碰360/空调/桌面。B70以实测为准，不保证每台车都能切。",
-   "minAndroid": "",
-   "name": "USB模式切换",
-   "pkg": "com.sasaki.usbmode",
-   "resolution": "横屏",
-   "screenshots": [],
-   "size": "29KB",
-   "updated": "2026-12-22",
-   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/usbmode-1.2.apk",
-   "version": "1.2"
   }
  ],
  "blockedPackages": [
