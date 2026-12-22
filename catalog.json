@@ -326,6 +326,28 @@
    "pkg": "com.autonavi.amapauto"
   },
   {
+   "name": "高德车道级共存版",
+   "desc": "第三方魔改共存版：车道级导航，车道级以实测为准；与官方版可共存",
+   "icon": "icons/com.autonavi.amapauto.mc2.png",
+   "info": "魔改共存版 · V3.15.872 · 约268MB",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/gaode-lane-coexist.apk",
+   "intro": "第三方魔改的车道级导航定制版（非高德官方出品，比亚迪车机定制版改造，修复闪退）。与官方高德不同包名，可与官方版共存安装，不用卸载官方版。车道级导航功能以实测为准，不同车型、路段效果不同；服务端可能关停，能用多久无保证。64位、需安卓7.0以上，包体约268MB，下载较慢请耐心等待。",
+   "features": [
+    "车道级导航（以实测为准）",
+    "与官方高德共存，不用卸载",
+    "第三方魔改，非官方出品",
+    "64位，安卓7.0以上",
+    "包体较大，约268MB"
+   ],
+   "category": "导航地图",
+   "resolution": "车机横屏大屏适配",
+   "updated": "2026-12-22",
+   "version": "V3.15.872",
+   "size": "约268MB",
+   "minAndroid": "Android 7.0+（64位）",
+   "pkg": "com.autonavi.amapauto.mc2"
+  },
+  {
    "desc": "第三方魔改：巡航双灯读秒、去更新，飞屏待实测；与官方版同包名，二选一安装",
    "icon": "icons/com.autonavi.amapauto.feiping.png",
    "info": "第三方魔改 · v7.5.0.600082 · 约109MB",
