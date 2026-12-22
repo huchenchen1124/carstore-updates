@@ -858,50 +858,6 @@
   },
   {
    "category": "导航地图",
-   "desc": "手机连接车机，导航音乐投屏",
-   "features": [
-    "手机导航投到车机大屏",
-    "大屏听歌、接电话",
-    "语音控制更安全",
-    "需车机支持CarLife协议",
-    "支持情况因车型而异"
-   ],
-   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.baidu.carlife.png",
-   "info": "车载互联 · 64位 · v8.9.7 · 约157MB",
-   "intro": "百度CarLife是手机与车机的互联应用，手机连接车机后可在大屏上用百度地图导航、听音乐、接电话。需车机支持CarLife互联协议，不同车型支持情况不同。",
-   "minAndroid": "Android 6.0+（64位）",
-   "name": "百度CarLife",
-   "pkg": "com.baidu.carlife",
-   "resolution": "车载互联 · 需车型支持",
-   "size": "约157MB",
-   "updated": "2026-12-11",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/2CC1F9167F26A02474798EB70D36DFEA.apk?fsname=com.baidu.carlife_8.9.7.apk",
-   "version": "v8.9.7"
-  },
-  {
-   "category": "导航地图",
-   "desc": "登录页横屏修复版，手机连接车机投屏",
-   "features": [
-    "登录页强制横屏，修复闪退",
-    "手机导航投到车机大屏",
-    "大屏听歌、接电话",
-    "非官方签名，装前先卸载官方版",
-    "登录/互联以实测为准"
-   ],
-   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.baidu.carlife.landscape.png",
-   "info": "车载互联 · 横屏改包 · 64位 · v8.9.7 · 约157MB",
-   "intro": "百度CarLife v8.9.7的第三方横屏改包v2：官方版在横屏车机上点右上角登录会闪退，这个版本强制走百度SDK自带的横屏登录页修复。注意：非百度官方签名，装过官方版或旧横屏版须先卸载再装；登录和互联能否正常以实测为准。需车机支持CarLife互联协议，不同车型支持情况不同。",
-   "minAndroid": "Android 6.0+（64位）",
-   "name": "百度CarLife横屏版",
-   "pkg": "com.baidu.carlife",
-   "resolution": "车载互联 · 登录横屏修复",
-   "size": "约157MB",
-   "updated": "2026-12-21",
-   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carlife-landscape-8.9.7-v2.apk",
-   "version": "v8.9.7"
-  },
-  {
-   "category": "导航地图",
    "desc": "苹果手机CarPlay互联，有线/无线",
    "features": [
     "苹果手机CarPlay投屏",
@@ -948,7 +904,7 @@
   },
   {
    "category": "导航地图",
-   "desc": "测试软件 · 真车机接收器：手机插线CarLife投屏，B70以实测为准",
+   "desc": "真车机接收器：手机插线CarLife投屏，B70实车已测通",
    "features": [
     "测试软件，以实测为准",
     "真车机端接收器，不是手机端包",
@@ -959,7 +915,7 @@
    ],
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.baidu.carlifevehicle.png",
    "info": "测试软件 · 车机接收器 · 2026.01.31 · 约4.3MB",
-   "intro": "【测试软件】大橙CarLife真车机版接收器（第三方修改版，非百度官方出品，百度签名包）：装在车机上，安卓手机插线后通过百度CarLife把导航、音乐投到车机大屏，定位用手机GPS，没GPS的低配车也能导航。与目录里157MB的百度CarLife手机端包不同，这个只有4.3MB，是车机接收端。注意：权限较多（USB、蓝牙、定位、悬浮窗、无障碍、录音、相机等），奔腾B70上能否互联以实测为准，没测通不承诺。用法：车机工程模式切USB HOST MODE重启，打开本软件允许权限选有线，手机切其他车载、CarLife+前台关Magic，插线后车机和手机都点允许。普通安装即可，不要推/system。",
+   "intro": "大橙CarLife真车机版接收器（第三方修改版，非百度官方出品，百度签名包，只有4.3MB）：装在车机上，安卓手机插线后把高德导航、QQ音乐、手机镜像投到车机大屏，定位用手机GPS，没GPS的低配车也能导航。奔腾B70实车已测通（vivo手机智能车载有线连接，高德、音乐、镜像可用）；其他手机品牌以实测为准。注意：权限较多（USB、蓝牙、定位、悬浮窗、无障碍、录音、相机等）。用法：车机工程模式切USB HOST MODE重启，打开本软件允许权限选有线，手机切智能车载并在投屏应用管理里添加高德地图、QQ音乐、手机镜像，插线后车机和手机都点允许。普通安装即可，不要推/system。",
    "minAndroid": "Android 5.0+",
    "name": "百度CarLife车机版",
    "pkg": "com.baidu.carlifevehicle",
