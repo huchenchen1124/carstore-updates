@@ -427,30 +427,31 @@
   },
   {
    "category": "音乐娱乐",
-   "desc": "在线音乐，歌单同步，适合车内听歌",
+   "desc": "在线音乐，换新包测试，B70实测为准",
    "features": [
     "抖音歌单同步，刷到的歌直接听",
     "个性化推荐，越听越懂你",
     "歌单与收藏云端同步",
-    "界面简洁，车内操作方便",
-    "海量曲库，在线畅听"
+    "包小约37MB，运行更轻",
+    "装过旧汽水先卸载再装"
    ],
    "icon": "icons/com.luna.music.png",
-   "info": "手机版 · v22.1.0 · 约120MB",
-   "intro": "字节跳动出品的在线音乐应用，主打个性化推荐和歌单同步，界面简洁、操作顺手。登录后可同步自己的歌单与收藏，适合车内日常听歌。本条目为手机版，在车机上同样可安装使用。",
+   "info": "测试版 · v1.6.0 · 约37MB",
+   "intro": "汽水音乐换新包测试（官方Luna签名，v1.6.0，约37MB，比旧手机版120MB小很多）：字节跳动出品的在线音乐应用，主打个性化推荐和歌单同步，登录后可同步自己的歌单与收藏。旧手机版在车机上不适配已下架，本包能否在B70正常播放以实车测试为准。注意：与旧版同包名，装过旧汽水的必须先卸载旧版，才能安装本版。",
+   "minAndroid": "Android 5.0+",
    "name": "汽水音乐",
    "pkg": "com.luna.music",
-   "resolution": "手机竖屏 · 车机可用",
+   "resolution": "手机竖屏 · 车机实测为准",
    "screenshots": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/1.jpg",
     "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/2.jpg",
     "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/3.jpg",
     "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.luna.music/4.jpg"
    ],
-   "size": "约120MB",
-   "updated": "2026-12-17",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/12EC1EA0DD438FFC232A533E56053220.apk?fsname=com.luna.music_22.1.0.apk",
-   "version": "v22.1.0"
+   "size": "约37MB",
+   "updated": "2026-12-22",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/qishui-1.6.0.apk",
+   "version": "v1.6.0"
   },
   {
    "category": "音乐娱乐",
