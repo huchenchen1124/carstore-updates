@@ -868,16 +868,16 @@
     "非官方认证，以实测为准"
    ],
    "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.shihab.diplay.png",
-   "info": "苹果互联 · 开源预览版 · v0.2.22 · 约18MB",
+   "info": "苹果互联 · 开源预览版 · v0.2.23 · 约19MB",
    "intro": "DiPlay是开源的CarPlay接收端，装在车机上，苹果手机不用装东西，连接后可把iPhone的导航、音乐、通话投到车机大屏。支持USB有线连接，无线连接需要车机WiFi热点。注意：这是第三方开源预览版，非Apple官方认证，未来iOS更新可能影响使用；奔腾B70上无线未验证、有线以实测为准。",
    "minAndroid": "Android 7.0+",
    "name": "DiPlay",
    "pkg": "com.shihab.diplay",
    "resolution": "车载互联 · 需iPhone实测",
-   "size": "约18MB",
-   "updated": "2026-12-21",
-   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/diplay-0.2.22.apk",
-   "version": "v0.2.22"
+   "size": "约19MB",
+   "updated": "2026-12-23",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/diplay-0.2.23.apk",
+   "version": "v0.2.23"
   },
   {
    "category": "导航地图",
