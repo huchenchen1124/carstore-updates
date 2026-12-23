@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【修复】安装按钮灰色点不了：点安装时自动隐藏小白点，装完回来自动恢复，不再挡住系统安装按钮\n【修复】下载太慢：换用更快的下载线路，太慢自动切换备用线路\n【更新】车鱼视听换3.20.1版实测（装过旧版先卸载再装）；应用目录共47款，含11个独家工具", "versionCode": 82, "versionName": "1.3.14"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【新功能】全新开屏动画：Z字描绘、蓝色斜锋、B70剪影夜空公路，点击可跳过\n【修复】安装按钮灰色点不了：点安装时自动隐藏小白点，装完回来自动恢复\n【更新】应用目录共52款，含网易云/喜马拉雅/汽水车机版、弥音车机版，下拉刷新查看", "versionCode": 83, "versionName": "1.3.15"}
