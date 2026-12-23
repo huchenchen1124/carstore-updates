@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【修复】列表滑动和进出详情时卡片重影叠影：取消详情淡入动画和列表边缘渐隐\n【修复】看下面的软件进详情，返回回到原位置\n【更新】应用目录共52款，弥音分车机版/安卓版", "versionCode": 83, "versionName": "1.3.18"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【修复】进详情返回列表跳一格/应用被顶出屏幕：按点开的应用原位置恢复，不再按序号\n【修复】列表滑动重影：取消详情淡入和列表边缘渐隐\n【更新】应用目录共52款，弥音分车机版/安卓版", "versionCode": 84, "versionName": "1.3.19"}
