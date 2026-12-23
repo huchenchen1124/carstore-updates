@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【修复】安装按钮灰色点不了：点安装时自动隐藏小白点，装完回来自动恢复，不再挡住系统安装按钮\n【修复】下载太慢：换用更快的下载线路，太慢自动切换备用线路\n【更新】车鱼视听换3.20.1版实测（装过旧版先卸载再装）；应用目录共47款，含11个独家工具", "versionCode": 79, "versionName": "1.3.14"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【修复】打开软件详情时大图标闪现：取消图标飞入动画，详情页直接显示\n【更新】应用目录共47款，下拉刷新即可看到新软件", "versionCode": 80, "versionName": "1.3.15"}
