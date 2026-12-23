@@ -1,0 +1,34 @@
+{
+ "wallpapers": [
+  {
+   "name": "深海蓝",
+   "from": "智车管家",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/wallpapers/deep-sea.jpg"
+  },
+  {
+   "name": "紫霞",
+   "from": "智车管家",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/wallpapers/purple.jpg"
+  },
+  {
+   "name": "墨绿",
+   "from": "智车管家",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/wallpapers/forest.jpg"
+  },
+  {
+   "name": "日落橙",
+   "from": "智车管家",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/wallpapers/sunset.jpg"
+  },
+  {
+   "name": "星空黑",
+   "from": "智车管家",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/wallpapers/starry.jpg"
+  },
+  {
+   "name": "冰川青",
+   "from": "智车管家",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/wallpapers/glacier.jpg"
+  }
+ ]
+}
