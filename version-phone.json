@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【新版】小白点改单点：点一下返回、双击回桌面、长按清理后台，闲置自动半透明\n【修复】冷车启动闪屏：开机后小白点延迟20秒再显示，不和原车桌面抢绘制\n【更新】应用目录共45款，含11个独家工具", "versionCode": 77, "versionName": "1.3.12"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/phone.apk", "forceUpdate": false, "notes": "【修复】下载太慢：换用更快的下载线路，速度太慢会自动切换备用线路，不用再等几十KB慢慢下\n【更新】应用目录共45款，含11个独家工具", "versionCode": 78, "versionName": "1.3.13"}
