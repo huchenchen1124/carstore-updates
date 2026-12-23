@@ -1014,6 +1014,27 @@
    "updated": "2026-12-18",
    "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/26DD293592CAB1C3DFAC086E2A444D2C.apk?fsname=com.tencent.mobileqq_9.5.0.apk",
    "version": "v9.5.0"
+  },
+  {
+   "category": "实用工具",
+   "desc": "给主屏幕换壁纸，6款预设加自己的图片",
+   "features": [
+    "6款预设壁纸点选即换",
+    "可用自己的图片做壁纸",
+    "按主屏1920x720适配"
+   ],
+   "icon": "https://gh-proxy.com/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.wallpaper.png",
+   "info": "智车管家独家 · v1.0 · 17KB",
+   "intro": "智车管家独家工具。给车机主屏幕换壁纸：6款预设渐变壁纸点选即设，也可以选自己的图片。设完回原车桌面看效果，原车桌面认不认系统壁纸以实测为准。",
+   "minAndroid": "",
+   "name": "桌面壁纸",
+   "pkg": "com.sasaki.wallpaper",
+   "resolution": "横屏",
+   "screenshots": [],
+   "size": "17KB",
+   "updated": "2026-12-23",
+   "url": "https://gh-proxy.com/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/wallpaper-1.0.apk",
+   "version": "1.0"
   }
  ],
  "blockedPackages": [
