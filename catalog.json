@@ -60,8 +60,8 @@
    "resolution": "横屏",
    "size": "29KB",
    "updated": "2026-12-24",
-   "version": "1.2",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/usbmode-1.2.apk"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/usbmode-1.2.apk",
+   "version": "1.2"
   },
   {
    "category": "实用工具",
@@ -81,8 +81,8 @@
    "resolution": "手机竖屏",
    "size": "约26MB",
    "updated": "2026-12-24",
-   "version": "v1.74",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/magic-1.74.apk"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/magic-1.74.apk",
+   "version": "v1.74"
   },
   {
    "category": "实用工具",
@@ -540,8 +540,8 @@
    "resolution": "车机横屏",
    "size": "约38MB",
    "updated": "2026-12-24",
-   "version": "v1.0.10",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/qishui-car-1.0.10.apk"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/qishui-car-1.0.10.apk",
+   "version": "v1.0.10"
   },
   {
    "category": "音乐娱乐",
@@ -669,8 +669,8 @@
    "resolution": "车机横屏",
    "size": "约71MB",
    "updated": "2026-12-24",
-   "version": "v6.2.81",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/netease-car-6.2.81.apk"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/netease-car-6.2.81.apk",
+   "version": "v6.2.81"
   },
   {
    "category": "导航地图",
@@ -742,8 +742,8 @@
    "resolution": "车机横屏",
    "size": "约44MB",
    "updated": "2026-12-24",
-   "version": "v7.1.0.04",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/ximalaya-car-7.1.0.04.apk"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/ximalaya-car-7.1.0.04.apk",
+   "version": "v7.1.0.04"
   },
   {
    "category": "视频影音",
@@ -1082,6 +1082,29 @@
    "version": "2026.09.02.2206-android"
   },
   {
+   "category": "导航地图",
+   "desc": "小米/红米CarWith首次连接要装的组件，装手机上不要装车机",
+   "features": [
+    "小米/红米手机下载，装手机不要装车机",
+    "CarWith首次连接提示下载的就是这个组件",
+    "百度官方手机版，配合车机版接收端有线互联",
+    "不用CarWith时也可单独打开连接",
+    "包约157MB，建议WiFi下载"
+   ],
+   "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.baidu.carlife.png",
+   "info": "手机版组件 · 百度官方 · v8.9.7 · 约157MB",
+   "intro": "小米/红米手机下载安装到手机上，不要装车机：这是小米/红米CarWith首次连接百度CarLife车机时提示下载的CarLife组件（百度官方手机版百度CarLife+），用手机版智车管家下载安装到手机，装好后CarWith才能和车机版接收端有线互联。车机上装的是目录里的百度CarLife车机版/新版接收端，这个组件不要装车机。不用CarWith时也可单独打开本应用连接车机。包约157MB，建议连WiFi下载。用法：手机装好后打开CarWith进CarLife连接（连接与提示保持打开），车机打开接收端选有线，插数据线后两边点允许。",
+   "minAndroid": "Android 6.0+",
+   "name": "百度CarLife组件（小米红米手机下载）",
+   "pkg": "com.baidu.carlife",
+   "resolution": "手机版 · 配合车机接收端",
+   "screenshots": [],
+   "size": "约157MB",
+   "updated": "2026-12-24",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/baidu-carlife-component-8.9.7.apk",
+   "version": "8.9.7"
+  },
+  {
    "category": "实用工具",
    "desc": "语音输入强，车机打字更方便",
    "features": [
@@ -1171,17 +1194,7 @@
   },
   {
    "category": "导航地图",
-   "name": "mcarplay（小米手机专用）",
-   "pkg": "com.mcarplay.app",
-   "version": "v0.1.8",
    "desc": "小米手机专用：装手机上，配合车机DiPlay互联",
-   "info": "小米手机专用 · 测试软件 · v0.1.8 · 约16MB",
-   "size": "约16MB",
-   "minAndroid": "Android 12+",
-   "resolution": "手机端 · 小米CarWith专用",
-   "updated": "2026-12-23",
-   "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.shihab.diplay.png",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/mcarplay-0.1.8.apk",
    "features": [
     "小米手机专用，需CarWith",
     "装在手机上，不是装车机",
@@ -1189,7 +1202,17 @@
     "非小米手机用不了",
     "实验性项目，以实测为准"
    ],
-   "intro": "mcarplay装在小米手机上，把小米CarWith画面转成CarPlay发给车机DiPlay接收。小米手机专用：没有CarWith的手机（vivo/OPPO/华为等）用不了。用法：车机先打开DiPlay，手机打开mcarplay连接。实验性开源项目，B70未实测，以实测为准。"
+   "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.shihab.diplay.png",
+   "info": "小米手机专用 · 测试软件 · v0.1.8 · 约16MB",
+   "intro": "mcarplay装在小米手机上，把小米CarWith画面转成CarPlay发给车机DiPlay接收。小米手机专用：没有CarWith的手机（vivo/OPPO/华为等）用不了。用法：车机先打开DiPlay，手机打开mcarplay连接。实验性开源项目，B70未实测，以实测为准。",
+   "minAndroid": "Android 12+",
+   "name": "mcarplay（小米手机专用）",
+   "pkg": "com.mcarplay.app",
+   "resolution": "手机端 · 小米CarWith专用",
+   "size": "约16MB",
+   "updated": "2026-12-23",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/mcarplay-0.1.8.apk",
+   "version": "v0.1.8"
   },
   {
    "category": "视频影音",
@@ -1209,8 +1232,8 @@
    "resolution": "车机横屏适配",
    "size": "约11MB",
    "updated": "2026-12-23",
-   "version": "v2.8.6",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6.apk"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6.apk",
+   "version": "v2.8.6"
   },
   {
    "category": "视频影音",
@@ -1230,8 +1253,8 @@
    "resolution": "手机竖屏",
    "size": "约11MB",
    "updated": "2026-12-23",
-   "version": "v2.8.6",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6.apk"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6.apk",
+   "version": "v2.8.6"
   },
   {
    "category": "其他应用",
