@@ -989,23 +989,23 @@
   },
   {
    "category": "导航地图",
-   "desc": "苹果手机CarPlay互联，有线/无线",
+   "desc": "CarPlay互联接收端，B70走USB有线",
    "features": [
-    "苹果手机CarPlay投屏",
-    "USB有线连接",
-    "无线需车机WiFi热点",
-    "iPhone不用装应用",
-    "非官方认证，以实测为准"
+    "苹果CarPlay / 小米mcarplay投屏",
+    "B70请用USB有线连接",
+    "B70无线蓝牙应用不可用",
+    "首次需客服远程开VPN授权",
+    "非官方认证，以实际连接为准"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.shihab.diplay.png",
    "info": "苹果互联 · 开源预览版 · v0.2.23 · 约19MB",
-   "intro": "DiPlay是开源的CarPlay接收端，装在车机上，苹果手机不用装东西，连接后可把iPhone的导航、音乐、通话投到车机大屏。支持USB有线连接，无线连接需要车机WiFi热点。注意：这是第三方开源预览版，非Apple官方认证，未来iOS更新可能影响使用；奔腾B70上无线未验证、有线以实测为准。",
+   "intro": "DiPlay是开源的CarPlay接收端，装在车机上，可配合iPhone或小米手机mcarplay把导航、音乐投到车机大屏。奔腾B70注意：原车蓝牙只供通话音乐、应用用不了，无线连接走不通，请用USB有线连接（DiPlay里点“通过USB连接”）。首次有线连接会提示无法打开VPN授权界面，这是DiPlay本地转发互联网络需要的权限，不是翻墙；需要用电脑开一次授权，请联系客服QQ 5643959远程处理，不要自己敲命令。第三方开源预览版，非Apple官方认证，以实际连接为准。",
    "minAndroid": "Android 7.0+",
    "name": "DiPlay",
    "pkg": "com.shihab.diplay",
-   "resolution": "车载互联 · 需iPhone实测",
+   "resolution": "车载互联 · B70有线使用",
    "size": "约19MB",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/diplay-0.2.23.apk",
    "version": "v0.2.23"
   },
@@ -1194,23 +1194,23 @@
   },
   {
    "category": "导航地图",
-   "desc": "小米手机专用：装手机上，配合车机DiPlay互联",
+   "desc": "小米手机专用：装手机上，配合车机DiPlay有线互联",
    "features": [
     "小米手机专用，需CarWith",
     "装在手机上，不是装车机",
-    "配合车机DiPlay使用",
-    "非小米手机用不了",
-    "实验性项目，以实测为准"
+    "配合车机DiPlay走USB有线",
+    "目标车机选已配对的奔腾B70",
+    "首次DiPlay需客服远程开VPN授权"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.shihab.diplay.png",
    "info": "小米手机专用 · 测试软件 · v0.1.8 · 约16MB",
-   "intro": "mcarplay装在小米手机上，把小米CarWith画面转成CarPlay发给车机DiPlay接收。小米手机专用：没有CarWith的手机（vivo/OPPO/华为等）用不了。用法：车机先打开DiPlay，手机打开mcarplay连接。实验性开源项目，B70未实测，以实测为准。",
+   "intro": "mcarplay装在小米手机上，把小米CarWith画面转成CarPlay发给车机DiPlay接收。小米手机专用：没有CarWith的手机（vivo/OPPO/华为等）用不了。奔腾B70用法：车机打开DiPlay点“通过USB连接”，手机打开mcarplay，蓝牙配对里目标车机选择已配对的“奔腾B70”，再插数据线连接；B70无线蓝牙应用不可用，不要走无线。首次连接DiPlay会提示VPN授权，需要用电脑开一次，请联系客服QQ 5643959远程处理，不要自己敲命令。实验性开源项目，以实际连接为准。",
    "minAndroid": "Android 12+",
    "name": "mcarplay（小米手机专用）",
    "pkg": "com.mcarplay.app",
    "resolution": "手机端 · 小米CarWith专用",
    "size": "约16MB",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/mcarplay-0.1.8.apk",
    "version": "v0.1.8"
   },
