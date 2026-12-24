@@ -769,7 +769,7 @@
   },
   {
    "category": "视频影音",
-   "desc": "腾讯视频大屏版，热剧、电影、综艺",
+   "desc": "腾讯视频大屏版，B70全屏修复测试版",
    "features": [
     "腾讯视频官方大屏版",
     "热剧、电影、综艺齐全",
@@ -778,16 +778,16 @@
     "体育赛事直播"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.ktcp.video.png",
-   "info": "云视听TV版 · v20.5.0.1015 · 约30MB",
-   "intro": "腾讯视频官方大屏版（云视听极光），专为电视与车载大屏适配，横屏大字、操作简单。热播剧、电影、综艺、体育赛事齐全，会员权益与手机互通。",
+   "info": "云视听TV版 · v20.5.0.1015修复版 · 约31MB",
+   "intro": "腾讯视频官方大屏版（云视听极光），热播剧、电影、综艺、体育赛事齐全，会员权益与手机互通。本版针对B70的1920×720超宽屏做了全屏修复：原版被系统按16:9比例限制，右边黑边、隐私协议弹窗被截断点不了同意；修复版解除比例限制全屏显示，B70实测中，以实测为准。装过旧版腾讯视频的请先卸载旧版再装本版（签名不同不能覆盖，会员需重新登录）。停车时观看，行车勿看视频。",
    "minAndroid": "Android 4.0+",
    "name": "腾讯视频云视听极光",
    "pkg": "com.ktcp.video",
-   "resolution": "车机横屏大屏适配（TV版）",
-   "size": "约30MB",
-   "updated": "2026-12-11",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tencent-video-tv.apk",
-   "version": "v20.5.0.1015"
+   "resolution": "1920×720超宽屏全屏修复（TV版）",
+   "size": "约31MB",
+   "updated": "2026-12-24",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tencent-video-tv-b70fix.apk",
+   "version": "v20.5.0.1015修复版"
   },
   {
    "category": "视频影音",
