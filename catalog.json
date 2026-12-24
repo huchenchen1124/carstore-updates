@@ -1215,6 +1215,28 @@
    "version": "v0.1.8"
   },
   {
+   "category": "导航地图",
+   "desc": "装手机上：原厂车联投到车机浏览器，B70测试",
+   "features": [
+    "装在手机上，车机勿装",
+    "小米/vivo/OPPO/荣耀/三星原厂车联",
+    "浏览器投屏：车机浏览器打开手机地址",
+    "无线CarPlay输出：需车机支持无线CarPlay",
+    "安卓13+、arm64手机专用"
+   ],
+   "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/dev.carmode.carplusprobe.png",
+   "info": "手机版 · 测试软件 · v3.0 · 约8MB",
+   "intro": "CarMode装在手机上，不是装车机。它调用手机原厂车联（小米CarWith、vivo智能车载、OPPO Car+、荣耀、三星），把车联画面显示在手机上，或通过同一局域网投到车机自带浏览器（手机开热点、车机连热点，浏览器打开手机显示的192.168地址:8787），也可按无线CarPlay协议输出到支持无线CarPlay的车机。奔腾B70注意：原车没有浏览器，浏览器投屏这条在B70上走不通；原车也不支持无线CarPlay，可配合目录里的DiPlay试无线CarPlay输出，但B70蓝牙限制下未验证，以实测为准。要求安卓13以上arm64手机，手机须有原厂车联组件。第三方免费工具，源码未公开，测试软件。",
+   "minAndroid": "Android 13+（arm64）",
+   "name": "CarMode浏览器投屏（手机版）",
+   "pkg": "dev.carmode.carplusprobe",
+   "resolution": "手机端 · 浏览器/无线CarPlay投屏",
+   "size": "约8MB",
+   "updated": "2026-12-24",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carmode-3.0.apk",
+   "version": "v3.0"
+  },
+  {
    "category": "视频影音",
    "desc": "开源免费音乐，0广告，B70白屏修复测试版",
    "features": [
