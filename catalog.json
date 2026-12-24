@@ -413,18 +413,18 @@
   },
   {
    "category": "导航地图",
-   "desc": "轻量版：7.5魔改32位约109MB，比共存版轻一半多，导航更跟手；车道级以实际显示为准",
+   "desc": "【装前必看】先卸载官方高德/多屏魔改版再装本版；原厂系统高德卸不掉的装不了，请用共存版。轻量7.5魔改约109MB，车道级以实际显示为准",
    "features": [
+    "装前先卸载官方高德/多屏魔改版（同包名签名不同，不卸必报应用未安装）",
+    "原厂系统高德只有停用没有卸载的，装不了本版，请装车道级共存版",
     "轻量版，包体约109MB，老车机更流畅",
     "车道级导航资源（以实际显示为准）",
     "巡航红绿灯双灯读秒",
-    "去掉版本更新提示",
-    "32位版本，老车机也能装",
-    "与官方版同包名，二选一安装"
+    "去掉版本更新提示"
    ],
    "icon": "icons/com.autonavi.amapauto.feiping.png",
    "info": "轻量版 · v7.5.0.600082 · 约109MB",
-   "intro": "高德车道级轻量版：基于7.5版魔改，32位、约109MB，比281MB的车道级共存版轻一半多，B70这类老车机导航更跟手、不易一顿一顿。带车道级导航资源，实际车道级显示以实际为准，不同路段效果不同。巡航红绿灯双灯读秒、去掉更新提示。注意：与官方高德车机版同包名，二选一安装，装本版前需先卸载官方版/飞屏魔改版；想和官方共存、要完整车道级的装「高德车道级共存版」，但那个包重、老车机可能卡，装后建议在设置里把地图性能模式调低。第三方魔改，非官方出品。",
+   "intro": "【安装前必看】本版与官方高德车机版、多屏魔改版同包名但签名不同、版本更低，车上装着官方版/多屏版时直接安装会报“应用未安装”。必须先卸载官方版/多屏版，再安装本版；车道级共存版是不同包名，可以保留。如果车上高德是原厂系统应用、只有停用没有卸载，本版装不了，请改装「高德车道级共存版」。\n高德车道级轻量版：基于7.5版魔改，32位、约109MB，比281MB的车道级共存版轻一半多，B70这类老车机导航更跟手、不易一顿一顿。带车道级导航资源，实际车道级显示以实际为准，不同路段效果不同。巡航红绿灯双灯读秒、去掉更新提示。",
    "minAndroid": "Android 4.0.3+（32位）",
    "name": "高德车道级轻量版",
    "pkg": "com.autonavi.amapauto",
@@ -436,34 +436,6 @@
    ],
    "size": "约109MB",
    "updated": "2026-12-24",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/gaode-feiping.apk",
-   "version": "v7.5.0.600082"
-  },
-  {
-   "category": "导航地图",
-   "desc": "第三方魔改：巡航双灯读秒、去更新，飞屏待实测；与官方版同包名，二选一安装",
-   "features": [
-    "第三方魔改，非官方出品",
-    "巡航红绿灯双灯读秒",
-    "去掉版本更新提示",
-    "飞屏待实测，效果因车而异",
-    "32位版本，老车机也能装",
-    "与官方版同包名，二选一安装"
-   ],
-   "icon": "icons/com.autonavi.amapauto.feiping.png",
-   "info": "第三方魔改 · v7.5.0.600082 · 约109MB",
-   "intro": "社区第三方魔改的高德车机版（非官方），基于 7.5 版修改：巡航时红绿灯双灯读秒、去掉更新提示。飞屏（导航投到仪表）功能未经实测确认，不同车型效果不同，装前请知悉。与官方版同包名，二选一安装，切换需先卸载。",
-   "minAndroid": "Android 4.0.3+（32位）",
-   "name": "高德地图飞屏魔改版",
-   "pkg": "com.autonavi.amapauto",
-   "resolution": "车机横屏大屏适配",
-   "screenshots": [
-    "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/1.jpg",
-    "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/2.jpg",
-    "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.autonavi.amapauto.feiping/3.jpg"
-   ],
-   "size": "约109MB",
-   "updated": "2026-12-10",
    "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/gaode-feiping.apk",
    "version": "v7.5.0.600082"
   },
@@ -1238,7 +1210,7 @@
   },
   {
    "category": "视频影音",
-   "desc": "开源免费音乐，0广告，B70白屏修复测试版",
+   "desc": "【装前必看】先卸载官方弥音再装修复版，装完版本号应为2.8.7；还显示2.8.6说明没装上。车机/安卓通用",
    "features": [
     "开源免费，0广告",
     "车机/手机通用一个包",
@@ -1247,7 +1219,7 @@
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.xhd2005.puretone.png",
    "info": "开源音乐 · v2.8.7修复版（基于2.8.6） · 约11MB",
-   "intro": "弥音MELUNE开源免费音乐播放器，0广告，车机手机同一个通用包，只保留一个目录入口，不会两个版本同时下载。本版基于2.8.6，针对安卓9车机旧WebView白屏做了兼容修复（强制旧内核兼容包加载），版本号升为2.8.7，已装旧版的目录按钮会显示「更新」。B70实测中，以实测为准。因修复版签名与官方不同，点更新前请先卸载旧版弥音再安装，账号需重新登录。软件免费开源，GPL-3.0协议。",
+   "intro": "【安装前必看】修复版与官方版签名不同，必须先卸载官方弥音，再安装本修复版；装完在设置-应用里确认版本号为2.8.7，若仍是2.8.6说明旧版未卸/修复版未装上，白屏先按此排查。\n弥音MELUNE开源免费音乐播放器，0广告，车机手机同一个通用包，只保留一个目录入口，不会两个版本同时下载。本版基于2.8.6，针对安卓9车机旧WebView白屏做了兼容修复（强制旧内核兼容包加载），版本号升为2.8.7，已装旧版的目录按钮会显示「更新」。B70实测中，以实测为准。因修复版签名与官方不同，点更新前请先卸载旧版弥音再安装，账号需重新登录。软件免费开源，GPL-3.0协议。",
    "minAndroid": "Android 6.0+",
    "name": "弥音音乐（车机/安卓通用）",
    "pkg": "com.xhd2005.puretone",
