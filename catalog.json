@@ -89,22 +89,22 @@
    "desc": "测试软件 · 测导航能不能投到仪表盘，B70以实测为准",
    "features": [
     "测试软件，以实测为准",
-    "新测：紫色无障碍悬浮窗卡片位",
+    "修复：4紫色悬浮窗卡片位报错",
     "新测：高德进仪表卡片位/整屏进仪表",
     "先把仪表切到导航图标那页再测"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.clusterdiag.png",
-   "info": "测试软件 · v1.2 · 21KB",
-   "intro": "【测试软件】测导航能不能投到仪表盘。先把仪表切到导航图标那页，再依次点4、5、6：4紫色无障碍悬浮窗放仪表卡片位（需开无障碍），5把高德启动到仪表卡片位，6高德整屏进仪表。哪种出画面就用哪条做正式飞屏。奔腾B70以实测为准，没测通不承诺。",
+   "info": "测试软件 · v1.3 · 21KB",
+   "intro": "【测试软件】测导航能不能投到仪表盘。先把仪表切到导航图标那页，再依次点4、5、6：4紫色悬浮窗放仪表卡片位（需悬浮窗权限），5把高德启动到仪表卡片位，6高德整屏进仪表。哪种出画面就用哪条做正式飞屏。奔腾B70以实测为准，没测通不承诺。",
    "minAndroid": "",
    "name": "仪表飞屏测试",
    "pkg": "com.sasaki.clusterdiag",
    "resolution": "横屏",
    "screenshots": [],
    "size": "21KB",
-   "updated": "2026-12-23",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/clusterdiag-1.2.apk",
-   "version": "1.2"
+   "updated": "2026-12-24",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/clusterdiag-1.3.apk",
+   "version": "1.3"
   },
   {
    "category": "实用工具",
