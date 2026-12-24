@@ -1,403 +1,139 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>智车管家 · 官方下载</title>
-<meta name="description" content="智车管家：车机应用管家。应用清单保持最新版，音乐、导航一键下载，手机发车机，更新公告弹窗提醒。">
-<link rel="icon" type="image/png" href="icon.png">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>奔腾B70车机升级 · 智车管家官网</title>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
-    min-height: 100vh; color: #fff; padding: 36px 18px 48px;
-    background:
-      radial-gradient(600px 400px at 90% -5%, rgba(20,184,166,.35), transparent 60%),
-      radial-gradient(700px 500px at -10% 105%, rgba(109,74,255,.40), transparent 60%),
-      linear-gradient(160deg, #172652, #0D1436 55%, #1D0F3A);
-  }
-  .wrap { max-width: 560px; margin: 0 auto; }
-  .icon {
-    display: block; width: 92px; height: 92px; margin: 0 auto 18px;
-    filter: drop-shadow(0 16px 28px rgba(20,120,255,.45));
-  }
-  .bar { width: 56px; height: 5px; border-radius: 3px; margin: 0 auto 16px;
-         background: linear-gradient(90deg, #FFC93C, #FF7A18, #FF4E7A); }
-  h1 { text-align: center; font-size: 34px; letter-spacing: 2px; }
-  .slogan { text-align: center; color: #C4D0F0; font-size: 16px; margin: 10px 0 28px; line-height: 1.6; }
-  .card {
-    background: linear-gradient(145deg, #223063, #151E48);
-    border: 1px solid #485C9E; border-radius: 24px;
-    padding: 22px; margin-bottom: 16px;
-    box-shadow: 0 10px 28px rgba(0,0,0,.45);
-  }
-  .card h2 { font-size: 19px; margin-bottom: 8px; }
-  .card p { color: #C4D0F0; font-size: 15px; line-height: 1.65; }
-  .feature { display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; }
-  .feature + .feature { border-top: 1px solid rgba(72,92,158,.45); }
-  .dot { flex: 0 0 auto; width: 12px; height: 12px; border-radius: 4px; margin-top: 6px; }
-  .feature b { display: block; font-size: 16px; margin-bottom: 2px; }
-  .feature span { color: #C4D0F0; font-size: 14px; line-height: 1.55; }
-  .dl {
-    display: block; text-align: center; text-decoration: none; color: #fff;
-    font-size: 19px; font-weight: 700; padding: 17px; border-radius: 999px;
-    margin-bottom: 14px; box-shadow: 0 10px 24px rgba(0,0,0,.4);
-  }
-  .dl small { display: block; font-size: 13px; font-weight: 400; opacity: .9; margin-top: 3px; }
-  .dl-car { background: linear-gradient(90deg, #FFC93C, #FF7A18); box-shadow: 0 10px 24px rgba(255,122,24,.35); }
-  .dl-phone { background: linear-gradient(90deg, #2EE6A8, #0EA5B7); box-shadow: 0 10px 24px rgba(20,184,166,.30); }
-  .dl-count {
-    display: block; text-align: center; margin: 2px auto 20px; width: fit-content;
-    padding: 8px 22px; border-radius: 999px; font-size: 15px; color: #C4D0F0;
-    background: rgba(34,48,99,.65); border: 1px solid #485C9E;
-    box-shadow: 0 8px 20px rgba(0,0,0,.35);
-  }
-  .dl-count b { color: #FFC93C; font-size: 19px; font-weight: 800; }
-  .promo-banner {
-    text-align: center; border-radius: 24px; padding: 20px 18px; margin-bottom: 16px;
-    background: linear-gradient(90deg, #FFC93C, #FF7A18); color: #fff;
-    box-shadow: 0 12px 28px rgba(255,122,24,.40);
-  }
-  .promo-banner b { display: block; font-size: 24px; letter-spacing: 1px; margin-bottom: 6px; }
-  .promo-banner span { font-size: 15px; line-height: 1.6; }
-  .steps { color: #C4D0F0; font-size: 15px; line-height: 1.9; padding-left: 20px; }
-  .note { color: #92A3D6; font-size: 13px; text-align: center; line-height: 1.7; margin-top: 22px; }
-  .contact-qq { font-size: 26px; font-weight: 800; letter-spacing: 1px; margin: 4px 0 14px; }
-  .contact-btns { display: flex; gap: 12px; flex-wrap: wrap; }
-  .contact-btn {
-    flex: 1 1 180px; text-align: center; text-decoration: none; color: #fff;
-    font-size: 16px; font-weight: 700; padding: 14px; border-radius: 999px;
-    border: 0; cursor: pointer; font-family: inherit;
-    box-shadow: 0 10px 24px rgba(0,0,0,.35);
-  }
-  .contact-copy { background: linear-gradient(90deg, #FFC93C, #FF7A18); }
-  .contact-chat { background: linear-gradient(90deg, #2EE6A8, #0EA5B7); }
-  .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
-  .price-cell {
-    border-radius: 20px; padding: 18px 10px 16px; text-align: center;
-    background: linear-gradient(145deg, #223063, #151E48);
-    border: 1px solid #485C9E; box-shadow: 0 8px 22px rgba(0,0,0,.4);
-    position: relative;
-  }
-  .price-cell .tier { font-size: 16px; font-weight: 700; }
-  .price-cell .amount { font-size: 34px; font-weight: 800; margin: 6px 0 2px; }
-  .price-cell .amount small { font-size: 16px; font-weight: 700; }
-  .price-cell .sub { color: #C4D0F0; font-size: 13px; }
-  .price-cell.hot { border: 2px solid #FFC93C; }
-  .price-cell.hot .amount { color: #FFC93C; }
-  .price-tag {
-    position: absolute; top: -11px; right: 14px; font-size: 12px; font-weight: 800;
-    color: #fff; padding: 3px 12px; border-radius: 999px;
-    background: linear-gradient(90deg, #FFC93C, #FF7A18);
-    box-shadow: 0 6px 16px rgba(255,122,24,.4);
-  }
-  .shots-card { overflow: hidden; }
-  .shots-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .shots-head h2 { margin-bottom: 0; }
-  .shots-nav { display: flex; gap: 8px; }
-  .shots-nav button {
-    width: 38px; height: 38px; border-radius: 50%; border: 1px solid #485C9E;
-    background: rgba(21,30,72,.75); color: #fff; font-size: 22px; line-height: 1;
-    cursor: pointer; font-family: inherit;
-  }
-  .shots {
-    display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
-    padding: 18px 2px 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
-  }
-  .shots::-webkit-scrollbar { display: none; }
-  .shot { flex: 0 0 min(78%, 330px); scroll-snap-align: center; text-align: center; }
-  .shot img {
-    display: block; width: 100%; aspect-ratio: 930 / 1930; object-fit: cover;
-    border-radius: 24px; border: 1px solid #485C9E;
-    box-shadow: 0 14px 30px rgba(0,0,0,.45); background: #10183C;
-  }
-  .shot.wide { flex: 0 0 98%; }
-  .shot.wide img { aspect-ratio: 16 / 9; border-radius: 18px; }
-  .shot figcaption { color: #C4D0F0; font-size: 15px; font-weight: 700; margin-top: 10px; }
-  .shots-dots { display: flex; justify-content: center; gap: 8px; padding-top: 8px; }
-  .shots-dots button {
-    width: 9px; height: 9px; padding: 0; border: 0; border-radius: 999px;
-    background: #485C9E; cursor: pointer; transition: all .25s ease;
-  }
-  .shots-dots button.active { width: 26px; background: linear-gradient(90deg,#FFC93C,#FF7A18); }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <img class="icon" src="icon.png" alt="智车管家图标" width="92" height="92">
-  <div class="bar"></div>
-  <h1>智车管家</h1>
-  <p class="slogan">车机应用管家 · 音乐导航一键下载<br>清单保持最新版，装车不用求人</p>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#071426;color:#eaf4ff;line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 70px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;position:sticky;top:0;background:rgba(7,20,38,.92);backdrop-filter:blur(8px);z-index:9}
+.logo{font-weight:900;font-size:20px}.logo span{color:#38b6ff}
+nav a{color:#cfe8ff;text-decoration:none;margin-left:16px;font-size:14px}
+.hero{text-align:center;padding:44px 0 26px}
+.badge{display:inline-block;border:1px solid #2b6ea8;color:#8fd2ff;border-radius:999px;padding:5px 16px;font-size:14px;margin-bottom:18px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.15;font-weight:900}h1 .blue{color:#38b6ff}h1 .green{color:#3ee08a}
+.sub{color:#a9c8e8;font-size:clamp(16px,2.6vw,21px);margin:16px auto 24px;max-width:760px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.btn{background:#0f8fe8;color:#fff;text-decoration:none;font-weight:800;padding:14px 30px;border-radius:14px;font-size:17px}
+.btn.ghost{background:transparent;border:1px solid #2b6ea8;color:#bfe6ff}
+img.shot{width:100%;border-radius:20px;border:1px solid #1d4a73;display:block}
+section{padding:42px 0 6px}h2{font-size:clamp(27px,4.5vw,40px);font-weight:900;margin-bottom:8px}h2 .blue{color:#38b6ff}
+.lead{color:#a9c8e8;margin-bottom:20px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,#102c4e,#0b1f3a);border:1px solid #1d4a73;border-radius:18px;padding:20px}
+.card b{font-size:19px;display:block;margin-bottom:6px}.card p{color:#a9c8e8;font-size:15px}
+.num{color:#38b6ff;font-weight:900;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.two{grid-template-columns:1fr}nav a{display:none}}
+.price{text-align:center;background:linear-gradient(160deg,#0e3a63,#0a2242);border:1px solid #2b6ea8;border-radius:22px;padding:30px 20px}
+.price .big{font-size:56px;font-weight:900;color:#3ee08a}.price .old{color:#7fa6c9;text-decoration:line-through;font-size:20px}
+table{width:100%;border-collapse:collapse;background:#0b1f3a;border-radius:16px;overflow:hidden}
+td{padding:13px 16px;border-bottom:1px solid #173a5f}td:last-child{text-align:right;font-weight:800;color:#8fd2ff}
+.warn{background:#2a1608;border:1px solid #8a5a1d;border-radius:18px;padding:18px 20px;color:#ffd9a3}
+footer{text-align:center;color:#7fa6c9;padding:44px 0 10px;font-size:14px}
+.qq{font-size:22px;font-weight:900;color:#fff}
+</style></head><body><div class="wrap">
+<nav><div class="logo">智车管家 <span>B70车机升级</span></div>
+<div><a href="#effect">装完效果</a><a href="#apps">应用目录</a><a href="#models">支持车型</a><a href="#steps">安装流程</a><a href="#price">价格</a><a href="#faq">常见问题</a></div></nav>
 
-  <a class="dl dl-car" id="dl-car" href="https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/car-1.3.17.apk">下载车机版<small id="ver-car">装在车机上使用</small></a>
-  <a class="dl dl-phone" id="dl-phone" href="https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/phone-1.3.22.apk">下载手机版<small id="ver-phone">装在手机上，可发送应用到车机</small></a>
-  <p class="dl-count" id="dl-count">已有 <b id="dl-count-num">36</b> 人下载</p>
-
-  <div class="promo-banner">
-    <b>🎉 免费领一天试用卡密</b>
-    <span>新用户福利：装好车机版后，把屏幕上的机器码发到商家 QQ <b>5643959</b>，即可免费领取一天试用卡密，试用满意再买。</span>
-  </div>
-
-  <div class="card shots-card">
-    <div class="shots-head">
-      <h2>手机版截图</h2>
-      <div class="shots-nav">
-        <button id="shots-prev" type="button" aria-label="上一张截图">‹</button>
-        <button id="shots-next" type="button" aria-label="下一张截图">›</button>
-      </div>
-    </div>
-    <div class="shots" id="shots">
-      <figure class="shot">
-        <img src="screenshots/phone/glass-home.jpg" alt="智车管家手机版玻璃界面首页截图" loading="lazy">
-        <figcaption>玻璃拟态首页 · v1.3.14</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="screenshots/phone/glass-apps.jpg" alt="智车管家手机版玻璃界面应用页截图" loading="lazy">
-        <figcaption>玻璃拟态应用页 · v1.3.14</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="screenshots/phone/glass-transfer.jpg" alt="智车管家手机版玻璃界面传输页截图" loading="lazy">
-        <figcaption>玻璃拟态传输页 · v1.3.14</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="screenshots/phone/glass-detail.jpg" alt="智车管家手机版玻璃界面应用详情截图" loading="lazy">
-        <figcaption>玻璃拟态应用详情 · v1.3.14</figcaption>
-      </figure>
-    </div>
-    <div class="shots-dots" id="shots-dots" aria-label="截图切换"></div>
-  </div>
-
-  <div class="card shots-card">
-    <div class="shots-head">
-      <h2>车机版截图</h2>
-      <div class="shots-nav">
-        <button id="car-shots-prev" type="button" aria-label="上一张车机版截图">‹</button>
-        <button id="car-shots-next" type="button" aria-label="下一张车机版截图">›</button>
-      </div>
-    </div>
-    <div class="shots" id="car-shots">
-      <figure class="shot wide">
-        <img src="screenshots/car/glass-home.png" alt="智车管家车机版玻璃界面首页" loading="lazy">
-        <figcaption>玻璃拟态推荐页 · 白色B70壁纸 · 下滑刷新</figcaption>
-      </figure>
-      <figure class="shot wide">
-        <img src="screenshots/car/glass-apps.png" alt="智车管家车机版玻璃界面应用商店" loading="lazy">
-        <figcaption>玻璃拟态软件页 · 独家工具</figcaption>
-      </figure>
-      <figure class="shot wide">
-        <img src="screenshots/car/glass-activation.png" alt="智车管家车机版玻璃界面激活页" loading="lazy">
-        <figcaption>玻璃拟态激活页 · 一天试用</figcaption>
-      </figure>
-    </div>
-    <div class="shots-dots" id="car-shots-dots" aria-label="车机版截图切换"></div>
-  </div>
-
-  <div class="card">
-    <div class="feature"><div class="dot" style="background:linear-gradient(135deg,#FFC93C,#FF7A18)"></div>
-      <div><b>应用清单保持最新版</b><span>现已收录55款：百度CarLife车机版接收器（B70实车测通，有线互联高德导航、QQ音乐、手机镜像）、仪表飞屏测试（测试软件，测能不能投到仪表盘）、高德车道级轻量版（老车机更流畅）、QPlay开源互联接收器（CarLife有线互联）、DiPlay苹果手机CarPlay互联、车鱼视听（抖音+汽水音乐一体）、高德地图、QQ音乐车机版、酷我车机版、汽水音乐、网易云、喜马拉雅等常用车机应用，还有油耗记录、保养提醒、挪车二维码、停车找车、息屏时钟、驾驶记录、一键求助、轮胎保养、限行提醒、白噪音、清理缓存11个独家小工具。清单远程更新，打开就是最新版。</span></div></div>
-    <div class="feature"><div class="dot" style="background:linear-gradient(135deg,#2EE6A8,#0EA5B7)"></div>
-      <div><b>音乐导航一键下载</b><span>点一下就下载安装，不用再到处找安装包、不用插 U 盘。</span></div></div>
-    <div class="feature"><div class="dot" style="background:linear-gradient(135deg,#B06CFF,#6D4AFF)"></div>
-      <div><b>手机发车机</b><span>手机版可以把下载链接或安装包直接发送到车机，车机自动下载安装。</span></div></div>
-    <div class="feature"><div class="dot" style="background:linear-gradient(135deg,#38BDF8,#2563EB)"></div>
-      <div><b>双风格随意切换</b><span>经典版与旗舰版两种界面风格，点「风格」按钮即可切换；全新 Magic 玻璃界面，四种主题可选：冰蓝青、薄荷绿、日落橙粉、深空黑紫，点「主题」按钮即可切换。</span></div></div>
-    <div class="feature"><div class="dot" style="background:linear-gradient(135deg,#FF6FA5,#FF4E7A)"></div>
-      <div><b>更新公告弹窗</b><span>有新版本自动弹窗提醒，更新了什么、加了什么，一眼看清；落后太多会强制更新，保证功能最新。</span></div></div>
-  </div>
-
-  <div class="card">
-    <h2>怎么用</h2>
-    <ol class="steps">
-      <li>车机版下载后装到车机上（首次安装请联系商家协助）。</li>
-      <li>打开智车管家，把屏幕上显示的<b>机器码</b>通过 QQ <b>5643959</b> 发给商家，换取<b>卡密</b>（激活、续费都联系这个 QQ）。</li>
-      <li>在「激活」页输入卡密激活，之后即可一键下载安装应用。</li>
-      <li>手机版装在自己手机上，可以浏览清单、把应用发送到车机。</li>
-    </ol>
-  </div>
-
-  <div class="card">
-    <h2>卡密价格</h2>
-    <p>车机版凭卡密激活使用，一车一码；激活、续费请联系商家 QQ <b>5643959</b>。想先试用？联系客服 QQ <b>5643959</b> 领取<b>一天试用卡密</b>，试用一天再决定。</p>
-    <div class="price-grid">
-      <div class="price-cell">
-        <div class="tier">月卡</div>
-        <div class="amount"><small>¥</small>10</div>
-        <div class="sub">30天</div>
-      </div>
-      <div class="price-cell">
-        <div class="tier">季卡</div>
-        <div class="amount"><small>¥</small>25</div>
-        <div class="sub">90天</div>
-      </div>
-      <div class="price-cell hot">
-        <div class="price-tag">推荐</div>
-        <div class="tier">年卡</div>
-        <div class="amount"><small>¥</small>88</div>
-        <div class="sub">365天</div>
-      </div>
-      <div class="price-cell">
-        <div class="tier">永久卡</div>
-        <div class="amount"><small>¥</small>198</div>
-        <div class="sub">一次买断</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>联系商家</h2>
-    <p>激活、续费或使用问题，请联系商家 QQ：</p>
-    <div class="contact-qq">QQ：5643959</div>
-    <div class="contact-btns">
-      <button class="contact-btn contact-copy" id="copy-qq" type="button">复制QQ号</button>
-      <a class="contact-btn contact-chat" href="https://wpa.qq.com/msgrd?v=3&uin=5643959&site=qq&menu=yes" target="_blank" rel="noopener">QQ联系商家</a>
-    </div>
-  </div>
-
-  <p class="note">倾听每一位顾客的意见，把想放进去的软件发到群里，作者会认真查看</p>
-  <p class="note">智车管家官方下载页 · 本页按钮始终指向最新版本<br>安装时如提示「未知来源」，请允许安装后继续。</p>
+<div class="hero">
+<div class="badge">奔腾 B70 车机升级方案</div>
+<h1>原厂桌面<br><span class="blue">想装啥装啥</span><br>不换屏 · 不加盒子 · <span class="green">一键安装</span></h1>
+<p class="sub">原厂小马桌面直接显示第三方应用图标，保留原车全部功能。电脑+USB线远程指导，装不好全额退款。</p>
+<div class="btns">
+<a class="btn" href="https://wpa.qq.com/msgrd?v=3&uin=5643959&site=qq&menu=yes">QQ咨询 5643959</a>
+<a class="btn ghost" href="#price">看价格</a>
+<a class="btn ghost" href="https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/car-1.3.18.apk">下载智车管家车机版</a>
 </div>
-<script>
-  // Buttons always fetch the latest release. The GitHub Pages copy of the
-  // version JSONs lags a few minutes behind each publish, so read them from
-  // the GitHub API first (freshest), then raw, then the page-relative copy.
-  var REPO = "huchenchen1124/carstore-updates";
-  function applyMeta(o, btnId, verId, label) {
-    if (o && o.apkUrl) document.getElementById(btnId).href = o.apkUrl;
-    if (o && o.versionName) {
-      document.getElementById(verId).textContent =
-        label + " · 最新版 v" + o.versionName;
-    }
-  }
-  function wire(file, btnId, verId, label) {
-    var api = "https://api.github.com/repos/" + REPO + "/contents/" + file;
-    var raw = "https://raw.githubusercontent.com/" + REPO + "/main/" + file;
-    fetch(api, { cache: "no-store", headers: { "Accept": "application/vnd.github+json" } })
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function (d) {
-        var text = decodeURIComponent(escape(atob(d.content.replace(/\n/g, ""))));
-        applyMeta(JSON.parse(text), btnId, verId, label);
-      })
-      .catch(function () {
-        fetch(raw + "?t=" + Date.now(), { cache: "no-store" })
-          .then(function (r) { return r.json(); })
-          .then(function (o) { applyMeta(o, btnId, verId, label); })
-          .catch(function () {
-            fetch(file + "?t=" + Date.now(), { cache: "no-store" })
-              .then(function (r) { return r.json(); })
-              .then(function (o) { applyMeta(o, btnId, verId, label); })
-              .catch(function () { /* keep fallback href */ });
-          });
-      });
-  }
-  wire("version-car.json", "dl-car", "ver-car", "装在车机上使用");
-  wire("version-phone.json", "dl-phone", "ver-phone", "装在手机上，可发送应用到车机");
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img1.jpg" alt="装完效果">
+</div>
 
-  // Real download counter: sum GitHub Release download_count over the
-  // versioned car-*.apk / phone-*.apk assets only (catalog app APKs such as
-  // gaode/kugou are excluded). No baseline, no inflation. The baked-in
-  // number in the HTML is the real total at publish time and stays visible
-  // if the live fetch fails (api.github.com is unreachable on some networks);
-  // a successful fetch only ever raises it to the current real total.
-  fetch("https://api.github.com/repos/" + REPO + "/releases/tags/apps-v1",
-        { headers: { "Accept": "application/vnd.github+json" } })
-    .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-    .then(function (rel) {
-      var total = 0;
-      (rel.assets || []).forEach(function (a) {
-        if (/^(car|phone)-.+\.apk$/.test(a.name)) total += (a.download_count || 0);
-      });
-      var num = document.getElementById("dl-count-num");
-      var baked = parseInt(num.textContent.replace(/[^0-9]/g, ""), 10) || 0;
-      if (!total || total <= baked) return;
-      var start = null, dur = 1200;
-      function step(ts) {
-        if (!start) start = ts;
-        var p = Math.min((ts - start) / dur, 1);
-        var eased = 1 - Math.pow(1 - p, 3);
-        num.textContent = Math.round(baked + (total - baked) * eased).toLocaleString("zh-CN");
-        if (p < 1) requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-    })
-    .catch(function () { /* baked-in real total stays visible */ });
-</script>
-<script>
-  document.getElementById("copy-qq").addEventListener("click", function () {
-    var btn = this;
-    function done() { btn.textContent = "已复制：5643959"; }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText("5643959").then(done).catch(function () { fallback(); });
-    } else { fallback(); }
-    function fallback() {
-      var ta = document.createElement("textarea");
-      ta.value = "5643959";
-      ta.style.position = "fixed"; ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy"); done(); }
-      catch (e) { btn.textContent = "请手动复制：5643959"; }
-      document.body.removeChild(ta);
-    }
-  });
-</script>
-<script>
-  function initCarousel(trackId, dotsId, prevId, nextId) {
-    var track = document.getElementById(trackId);
-    var dotsBox = document.getElementById(dotsId);
-    if (!track || !dotsBox) return;
-    var slides = track.querySelectorAll(".shot");
-    var index = 0, timer = null, pausedUntil = 0;
-    function go(next, smooth) {
-      index = (next + slides.length) % slides.length;
-      var left = slides[index].offsetLeft - (track.clientWidth - slides[index].clientWidth) / 2;
-      track.scrollTo({ left: left, behavior: smooth === false ? "auto" : "smooth" });
-      var dots = dotsBox.querySelectorAll("button");
-      for (var i = 0; i < dots.length; i++) dots[i].className = i === index ? "active" : "";
-    }
-    for (var i = 0; i < slides.length; i++) {
-      var dot = document.createElement("button");
-      dot.type = "button";
-      dot.setAttribute("aria-label", "查看第" + (i + 1) + "张截图");
-      (function (n) {
-        dot.addEventListener("click", function () {
-          pausedUntil = Date.now() + 8000;
-          go(n);
-        });
-      })(i);
-      dotsBox.appendChild(dot);
-    }
-    document.getElementById(prevId).addEventListener("click", function () {
-      pausedUntil = Date.now() + 8000;
-      go(index - 1);
-    });
-    document.getElementById(nextId).addEventListener("click", function () {
-      pausedUntil = Date.now() + 8000;
-      go(index + 1);
-    });
-    track.addEventListener("touchstart", function () {
-      pausedUntil = Date.now() + 8000;
-    }, { passive: true });
-    track.addEventListener("scroll", function () {
-      var center = track.scrollLeft + track.clientWidth / 2;
-      var best = 0, bestDist = Infinity;
-      for (var j = 0; j < slides.length; j++) {
-        var slideCenter = slides[j].offsetLeft + slides[j].clientWidth / 2;
-        var dist = Math.abs(slideCenter - center);
-        if (dist < bestDist) { bestDist = dist; best = j; }
-      }
-      if (best !== index) {
-        index = best;
-        var dots = dotsBox.querySelectorAll("button");
-        for (var k = 0; k < dots.length; k++) dots[k].className = k === index ? "active" : "";
-      }
-    }, { passive: true });
-    timer = setInterval(function () {
-      if (!document.hidden && Date.now() >= pausedUntil) go(index + 1);
-    }, 3500);
-    go(0, false);
-  }
-  initCarousel("shots", "shots-dots", "shots-prev", "shots-next");
-  initCarousel("car-shots", "car-shots-dots", "car-shots-prev", "car-shots-next");
-</script>
-</body>
-</html>
+<section id="effect"><h2>装完<span class="blue">就是这个样子</span></h2>
+<p class="lead">第三方应用图标直接出现在原厂桌面，点开就用，不用装第三方桌面，不用进抽屉翻找。</p>
+<div class="grid">
+<div class="card"><span class="num">01</span><b>第三方图标上桌面</b><p>高德地图、QQ音乐、网易云、抖音车机版等直接显示在原厂桌面。</p></div>
+<div class="card"><span class="num">02</span><b>有线互联投大屏</b><p>手机插线，百度CarLife投屏高德导航、QQ音乐、手机镜像（以手机品牌实测为准）。</p></div>
+<div class="card"><span class="num">03</span><b>原车功能保留</b><p>不换屏、不加盒子、不刷分区，原厂桌面和原车功能都在，可回退。</p></div>
+<div class="card"><span class="num">04</span><b>小白点快捷操作</b><p>单击返回、双击桌面、长按清理后台，车机操作更顺手。</p></div>
+</div></section>
+
+<section id="apps"><h2>智车管家 · <span class="blue">55款应用</span></h2>
+<p class="lead">导航、音乐、影视、有声书、独家工具，目录持续更新。装软件只走智车管家，里面的软件都校验过。</p>
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img2.jpg" alt="智车管家应用目录">
+<p class="lead" style="margin-top:10px">实车拍摄：QQ音乐歌单界面。</p>
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img3.jpg" alt="实车中控">
+</section>
+
+
+<section><h2>实车<span class="blue">桌面</span></h2>
+<p class="lead">原厂桌面第二页：智车管家、高德地图、QQ音乐、Via和原厂应用并排显示，点开就用。</p>
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img4.jpg" alt="实车原厂桌面">
+<div class="two" style="margin-top:14px">
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img5.jpg" alt="高德地图车机版实拍">
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img6.jpg" alt="QQ音乐车机版实拍">
+</div>
+<p class="lead" style="margin-top:10px">左：高德地图车机版 V9.5.0 实拍。右：QQ音乐车机版实拍。</p>
+</section>
+<section id="models"><h2>支持<span class="blue">车型</span></h2>
+<p class="lead">先发年款配置确认，再决定装不装。低配无GPS的车不承诺车机导航，导航靠手机有线互联。</p>
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img7.jpg" alt="支持车型清单">
+</section>
+
+<section id="steps"><h2>四步<span class="blue">装好</span></h2>
+<p class="lead">需要Windows电脑和USB公对公线，全程远程一对一指导，不用拆车。Mac先咨询确认，不要直接约装。</p>
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img8.jpg" alt="安装流程">
+</section>
+
+<section id="price"><h2>价格<span class="blue">明说</span></h2>
+<div class="price">
+<div>奔腾B70车机升级 · 一台车</div>
+<div><span class="old">别人卖 ¥100</span>　<span class="big">¥59</span></div>
+<p>含智车管家首月使用。先付款，远程指导安装，装不好全额退款。一机一码授权。</p>
+</div>
+<div style="height:14px"></div>
+<div class="two" style="margin-top:14px">
+<div class="card"><span class="num">① 车机升级 ¥59</span><b>一次性，永久有效</b><p>让原厂桌面能装第三方软件的授权，一台车只付一次。<b style="display:inline;font-size:15px;color:#3ee08a">59元里已经含智车管家首月卡密</b>，第一次不用再另外买卡密。</p></div>
+<div class="card"><span class="num">② 智车管家卡密</span><b>首月之后才需要</b><p>卡密管的是在智车管家里面下载软件的权限，和升级是分开算的。首月到期后想继续下新软件再续：月卡¥5、季卡¥14.9、年卡¥29、永久¥59。不续费，已装好的软件照常打开使用。</p></div>
+</div>
+<div style="height:14px"></div>
+<table>
+<tr><td>首月到期后续费 · 月卡</td><td>¥5/月</td></tr>
+<tr><td>智车管家卡密 · 季卡</td><td>¥14.9</td></tr>
+<tr><td>智车管家卡密 · 年卡</td><td>¥29</td></tr>
+<tr><td>智车管家卡密 · 永久</td><td>¥59</td></tr>
+<tr><td>免费试用卡密（1天）</td><td>QQ领取</td></tr>
+</table>
+<p class="lead" style="margin-top:12px">不续费也没关系：已经装好的软件照常打开使用，只是不能再下载新软件和更新。想继续下新软件，再续卡密就行。</p>
+<div class="btns" style="margin-top:20px">
+<a class="btn" href="https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/car-1.3.18.apk">下载车机版 v1.3.18</a>
+<a class="btn ghost" href="https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/phone-1.3.23.apk">下载手机版 v1.3.23</a>
+</div></section>
+
+<section id="service"><h2>服务与<span class="blue">售后</span></h2>
+<p class="lead">不是卖完就不管。装之前先确认车型，装的时候一对一陪着，装完有问题有人处理。</p>
+<div class="grid">
+<div class="card"><span class="num">装之前</span><b>先检测，后付款</b><p>先发年款配置和桌面照片确认能不能装，确认能装再付款。低配无GPS等情况提前说清，不承诺做不到的。</p></div>
+<div class="card"><span class="num">装的时候</span><b>一对一远程指导</b><p>群主远程陪装，全程指导到桌面图标出来、软件能打开为止。装不好全额退款。</p></div>
+<div class="card"><span class="num">装完之后</span><b>群里反馈，当天处理</b><p>软件有问题在QQ群里 @智车管家机器人 说清楚，带上车型年款、软件名和版本号、整屏拍照。群主每晚22:00统一收到、统一处理，修好后群里发公告。</p></div>
+<div class="card"><span class="num">软件问题</span><b>能修就修，修不了下架</b><p>智车管家里面下载的软件播不了、打不开，反馈后修复更新；实在适配不了的下架，不让客户白等。应用目录持续更新维护。</p></div>
+<div class="card"><span class="num">卡密到期</span><b>已装软件照常使用</b><p>卡密到期只是不能再下载新软件和更新，已经装好的软件照常打开，不锁车、不弹窗催费。</p></div>
+<div class="card"><span class="num">售后范围</span><b>说清边界</b><p>智车管家下载的软件出问题我们负责处理。自己另外用ADB等方式装的软件、改的设置造成异常，不在售后范围内，装之前先问群主。</p></div>
+</div>
+<p class="lead" style="margin-top:16px">售后QQ：5643959 · QQ群：B70交流会（群号 1132624084） · 抖音群：奔腾B70车机升级交流（群号 834501881512）</p>
+</section>
+
+<section id="faq"><h2>装之前<span class="blue">最常问的</span></h2>
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img9.jpg" alt="常见问题">
+</section>
+
+<section><h2>重要<span class="blue">说明</span></h2>
+<div class="warn">装软件只走智车管家，不要自己用ADB乱装第三方软件，自己装出闪烁、黑屏、桌面异常不在售后范围内。能下载≠能播放，个别软件播不了是适配问题，反馈后修复或下架。</div>
+</section>
+
+
+<section><h2>粉丝群<span class="blue">免费抽奖</span></h2>
+<p class="lead">每7天抽1个免费升级名额，进群接龙报名，开奖录屏公开。下一期：12月29日下午4点。抖音群“奔腾B70车机升级交流”，群号 834501881512。</p>
+<img class="shot" src="https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/img10.jpg" alt="粉丝群免费抽奖" style="max-width:520px;margin:0 auto">
+</section>
+<footer>
+<div class="qq">咨询 QQ：5643959</div>
+<p>奔腾B70车机升级 · 智车管家<br>QQ群：B70交流会（群号 1132624084）<br>抖音群：奔腾B70车机升级交流（群号 834501881512）</p>
+</footer>
+</div></body></html>
