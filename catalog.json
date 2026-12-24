@@ -1216,45 +1216,24 @@
   },
   {
    "category": "视频影音",
-   "desc": "开源免费音乐，0广告，装车机自动驾驶舱模式（B70实测中）",
+   "desc": "开源免费音乐，0广告，B70白屏修复测试版",
    "features": [
     "开源免费，0广告",
-    "车机横屏适配",
-    "插件扩展音源",
-    "歌词显示"
+    "车机/手机通用一个包",
+    "修复：安卓9车机白屏",
+    "插件扩展音源，歌词显示"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.xhd2005.puretone.png",
-   "info": "开源音乐 · v2.8.6 · 约11MB",
-   "intro": "弥音MELUNE开源免费音乐播放器，0广告，官方支持车机横屏适配，插件扩展音源。B70实测中，以实测为准。软件本身免费开源，GPL-3.0协议。",
+   "info": "开源音乐 · v2.8.6修复版 · 约11MB",
+   "intro": "弥音MELUNE开源免费音乐播放器，0广告，车机手机同一个通用包，只保留一个目录入口，不会两个版本同时下载。本版针对安卓9车机旧WebView白屏做了兼容修复（强制旧内核兼容包加载），B70实测中，以实测为准。装过旧版弥音的请先卸载旧版再装本版（签名不同不能覆盖，账号需重新登录）。软件免费开源，GPL-3.0协议。",
    "minAndroid": "Android 6.0+",
-   "name": "弥音音乐车机版",
+   "name": "弥音音乐（车机/安卓通用）",
    "pkg": "com.xhd2005.puretone",
-   "resolution": "车机横屏适配",
+   "resolution": "车机横屏/手机竖屏自适应",
    "size": "约11MB",
-   "updated": "2026-12-23",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6.apk",
-   "version": "v2.8.6"
-  },
-  {
-   "category": "视频影音",
-   "desc": "开源免费音乐，0广告，手机平板装这个",
-   "features": [
-    "开源免费，0广告",
-    "手机/平板竖屏界面",
-    "插件扩展音源",
-    "歌词显示"
-   ],
-   "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.xhd2005.puretone.png",
-   "info": "安卓手机版 · v2.8.6 · 约11MB",
-   "intro": "弥音MELUNE开源免费音乐播放器安卓版，0广告，装在手机/平板上使用。车机请装目录里「弥音音乐车机版」。软件本身免费开源，GPL-3.0协议。",
-   "minAndroid": "Android 6.0+",
-   "name": "弥音音乐安卓版",
-   "pkg": "com.xhd2005.puretone",
-   "resolution": "手机竖屏",
-   "size": "约11MB",
-   "updated": "2026-12-23",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6.apk",
-   "version": "v2.8.6"
+   "updated": "2026-12-24",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6-b70fix.apk",
+   "version": "v2.8.6修复版"
   },
   {
    "category": "其他应用",
