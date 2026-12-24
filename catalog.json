@@ -1309,9 +1309,9 @@
   "com.amaze.filemanager"
  ],
  "pricing": {
-  "monthly": 10,
-  "permanent": 198,
-  "quarterly": 25,
-  "yearly": 88
+  "monthly": 5,
+  "quarterly": 14.9,
+  "yearly": 29,
+  "permanent": 59
  }
 }
