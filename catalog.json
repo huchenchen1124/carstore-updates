@@ -778,8 +778,8 @@
     "体育赛事直播"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.ktcp.video.png",
-   "info": "云视听TV版 · v20.5.0.1015修复版 · 约31MB",
-   "intro": "腾讯视频官方大屏版（云视听极光），热播剧、电影、综艺、体育赛事齐全，会员权益与手机互通。本版针对B70的1920×720超宽屏做了全屏修复：原版被系统按16:9比例限制，右边黑边、隐私协议弹窗被截断点不了同意；修复版解除比例限制全屏显示，B70实测中，以实测为准。装过旧版腾讯视频的请先卸载旧版再装本版（签名不同不能覆盖，会员需重新登录）。停车时观看，行车勿看视频。",
+   "info": "云视听TV版 · v20.5.0.1016修复版 · 约31MB",
+   "intro": "腾讯视频官方大屏版（云视听极光），热播剧、电影、综艺、体育赛事齐全，会员权益与手机互通。本版针对B70的1920×720超宽屏做了全屏修复：原版右边黑边、隐私协议弹窗被截断点不了同意；修复版解除比例限制全屏显示，B70实测中，以实测为准。已装旧版的目录按钮会显示「更新」；因修复版签名与官方不同，点更新前请先卸载旧版腾讯视频再安装，会员需重新登录。停车时观看，行车勿看视频。",
    "minAndroid": "Android 4.0+",
    "name": "腾讯视频云视听极光",
    "pkg": "com.ktcp.video",
@@ -787,7 +787,7 @@
    "size": "约31MB",
    "updated": "2026-12-24",
    "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tencent-video-tv-b70fix.apk",
-   "version": "v20.5.0.1015修复版"
+   "version": "v20.5.0.1016修复版"
   },
   {
    "category": "视频影音",
@@ -1224,8 +1224,8 @@
     "插件扩展音源，歌词显示"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.xhd2005.puretone.png",
-   "info": "开源音乐 · v2.8.6修复版 · 约11MB",
-   "intro": "弥音MELUNE开源免费音乐播放器，0广告，车机手机同一个通用包，只保留一个目录入口，不会两个版本同时下载。本版针对安卓9车机旧WebView白屏做了兼容修复（强制旧内核兼容包加载），B70实测中，以实测为准。装过旧版弥音的请先卸载旧版再装本版（签名不同不能覆盖，账号需重新登录）。软件免费开源，GPL-3.0协议。",
+   "info": "开源音乐 · v2.8.7修复版（基于2.8.6） · 约11MB",
+   "intro": "弥音MELUNE开源免费音乐播放器，0广告，车机手机同一个通用包，只保留一个目录入口，不会两个版本同时下载。本版基于2.8.6，针对安卓9车机旧WebView白屏做了兼容修复（强制旧内核兼容包加载），版本号升为2.8.7，已装旧版的目录按钮会显示「更新」。B70实测中，以实测为准。因修复版签名与官方不同，点更新前请先卸载旧版弥音再安装，账号需重新登录。软件免费开源，GPL-3.0协议。",
    "minAndroid": "Android 6.0+",
    "name": "弥音音乐（车机/安卓通用）",
    "pkg": "com.xhd2005.puretone",
@@ -1233,7 +1233,7 @@
    "size": "约11MB",
    "updated": "2026-12-24",
    "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/melune-2.8.6-b70fix.apk",
-   "version": "v2.8.6修复版"
+   "version": "v2.8.7修复版"
   },
   {
    "category": "其他应用",
