@@ -1252,15 +1252,15 @@
   },
   {
    "category": "实用工具",
-   "desc": "测试版：原车金/蓝主题一键切换（需ADB授权一次）",
+   "desc": "测试版：导出桌面程序发给群主分析壁纸，另可切原车金/蓝主题（需ADB授权一次）",
    "features": [
-    "值1=蓝色、值2=金色已实车确认",
-    "v1.3改Secure写入，需电脑ADB授权一次",
-    "切完回桌面/仪表拍照反馈"
+    "v1.4新增「导出桌面程序」：导出到Download两个文件发给群主",
+    "不用连电脑，绕开ADB断连",
+    "值1=蓝色、值2=金色已实车确认，切主题需ADB授权一次"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.wallpapertest.png",
-   "info": "智车管家独家 · 测试版 v1.3 · 25KB",
-   "intro": "测试版，B70主题切换待实测。原车金/蓝主题编号已实车确认：dashboardTheme/themeTag值1=蓝色、值2=金色。v1.2写入失败原因已定位：两键在Secure设置里，普通写设置权限写不进。v1.3改用Secure写入，需先连电脑ADB一次性授权：adb shell pm grant com.sasaki.wallpapertest android.permission.WRITE_SECURE_SETTINGS，授权后点「切蓝色(值1)」或「切金色(值2)」，回桌面/仪表拍照，没变重启车机再看，可点「恢复原值」。不保证能换自定义桌面壁纸。结果在QQ群@智车管家机器人反馈给群主。",
+   "info": "智车管家独家 · 测试版 v1.4 · 25KB",
+   "intro": "测试版，B70桌面壁纸分析工具。v1.4新增「导出桌面程序」：点按钮把原车桌面程序导出为Download/NOVA-Launcher.apk，并把主题编号等信息导出为Download/nova-wallpaper-info.txt，界面显示导出成功路径和大小；用手机文件管理/微信把这两个文件发给群主，分析原车桌面背景能否换自定义壁纸。不用连电脑。另保留检测和原车金/蓝主题切换（dashboardTheme/themeTag值1=蓝色、值2=金色，切主题需电脑ADB一次性授权WRITE_SECURE_SETTINGS）。不保证能换自定义桌面壁纸。结果在QQ群@智车管家机器人反馈给群主。",
    "minAndroid": "",
    "name": "桌面壁纸探测试",
    "pkg": "com.sasaki.wallpapertest",
@@ -1268,8 +1268,8 @@
    "screenshots": [],
    "size": "25KB",
    "updated": "2026-12-25",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.3.apk",
-   "version": "1.3"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.4.apk",
+   "version": "1.4"
   }
  ],
  "blockedPackages": [
