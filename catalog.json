@@ -827,25 +827,25 @@
   },
   {
    "category": "视频影音",
-   "desc": "抖音独立车机版，驻车观看（与手机版同包名，二选一）",
+   "desc": "抖音独立车机版修复版，隐藏青少年入口防遮挡「我的」，驻车观看",
    "features": [
+    "修复青少年模式图标遮挡「我的」",
     "车机横屏界面",
     "扫码登录同步关注收藏",
-    "包小运行快，约31MB",
     "仅停车/驻车时观看",
-    "装过手机版先卸载再装"
+    "装过官方版/手机版先卸载再装"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.ss.android.ugc.aweme.png",
-   "info": "车机版 · 横屏 · v9.9.2002 · 约31MB",
-   "intro": "抖音车机版，横屏界面专为车机大屏设计，扫码登录同步关注与收藏。官方仅支持Tesla/长城/合众部分车型，仅停车/驻车时可观看，行车中请勿观看；其他车型能否播放以实测为准。注意：与手机版抖音同包名，装过手机版的必须先卸载手机版，才能安装车机版。",
+   "info": "车机修复版 · 横屏 · v9.9.2003 · 约34MB",
+   "intro": "抖音车机版B70修复版：左侧青少年模式入口图标会与「我的」重叠抢点，本版已隐藏该入口，「我的」和设置可正常点，首页/直播/发现/搜索/播放不受影响。横屏界面，扫码登录同步关注与收藏。官方仅支持Tesla/长城/合众部分车型，仅停车/驻车时观看，其他车型能否播放以实测为准。注意：本修复版为重签名包，与官方版/手机版抖音同包名，装过官方版或手机版的必须先卸载旧版再装本版，登录需重新扫码。真机效果测试中，仍有问题截图反馈。",
    "minAndroid": "Android 5.0+（32位）",
    "name": "抖音车机版",
    "pkg": "com.ss.android.ugc.aweme",
    "resolution": "车机横屏适配",
-   "size": "约31MB",
-   "updated": "2026-12-21",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/douyin-car-9.9.2002.apk",
-   "version": "v9.9.2002"
+   "size": "约34MB",
+   "updated": "2026-12-25",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/douyin-car-9.9.2003-b70fix.apk",
+   "version": "v9.9.2003修复版"
   },
   {
    "category": "视频影音",
