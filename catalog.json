@@ -546,7 +546,7 @@
     "排行榜与电台齐全"
    ],
    "icon": "icons/com.tencent.qqmusiccar.png",
-   "info": "车机版 · v3.16.0.2 · 约82MB",
+   "info": "车机版 · v3.19.0.1 · 约93MB",
    "intro": "QQ音乐官方车机版，专为车载大屏适配，横屏大字、操作简单。登录 QQ 账号即可同步手机上的歌单、收藏与会员权益，海量曲库在线畅听，是车机听歌的主流选择。",
    "minAndroid": "Android 5.0+",
    "name": "QQ音乐车机版",
@@ -558,10 +558,10 @@
     "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/3.jpg",
     "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.tencent.qqmusiccar/4.jpg"
    ],
-   "size": "约82MB",
-   "updated": "2026-12-10",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/qqmusic-car.apk",
-   "version": "v3.16.0.2"
+   "size": "约93MB",
+   "updated": "2026-12-25",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/qqmusic-car-3.19.0.1.apk",
+   "version": "v3.19.0.1"
   },
   {
    "category": "音乐娱乐",
@@ -968,16 +968,16 @@
     "语音交互"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.tencent.wecarnavi.png",
-   "info": "车机版 · 64位 · v9.11.0.159 · 约185MB",
+   "info": "车机版 · 64位 · v9.13.0.220 · 约161MB",
    "intro": "腾讯地图车机版为车载大屏设计的导航应用，横屏大字、实时路况，并可与微信位置共享互通，家人发来的位置直接导航。",
    "minAndroid": "Android 7.0+（64位）",
    "name": "腾讯地图车机版",
    "pkg": "com.tencent.wecarnavi",
    "resolution": "车机横屏大屏适配",
-   "size": "约185MB",
-   "updated": "2026-12-11",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tencent-map-car.apk",
-   "version": "v9.11.0.159"
+   "size": "约161MB",
+   "updated": "2026-12-25",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tencent-map-car-9.13.0.220.apk",
+   "version": "v9.13.0.220"
   },
   {
    "category": "导航地图",
