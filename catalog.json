@@ -1254,13 +1254,13 @@
    "category": "实用工具",
    "desc": "测试版：内置壁纸点按钮换原车桌面背景，不用连电脑；可恢复原厂蓝/金",
    "features": [
-    "v1.6内置测试壁纸+NOVA银蓝壁纸，点按钮直接换原车桌面背景，不用连电脑传文件",
-    "修正蓝/金主题切换：改写System表+广播（旧版写错Secure表）",
+    "v1.7修复换壁纸写主题键被系统拦截：多路写键不中断、必发广播，日志显示每步结果",
+    "内置测试壁纸+NOVA银蓝壁纸，点按钮直接换原车桌面背景，不用连电脑",
     "恢复原厂蓝/金一键按钮；保留导出桌面程序、开发者选项直达、检测"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.wallpapertest.png",
-   "info": "智车管家独家 · 测试版 v1.6 · 2.1MB",
-   "intro": "测试版，B70原车桌面壁纸测试工具。v1.6把皮肤包内置进应用：点「应用测试壁纸」换醒目测试图、点「应用NOVA银蓝壁纸」换银蓝图，程序自动复制皮肤到车机、写配置、发广播，不用连电脑、不用传文件。首次点若提示未授权，先点「授权修改系统设置」打开本应用开关，返回再点应用；存储权限弹窗点允许。等5秒回桌面看背景变没变、图标在不在，没变重启车机再看。成功后请验倒挡360和空调面板。恢复点「恢复原厂蓝」或「恢复原厂金」。蓝/金主题切换已修正为写System表+广播。保留「导出桌面程序」和「打开开发者选项（开USB调试）」。测试版不保证每台车都生效，结果在QQ群@智车管家机器人反馈，失败整屏截图。",
+   "info": "智车管家独家 · 测试版 v1.7 · 2.1MB",
+   "intro": "测试版，B70原车桌面壁纸测试工具。v1.7修复v1.6写themeTag被系统拦截导致壁纸不生效：多路写键、失败不中断、必发广播，日志逐步显示结果。皮肤包内置进应用：点「应用测试壁纸」换醒目测试图、点「应用NOVA银蓝壁纸」换银蓝图，程序自动复制皮肤到车机、写配置、发广播，不用连电脑、不用传文件。首次点若提示未授权，先点「授权修改系统设置」打开本应用开关，返回再点应用；存储权限弹窗点允许。等5秒回桌面看背景变没变、图标在不在，没变重启车机再看。成功后请验倒挡360和空调面板。恢复点「恢复原厂蓝」或「恢复原厂金」。蓝/金主题切换已修正为写System表+广播。保留「导出桌面程序」和「打开开发者选项（开USB调试）」。测试版不保证每台车都生效，结果在QQ群@智车管家机器人反馈，失败整屏截图。",
    "minAndroid": "",
    "name": "桌面壁纸探测试",
    "pkg": "com.sasaki.wallpapertest",
@@ -1268,8 +1268,8 @@
    "screenshots": [],
    "size": "2.1MB",
    "updated": "2026-12-25",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.6.apk",
-   "version": "1.6"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.7.apk",
+   "version": "1.7"
   }
  ],
  "blockedPackages": [
