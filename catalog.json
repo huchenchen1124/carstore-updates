@@ -1252,24 +1252,24 @@
   },
   {
    "category": "实用工具",
-   "desc": "测试版：检测原车桌面背景能否更换",
+   "desc": "测试版：检测桌面背景+主题编号试切",
    "features": [
     "检测背景文件位置与写权限",
-    "试写前自动备份，可一键恢复",
+    "新增主题编号试切2/3，可恢复1",
     "结果截图@机器人反馈群主"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.wallpapertest.png",
-   "info": "智车管家独家 · 测试版 v1.0 · 20KB",
-   "intro": "测试版，B70未实测。检测原车桌面背景文件存放在哪里、能不能写入，判断原车桌面壁纸到底能不能换。找到明确壁纸文件且可写时才能试写测试图，试写前自动备份原文件，可一键恢复；找不到目标文件不会乱写。不保证能换原车桌面壁纸。用法：打开点「1 检测」，日志整屏截图，在QQ群@智车管家机器人反馈给群主。",
+   "info": "智车管家独家 · 测试版 v1.1 · 25KB",
+   "intro": "测试版，B70未实测。v1.1新增主题编号试切：实车检测发现系统里有dashboardTheme/themeTag主题编号（当前为1），新增试切2、试切3按钮，试完点「恢复主题1」还原原值；首次试切需授权「修改系统设置」。同时检测桌面外部数据目录全部文件。试写测试图仍需找到明确壁纸文件且可写，试写前自动备份可恢复。不保证能换原车桌面壁纸。用法：目录点更新，打开点「1 检测」截图，再试切主题回桌面拍照，在QQ群@智车管家机器人反馈给群主。",
    "minAndroid": "",
    "name": "桌面壁纸探测试",
    "pkg": "com.sasaki.wallpapertest",
    "resolution": "横屏",
    "screenshots": [],
-   "size": "20KB",
+   "size": "25KB",
    "updated": "2026-12-25",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.0.apk",
-   "version": "1.0"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.1.apk",
+   "version": "1.1"
   }
  ],
  "blockedPackages": [
