@@ -340,6 +340,27 @@
   },
   {
    "category": "实用工具",
+   "desc": "12篇故事大字阅读，语音朗读哄娃",
+   "features": [
+    "12篇睡前/寓言/科普故事离线听读",
+    "朗读逐句高亮，语速字号可调",
+    "收藏、定时停止，不联网不占流量"
+   ],
+   "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.story.png",
+   "info": "智车管家独家 · v1.0 · 29KB",
+   "intro": "智车管家独家工具。12篇儿童故事内置离线：睡前故事、寓言成语、科普小故事，含《月亮为什么跟着车走》。大字阅读可调字号，点朗读用车机语音逐句读并高亮当前句，语速三档，支持收藏和10/20/30分钟定时停止。朗读需要车机有中文语音引擎，没有会如实提示，可看大字读。不联网不占流量。",
+   "minAndroid": "",
+   "name": "儿童故事",
+   "pkg": "com.sasaki.tool.story",
+   "resolution": "横屏",
+   "screenshots": [],
+   "size": "29KB",
+   "updated": "2026-12-26",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-story-1.0.apk",
+   "version": "1.0"
+  },
+  {
+   "category": "实用工具",
    "desc": "车机桌面，装好的应用图标都显示",
    "features": [
     "装好的应用自动显示图标",
