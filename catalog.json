@@ -1249,6 +1249,27 @@
    "updated": "2026-12-24",
    "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/nisa-launcher-1.0.3.apk",
    "version": "v1.0.3"
+  },
+  {
+   "category": "实用工具",
+   "desc": "测试版：检测原车桌面背景能否更换",
+   "features": [
+    "检测背景文件位置与写权限",
+    "试写前自动备份，可一键恢复",
+    "结果截图@机器人反馈群主"
+   ],
+   "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.wallpapertest.png",
+   "info": "智车管家独家 · 测试版 v1.0 · 20KB",
+   "intro": "测试版，B70未实测。检测原车桌面背景文件存放在哪里、能不能写入，判断原车桌面壁纸到底能不能换。找到明确壁纸文件且可写时才能试写测试图，试写前自动备份原文件，可一键恢复；找不到目标文件不会乱写。不保证能换原车桌面壁纸。用法：打开点「1 检测」，日志整屏截图，在QQ群@智车管家机器人反馈给群主。",
+   "minAndroid": "",
+   "name": "桌面壁纸探测试",
+   "pkg": "com.sasaki.wallpapertest",
+   "resolution": "横屏",
+   "screenshots": [],
+   "size": "20KB",
+   "updated": "2026-12-25",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.0.apk",
+   "version": "1.0"
   }
  ],
  "blockedPackages": [
