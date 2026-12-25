@@ -739,7 +739,7 @@
   },
   {
    "category": "视频影音",
-   "desc": "腾讯视频大屏版，B70全屏修复测试版",
+   "desc": "腾讯视频大屏版，同意按钮截断修复测试版",
    "features": [
     "腾讯视频官方大屏版",
     "热剧、电影、综艺齐全",
@@ -748,16 +748,16 @@
     "体育赛事直播"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.ktcp.video.png",
-   "info": "云视听TV版 · v20.5.0.1016修复版 · 约31MB",
-   "intro": "腾讯视频官方大屏版（云视听极光），热播剧、电影、综艺、体育赛事齐全，会员权益与手机互通。本版针对B70的1920×720超宽屏做了全屏修复：原版右边黑边、隐私协议弹窗被截断点不了同意；修复版解除比例限制全屏显示，B70实测中，以实测为准。已装旧版的目录按钮会显示「更新」；因修复版签名与官方不同，点更新前请先卸载旧版腾讯视频再安装，会员需重新登录。停车时观看，行车勿看视频。",
+   "info": "云视听TV版 · v20.5.0.1017修复测试版 · 约31MB",
+   "intro": "腾讯视频官方大屏版（云视听极光），热播剧、电影、综艺、体育赛事齐全，会员权益与手机互通。本版为修复测试版：上一版在B70的1920×720超宽屏上用户协议弹窗同意按钮被截断到屏幕外点不了，本版改按屏幕高度适配，同意按钮应完整露出。真机测试中，未完全验证，以实际为准；仍点不了请整屏截图@智车管家机器人反馈。已装1016修复版的目录按钮显示「更新」，点更新覆盖安装即可；因修复版签名与官方不同，装的是官方版请先卸载旧版腾讯视频再安装，会员需重新登录。停车时观看，行车勿看视频。",
    "minAndroid": "Android 4.0+",
    "name": "腾讯视频云视听极光",
    "pkg": "com.ktcp.video",
-   "resolution": "1920×720超宽屏全屏修复（TV版）",
+   "resolution": "1920×720超宽屏高度适配修复测试（TV版）",
    "size": "约31MB",
-   "updated": "2026-12-24",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tencent-video-tv-b70fix.apk",
-   "version": "v20.5.0.1016修复版"
+   "updated": "2026-12-25",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tencent-video-20.5.0.1017-b70fix.apk",
+   "version": "v20.5.0.1017修复版"
   },
   {
    "category": "视频影音",
