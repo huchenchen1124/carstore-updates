@@ -1252,15 +1252,15 @@
   },
   {
    "category": "实用工具",
-   "desc": "壁纸图库15张：点任意一张换原车桌面背景，不用连电脑；可恢复原厂蓝/金",
+   "desc": "壁纸图库15张+自定义图片：点图或选自己的图片换原车桌面背景；可恢复原厂蓝/金",
    "features": [
-    "15张1920x720壁纸图库：NOVA银蓝/黑金/极光紫/深海蓝/星空/山川日出/城市夜景/赛道/碳纤维/极简灰/红色运动/绿色山林/雪山/沙漠公路/抽象流光，点任意一张应用",
-    "每张壁纸唯一皮肤目录触发桌面重载，修复换第二张不生效",
-    "恢复原厂蓝/金先断开皮肤配置再清理主题键；保留导出桌面程序、开发者选项直达"
+    "15张1920x720壁纸图库，点任意一张应用到原车桌面",
+    "自定义图片：点「选自己的图片换壁纸」选图，或手机传图到车机Download/Pictures/DCIM后点「扫描车机图片」点选，自动居中裁1920x720",
+    "每张壁纸唯一皮肤目录触发桌面重载；恢复原厂蓝/金保留"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.wallpapertest.png",
-   "info": "智车管家独家 · 测试版 v1.8 · 1.9MB",
-   "intro": "测试版，B70原车桌面壁纸图库。v1.8内置15张1920x720壁纸，打开后在图库点任意一张，等5秒回桌面看背景。首次若提示未授权，先点「授权修改系统设置」打开本应用开关；存储权限弹窗点允许。每张壁纸使用独立皮肤目录，连续换图互不影响。恢复原厂点「恢复原厂蓝」或「恢复原厂金」，仍是壁纸就重启车机再看。成功后验倒挡360和空调面板。测试版不保证每台车都生效，失败整屏截图在QQ群@智车管家机器人反馈。",
+   "info": "智车管家独家 · 测试版 v1.9 · 1.9MB",
+   "intro": "测试版，B70原车桌面壁纸。v1.9内置15张壁纸图库，点任意一张等5秒回桌面。也可以用自己的图片：点「选自己的图片换壁纸」从车机选图；没有相册/文件管理器时，先用手机把图片传到车机Download、Pictures或DCIM文件夹，再点「扫描车机图片」点选。图片自动居中裁成1920x720，横图效果最好。首次若提示未授权，先点「授权修改系统设置」打开本应用开关；存储权限弹窗点允许。恢复原厂点「恢复原厂蓝」或「恢复原厂金」，仍是壁纸就重启车机再看。成功后验倒挡360和空调面板。测试版不保证每台车都生效，失败整屏截图在QQ群@智车管家机器人反馈。",
    "minAndroid": "",
    "name": "桌面壁纸探测试",
    "pkg": "com.sasaki.wallpapertest",
@@ -1268,8 +1268,8 @@
    "screenshots": [],
    "size": "1.9MB",
    "updated": "2026-12-25",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.8.apk",
-   "version": "1.8"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-wallpapertest-1.9.apk",
+   "version": "1.9"
   }
  ],
  "blockedPackages": [
