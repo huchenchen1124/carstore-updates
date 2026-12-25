@@ -369,7 +369,7 @@
     "卡片颜色深色/蓝色/紫色可切"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "智车管家独家 · v1.0.6 · 29KB",
+   "info": "智车管家独家 · v1.0.7 · 29KB",
    "intro": "测试版，B70未实测。高德导航的转弯箭头、距离、下条路名投到仪表中间，不挡转速车速；不导航时显示第三方音乐歌名歌手进度。首次打开需开悬浮窗和通知使用权两个权限。",
    "minAndroid": "",
    "name": "仪表飞屏",
@@ -378,8 +378,8 @@
    "screenshots": [],
    "size": "29KB",
    "updated": "2026-12-25",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/flyscreen-1.0.6.apk",
-   "version": "1.0.6"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/flyscreen-1.0.7.apk",
+   "version": "1.0.7"
   },
   {
    "category": "实用工具",
