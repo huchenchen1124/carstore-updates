@@ -1,0 +1,136 @@
+{
+ "version": 1,
+ "count": 26,
+ "wallpapers": [
+  {
+   "id": "nova-wp01",
+   "name": "NOVA银蓝",
+   "file": "wp01-nova-blue.jpg"
+  },
+  {
+   "id": "nova-wp02",
+   "name": "黑金",
+   "file": "wp02-black-gold.jpg"
+  },
+  {
+   "id": "nova-wp03",
+   "name": "极光紫",
+   "file": "wp03-aurora.jpg"
+  },
+  {
+   "id": "nova-logo01",
+   "name": "NOVA深空液态金属",
+   "file": "wp31-logo-silver.jpg"
+  },
+  {
+   "id": "nova-logo02",
+   "name": "NOVA黑曜石金线",
+   "file": "wp32-logo-gold.jpg"
+  },
+  {
+   "id": "nova-logo03",
+   "name": "NOVA雾灰建筑",
+   "file": "wp33-logo-mist.jpg"
+  },
+  {
+   "id": "nova-logo04",
+   "name": "NOVA深紫星云玻璃",
+   "file": "wp34-logo-aurora.jpg"
+  },
+  {
+   "id": "nova-logo05",
+   "name": "NOVA碳纤维银",
+   "file": "wp35-logo-carbon.jpg"
+  },
+  {
+   "id": "nova-logo06",
+   "name": "NOVA玻璃城市",
+   "file": "wp36-logo-city.jpg"
+  },
+  {
+   "id": "nova-logo07",
+   "name": "NOVA银色光轨",
+   "file": "wp37-logo-trails.jpg"
+  },
+  {
+   "id": "nova-logo08",
+   "name": "NOVA山影",
+   "file": "wp38-logo-mountain.jpg"
+  },
+  {
+   "id": "nova-prem16",
+   "name": "银蓝跑车",
+   "file": "wp16-silver-car.jpg"
+  },
+  {
+   "id": "nova-prem17",
+   "name": "黑金轿车",
+   "file": "wp17-blackgold-car.jpg"
+  },
+  {
+   "id": "nova-prem18",
+   "name": "雪山公路",
+   "file": "wp18-snow-road.jpg"
+  },
+  {
+   "id": "nova-prem19",
+   "name": "海边日落",
+   "file": "wp19-sea-sunset.jpg"
+  },
+  {
+   "id": "nova-prem20",
+   "name": "森林晨雾",
+   "file": "wp20-forest-mist.jpg"
+  },
+  {
+   "id": "nova-prem21",
+   "name": "城市天际线",
+   "file": "wp21-skyline.jpg"
+  },
+  {
+   "id": "nova-prem22",
+   "name": "星空银河",
+   "file": "wp22-galaxy.jpg"
+  },
+  {
+   "id": "nova-prem23",
+   "name": "极光",
+   "file": "wp23-aurora2.jpg"
+  },
+  {
+   "id": "nova-prem24",
+   "name": "沙漠星空",
+   "file": "wp24-desert-stars.jpg"
+  },
+  {
+   "id": "nova-prem25",
+   "name": "樱花公路",
+   "file": "wp25-sakura.jpg"
+  },
+  {
+   "id": "nova-prem26",
+   "name": "枫叶公路",
+   "file": "wp26-maple.jpg"
+  },
+  {
+   "id": "nova-prem27",
+   "name": "雨夜街道",
+   "file": "wp27-rain-street.jpg"
+  },
+  {
+   "id": "nova-prem28",
+   "name": "山间云海",
+   "file": "wp28-cloud-sea.jpg"
+  },
+  {
+   "id": "nova-prem29",
+   "name": "湖面倒影",
+   "file": "wp29-lake.jpg"
+  },
+  {
+   "id": "nova-prem30",
+   "name": "银蓝流光",
+   "file": "wp30-flow2.jpg"
+  }
+ ]
+}
