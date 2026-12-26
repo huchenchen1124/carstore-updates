@@ -1,4 +1,6 @@
 {
- "id": "clean-1.3-20261226-1500",
- "text": "【清理系统缓存 v1.3 修复】\n打开卡死已修复：改为后台扫描，打开先显示界面和扫描进度，列表分批加载，不再卡住。\n目录下拉刷新，更新清理系统缓存到 v1.3。方控桥、挂载、原厂桌面/360/空调、卡密数据仍受保护不清理，只清缓存。\n—— NOVA车联"
+ "id": "groupbuy-20261226-1457",
+ "caption": "【庆元旦团购进行中】别人100元，我们团购最低45元。3人49元/人、5人45元/人（团长永久卡密），含智车管家首月卡密，装不好全额退款。\n报名还剩3天，12月29日截止，12月30-31日装好开心过元旦。必须准备Windows电脑+USB公对公数据线，没有先私聊群主。报名QQ：5643959\n—— NOVA车联",
+ "imageUrl": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/website/groupbuy.jpg",
+ "expiresAt": "2026-12-29T23:59:59+08:00"
 }
