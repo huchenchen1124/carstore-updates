@@ -1,6 +1,6 @@
 {
- "version": 1,
- "count": 26,
+ "version": 2,
+ "count": 29,
  "wallpapers": [
   {
    "id": "nova-wp01",
@@ -131,6 +131,21 @@
    "id": "nova-prem30",
    "name": "银蓝流光",
    "file": "wp30-flow2.jpg"
+  },
+  {
+   "id": "nova-girl01",
+   "name": "粉蓝长发",
+   "file": "wp39-pink-blue.jpg"
+  },
+  {
+   "id": "nova-girl02",
+   "name": "海边少女",
+   "file": "wp40-seaside-girl.jpg"
+  },
+  {
+   "id": "nova-girl03",
+   "name": "竹林侠女",
+   "file": "wp41-bamboo-swords.jpg"
   }
  ]
 }
