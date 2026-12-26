@@ -747,16 +747,16 @@
     "停车休息娱乐首选"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.xiaodianshi.tv.yst.png",
-   "info": "云视听TV版 · v1.8.7 · 约23MB",
+   "info": "云视听TV版 · v1.9.0.2 · 约29MB",
    "intro": "哔哩哔哩官方大屏版（云视听小电视），为电视与车机大屏设计，横屏界面、遥控式操作。番剧、纪录片、知识区与UP主视频都能在大屏上看，停车休息时刷一刷很舒服。",
    "minAndroid": "Android 4.1+",
    "name": "哔哩哔哩云视听",
    "pkg": "com.xiaodianshi.tv.yst",
    "resolution": "车机横屏大屏适配（TV版）",
-   "size": "约23MB",
-   "updated": "2026-12-11",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/bilibili-tv.apk",
-   "version": "v1.8.7"
+   "size": "约29MB",
+   "updated": "2026-12-26",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/bilibili-tv-1.9.0.apk",
+   "version": "v1.9.0.2"
   },
   {
    "category": "视频影音",
@@ -1128,16 +1128,16 @@
     "多城市天气切换"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.moji.mjweather.png",
-   "info": "通用版 · v9.0954.02 · 约110MB",
+   "info": "通用版 · v9.0956.02 · 约120MB",
    "intro": "墨迹天气提供逐小时天气预报、降雨提醒、空气质量与生活指数，出行前看一眼天气更安心。通用版车机可用。",
    "minAndroid": "Android 7.0+",
    "name": "墨迹天气",
    "pkg": "com.moji.mjweather",
    "resolution": "手机版布局 · 车机可用，适配有限",
-   "size": "约110MB",
-   "updated": "2026-12-11",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/01DCEAAE5B4DFD04449E319124AD234A.apk?fsname=com.moji.mjweather_9.0954.02.apk",
-   "version": "v9.0954.02"
+   "size": "约120MB",
+   "updated": "2026-12-26",
+   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/404F70EBB58F04A82AEA767B8C506B91.apk?fsname=com.moji.mjweather_9.0956.02.apk",
+   "version": "v9.0956.02"
   },
   {
    "category": "其他应用",
