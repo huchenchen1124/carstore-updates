@@ -1,1 +1,1 @@
-{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【修复】动态岛胶囊四角透明，不再有黑角。\n【优化】桌面壁纸开机只恢复一次，不再重复切换闪烁；恢复原厂后不会自动换回。\n【提醒】更新前先关小白点和仪表飞屏，再点检查更新。\n【更新】应用目录共56款，下拉刷新查看", "versionCode": 102, "versionName": "1.3.30"}
+{"apkUrl": "https://huchenchen1124.github.io/carstore-updates/car.apk", "forceUpdate": false, "notes": "【修复】桌面壁纸开机等桌面主题初始化完成后再恢复一次，不再被覆盖回原厂蓝。\n【修复】动态岛胶囊底板盖住原厂黑框，四角不再露出黑角。\n【提醒】更新前先关小白点和仪表飞屏，再点检查更新。\n【更新】应用目录共56款，下拉刷新查看", "versionCode": 104, "versionName": "1.3.31"}
