@@ -297,7 +297,7 @@
   },
   {
    "category": "实用工具",
-   "desc": "扫系统缓存，一键清理释放空间",
+   "desc": "后台扫描不卡，一键清理系统缓存",
    "features": [
     "缓存大小扫描排序",
     "一键系统缓存回收+临时文件清理",
@@ -305,17 +305,17 @@
     "只清缓存不清数据"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.clean.png",
-   "info": "智车管家独家 · v1.2 · 21KB",
+   "info": "智车管家独家 · v1.3 · 25KB",
    "intro": "智车管家独家工具。扫描各应用缓存大小，一键请系统回收各应用缓存，并清理智车管家下载临时文件、旧壁纸皮肤缓存和可达的系统临时文件。方控桥接、开机挂载、智车管家、原厂桌面/360/空调都在保护名单，硬拦截不清理。只清缓存，绝不清数据、不卸载。普通权限清不了的残留，列表里逐个去系统页清，如实显示。",
    "minAndroid": "",
    "name": "清理系统缓存",
    "pkg": "com.sasaki.tool.clean",
    "resolution": "横屏",
    "screenshots": [],
-   "size": "21KB",
+   "size": "25KB",
    "updated": "2026-12-26",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-clean-1.2.apk",
-   "version": "1.2"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/tool-clean-1.3.apk",
+   "version": "1.3"
   },
   {
    "category": "实用工具",
