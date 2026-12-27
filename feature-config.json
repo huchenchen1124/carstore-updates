@@ -1,3 +1,5 @@
 {
- "wallpaperCustomUploadEnabled": false
+ "wallpaperCustomUploadEnabled": false,
+ "onlineEnabled": false,
+ "onlineEndpoint": ""
 }
