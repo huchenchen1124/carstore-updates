@@ -2,17 +2,17 @@
   "apps": [
     {
       "category": "实用工具",
-      "desc": "【测试版·B70未实测】最高刷新率硬件加速防卡顿+壁纸不覆盖+飞屏八种",
+      "desc": "【测试版·B70未实测】彻底清紫色边+最高刷新率+壁纸不覆盖+飞屏八种",
       "features": [
-        "最高刷新率+硬件加速防卡顿",
+        "打开管家彻底无紫色边（背景图/按钮/小白点全清）",
         "壁纸ADB默认皮肤nova-default开机不被覆盖",
         "飞屏八种：原七种+小刘同款",
         "打开管家上下不再紫色条",
         "安装不再黑屏一下"
       ],
       "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-      "info": "工具 · v1.3.53测试版 · 6.3MB",
-      "intro": "测试版，B70未实测。覆盖安装智车管家。本版请求屏幕最高刷新率并开启硬件加速，滑动更流畅防卡顿（面板上限以硬件为准）。含壁纸nova-default不覆盖、飞屏八种、紫条安装黑屏修复。正式版用户谨慎安装，测完反馈。",
+      "info": "工具 · v1.3.54测试版 · 6.3MB",
+      "intro": "测试版，B70未实测。覆盖安装智车管家。本版彻底清除打开管家的紫色边：玻璃背景图左侧靛紫改银蓝、桌面壁纸按钮与小白点紫渐变改蓝青、深空主题去紫。含最高刷新率、壁纸nova-default不覆盖、飞屏八种。正式版用户谨慎安装，测完反馈。",
       "minAndroid": "",
       "name": "智车管家飞屏多模式测试版",
       "pkg": "com.sasaki.carstore",
@@ -20,8 +20,8 @@
       "screenshots": [],
       "size": "6.3MB",
       "updated": "2026-12-27",
-      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flycolor-test-1.3.53.apk",
-      "version": "1.3.53"
+      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flycolor-test-1.3.54.apk",
+      "version": "1.3.54"
     },
     {
       "category": "实用工具",
