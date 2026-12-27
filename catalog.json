@@ -2,26 +2,25 @@
   "apps": [
     {
       "category": "实用工具",
-      "desc": "【非管理调试人员请勿下载·测试版·B70未实测】壁纸稳定目录开机恢复+飞屏八种",
+      "desc": "【非管理调试人员请勿下载·测试版·B70未实测】远程吊销黑名单+壁纸稳定恢复+飞屏八种",
       "features": [
         "非管理调试人员请勿下载",
-        "壁纸开机恢复复用稳定目录，不再每次复制随机目录",
-        "themeTag写入失败保留原配置，不再指向不存在目录回蓝桌面",
-        "手动换壁纸原子应用，左侧压暗保持",
-        "含小白点快启动、上下紫条深蓝、蓝牙音乐卡、飞屏八种"
+        "远程吊销：联网确认后下载和飞屏暂停，已装软件仍可打开",
+        "签名吊销名单只含机器码哈希，联网失败不锁正常客户",
+        "含壁纸稳定目录、小白点快启动、上下紫条深蓝、蓝牙音乐卡、飞屏八种"
       ],
       "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-      "info": "非管理调试人员请勿下载 · v1.3.58测试版 · 6.3MB",
-      "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。本版修壁纸开机恢复：复用稳定皮肤目录，配置无效只修复一次；先写themeTag/dashboardTheme并回读验证，失败保留原配置，不再随机轮换目录导致蓝桌面。手动换壁纸原子应用。含小白点/壁纸快启动、上下紫条改深蓝、蓝牙音乐卡片、最高刷新率、飞屏八种。正式版用户谨慎安装，测完反馈。",
+      "info": "非管理调试人员请勿下载 · v1.3.59测试版 · 6.3MB",
+      "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。本版新增远程吊销黑名单：管理版按机器码拉黑/解除，车机联网确认签名名单后下载和仪表飞屏暂停，已安装软件仍可打开；联网失败保留原状态，不锁正常客户。含壁纸稳定目录开机恢复、小白点/壁纸快启动、上下紫条改深蓝、蓝牙音乐卡片、最高刷新率、飞屏八种。正式版用户谨慎安装，测完反馈。",
       "minAndroid": "",
       "name": "智车管家飞屏多模式测试版",
       "pkg": "com.sasaki.carstore",
       "resolution": "横屏",
       "screenshots": [],
       "size": "6.3MB",
-      "updated": "2026-12-27",
-      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flycolor-test-1.3.58.apk",
-      "version": "1.3.58"
+      "updated": "2026-12-28",
+      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flycolor-test-1.3.59.apk",
+      "version": "1.3.59"
     },
     {
       "category": "实用工具",
