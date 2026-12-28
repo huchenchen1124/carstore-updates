@@ -2,16 +2,16 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版·B70未实测】蓝牙轮询降频移后台+断开清卡",
+   "desc": "【非管理调试人员请勿下载·测试版·B70未实测】删蓝牙飞屏兜底,验证蓝牙卡住",
    "features": [
     "非管理调试人员请勿下载",
-    "蓝牙/音乐轮询移后台线程,空闲降频3秒",
-    "蓝牙断开广播立即清卡不残留",
+    "蓝牙飞屏兜底全删,蓝牙播放不出飞屏卡",
+    "保留导航/QQ汽水歌词/后台轮询降频",
     "保留灰框排除/壁纸8888/蓝调/守护修复"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.3.72测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。蓝牙卡顿修复：音乐/蓝牙轮询移出主线程到后台，空闲/暂停/蓝牙卡降频3秒（真播放仍1秒跟歌词），蓝牙状态查询3秒缓存；关蓝牙/断开立即清蓝牙卡不残留。几何不变。保留灰框主人排除、壁纸8888去纹路、底部黑条、蓝调音乐卡、壁纸守护修复。",
+   "info": "非管理调试人员请勿下载 · v1.3.73测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。删掉蓝牙飞屏：蓝牙兜底卡、A2DP/耳机状态轮询、蓝牙断开广播全删，蓝牙媒体会话直接跳过不出卡，验证蓝牙暂停卡住/残留是否与蓝牙飞屏有关。保留导航飞屏、QQ/汽水音乐歌词、音乐轮询移后台+空闲降频3秒、灰框主人排除、壁纸8888去纹路、底部黑条、蓝调音乐卡、壁纸守护修复。几何不变。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -19,8 +19,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-28",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-bluetooth-poll-test-1.3.72.apk",
-   "version": "1.3.72"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-no-bluetooth-test-1.3.73.apk",
+   "version": "1.3.73"
   },
   {
    "category": "实用工具",
