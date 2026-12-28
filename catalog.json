@@ -328,7 +328,7 @@
       ],
       "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.tool.clean.png",
       "info": "智车管家独家 · v1.3 · 25KB",
-      "intro": "智车管家独家工具。扫描各应用缓存大小，一键请系统回收各应用缓存，并清理智车管家下载临时文件、旧壁纸皮肤缓存和可达的系统临时文件。方控桥接、开机挂载、智车管家、原厂桌面/360/空调都在保护名单，硬拦截不清理。只清缓存，绝不清数据、不卸载。普通权限清不了的残留，列表里逐个去系统页清，如实显示。",
+      "intro": "智车管家独家工具。扫描各应用缓存大小，一键请系统回收各应用缓存，并清理智车管家下载临时文件、旧壁纸皮肤缓存和可达的系统临时文件。方控桥接、开机挂载、智车管家、原厂桌面/360/空调都在保护名单，硬保护不清理。只清缓存，绝不清数据、不卸载。普通权限清不了的残留，列表里逐个去系统页清，如实显示。",
       "minAndroid": "",
       "name": "清理系统缓存",
       "pkg": "com.sasaki.tool.clean",
@@ -1104,16 +1104,16 @@
         "词库云端同步"
       ],
       "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.iflytek.inputmethod.png",
-      "info": "通用版 · v16.0.6 · 约73MB",
+      "info": "通用版 · v16.0.7 · 约74MB",
       "intro": "科大讯飞输入法以语音识别见长，普通话与方言识别准确，车机上搜索地址、输入文字时用语音更方便安全。",
       "minAndroid": "Android 5.0+",
       "name": "讯飞输入法",
       "pkg": "com.iflytek.inputmethod",
       "resolution": "横竖屏通用 · 车机可用",
-      "size": "约73MB",
-      "updated": "2026-12-19",
-      "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/4C2192F0F9000625D3CD602F2BE0F87E.apk?fsname=com.iflytek.inputmethod_16.0.6.apk",
-      "version": "v16.0.6"
+      "size": "约74MB",
+      "updated": "2026-12-28",
+      "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/F461A6EB326B3906B52A9821524B2D5D.apk?fsname=com.iflytek.inputmethod_16.0.7.apk",
+      "version": "v16.0.7"
     },
     {
       "category": "实用工具",
@@ -1258,16 +1258,16 @@
         "开源免费 GPL-3.0"
       ],
       "icon": "icons/io.github.ybshayu.ns.png",
-      "info": "轻量桌面 · v1.0.3 · 约0.5MB",
+      "info": "轻量桌面 · v1.0.6 · 约0.5MB",
       "intro": "NiSA轻量车机桌面，开源免费（GPL-3.0），体积不到1MB，为老车机而生，安卓4.1以上可装。三主页、导航卡（配合高德车机版协议显示引导/车道/红绿灯）、音乐、天气、壁纸管理、应用管理。注意：原为日产HSAE平台车机开发，车辆数据/空调等平台功能在奔腾B70上可能用不了；请先打开试用，不要设为默认桌面，以免影响原车360影像和空调入口，不喜欢直接卸载即可恢复原桌面。B70显示效果以实际为准。",
       "minAndroid": "Android 4.1+",
       "name": "NiSA轻量桌面",
       "pkg": "io.github.ybshayu.ns",
       "resolution": "车机横屏大屏适配",
       "size": "约0.5MB",
-      "updated": "2026-12-24",
-      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/nisa-launcher-1.0.3.apk",
-      "version": "v1.0.3"
+      "updated": "2026-12-28",
+      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/nisa-launcher-1.0.6.apk",
+      "version": "v1.0.6"
     }
   ],
   "blockedPackages": [
