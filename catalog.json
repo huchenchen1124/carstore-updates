@@ -2,15 +2,15 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版·B70未实测】飞屏残留框修复+黑条+蓝调音乐卡",
+   "desc": "【非管理调试人员请勿下载·测试版·B70未实测】飞屏残留框+底部黑条修复",
    "features": [
     "非管理调试人员请勿下载",
-    "飞屏第八款改名蓝调音乐卡，颜色调浅，封面写真修复显示，真机未验",
-    "含壁纸守护尊重当前配置、壁纸换图修复、远程吊销、飞屏八种"
+    "没开飞屏绝不留窗口：关开关停服务清窗口，安装恢复不复活",
+    "底部黑条整窗不透明打底修复，保留蓝调音乐卡/壁纸守护"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.3.65测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。本版修复没开飞屏时仪表残留灰黑边框（窗口无条件同步清理），保留飞屏底部黑条修复、蓝调音乐卡改名、浅蓝底色、封面写真显示，含壁纸守护尊重当前配置与换图修复。正式版用户谨慎安装，测完反馈。",
+   "info": "非管理调试人员请勿下载 · v1.3.66测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。本版一次性修复：没开飞屏仪表残留灰黑边框（安装时消失没两秒又回来，关开关硬门停服务清窗口、安装恢复不拉起、开关落盘直读）与飞屏卡底部黑条（整窗不透明打底，底边四角不透原厂黑框），保留蓝调音乐卡改名、浅蓝底色、封面写真显示，含壁纸守护尊重当前配置与换图修复。正式版用户谨慎安装，测完反馈。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -18,8 +18,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-28",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flyscreen-residue-test-1.3.65.apk",
-   "version": "1.3.65"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flyscreen-residue-blackbar-test-1.3.66.apk",
+   "version": "1.3.66"
   },
   {
    "category": "实用工具",
