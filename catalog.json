@@ -2,15 +2,15 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版·B70未实测】飞屏残留框彻底修复+壁纸去纹路",
+   "desc": "【非管理调试人员请勿下载·测试版·B70未实测】飞屏灰框修复+壁纸去纹路",
    "features": [
     "非管理调试人员请勿下载",
-    "残留框:独立版飞屏检测+一键卸载入口,窗口改不透明无阴影边",
+    "灰框:去硬件加速阴影边,移除先alpha0同步",
     "保留壁纸8888/黑条/蓝调/壁纸守护修复"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.3.68测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。残留框彻底修复：管家窗口改不透明无阴影；若车上还有独立版仪表飞屏，其窗口管家清不掉，进飞屏设置页点卸载独立版。保留壁纸8888去纹路、底部黑条、蓝调音乐卡、壁纸守护修复。",
+   "info": "非管理调试人员请勿下载 · v1.3.69测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版，B70未实测。覆盖安装智车管家。灰框修复：独立版已卸灰框仍在，窗口去硬件加速阴影边、移除先透明同步；几何不变。保留壁纸8888去纹路、底部黑条、蓝调音乐卡、壁纸守护修复。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -18,8 +18,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-28",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flyscreen-residue2-test-1.3.68.apk",
-   "version": "1.3.68"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-flyscreen-grayframe-test-1.3.69.apk",
+   "version": "1.3.69"
   },
   {
    "category": "实用工具",
