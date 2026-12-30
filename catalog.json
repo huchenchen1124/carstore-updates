@@ -2,7 +2,7 @@
   "apps": [
     {
       "category": "实用工具",
-      "desc": "【非管理调试人员请勿下载·测试版】飞屏四边alpha真羽化融合+星空底色压暗，小白点72dp",
+      "desc": "【非管理调试人员请勿下载·测试版】飞屏左右底融合无边框+星座连线连原厂+顶部不透明盖导航栏，小白点72dp",
       "features": [
         "非管理调试人员请勿下载",
         "导航箭头加深加大",
@@ -11,8 +11,8 @@
         "自动安装不跳安装界面"
       ],
       "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-      "info": "非管理调试人员请勿下载 · v1.3.96测试版 · 6.3MB",
-      "intro": "非管理调试人员请勿下载。测试版。飞屏背景四边alpha真渐隐到透明与副屏融合，星空底色压到近黑深蓝；保留全部9款样式、动态岛胶囊、歌词加大滚动、小白点72dp。真机效果以实测为准。",
+      "info": "非管理调试人员请勿下载 · v1.3.97测试版 · 6.3MB",
+      "intro": "非管理调试人员请勿下载。测试版。飞屏左右两侧与副屏近黑同色加宽羽化、底部羽化融合，看不出边框；星空星座连线与原厂流星线同款连到卡外星点；顶部不透明盖住原厂导航栏。保留全部9款样式、动态岛胶囊、歌词加大滚动、小白点72dp。真机效果以实测为准。",
       "minAndroid": "",
       "name": "智车管家飞屏多模式测试版",
       "pkg": "com.sasaki.carstore",
@@ -20,8 +20,8 @@
       "screenshots": [],
       "size": "6.3MB",
       "updated": "2026-12-30",
-      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.3.96.apk",
-      "version": "1.3.96"
+      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.3.97.apk",
+      "version": "1.3.97"
     },
     {
       "category": "实用工具",
