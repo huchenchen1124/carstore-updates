@@ -2,7 +2,7 @@
   "apps": [
     {
       "category": "实用工具",
-      "desc": "【非管理调试人员请勿下载·测试版】星空/山湖飞屏中间歌词加大",
+      "desc": "【非管理调试人员请勿下载·测试版】小白点加大72dp，开车更好点",
       "features": [
         "非管理调试人员请勿下载",
         "导航箭头加深加大",
@@ -11,8 +11,8 @@
         "自动安装不跳安装界面"
       ],
       "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-      "info": "非管理调试人员请勿下载 · v1.3.92测试版 · 6.3MB",
-      "intro": "非管理调试人员请勿下载。测试版。星空/山湖飞屏歌词：中间当前行加大、上下行小；全部飞屏四边融合无边框；导航箭头加深、车道清晰；NOVA车联无版本号；保留自动安装。真机效果以实测为准。",
+      "info": "非管理调试人员请勿下载 · v1.3.93测试版 · 6.3MB",
+      "intro": "非管理调试人员请勿下载。测试版。小白点触摸/显示尺寸加大到72dp，中心圆点加大；保留星空/山湖飞屏歌词加大、全部飞屏四边融合、导航箭头加深、车道清晰、自动安装。真机效果以实测为准。",
       "minAndroid": "",
       "name": "智车管家飞屏多模式测试版",
       "pkg": "com.sasaki.carstore",
@@ -20,8 +20,8 @@
       "screenshots": [],
       "size": "6.3MB",
       "updated": "2026-12-30",
-      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-starry-test-1.3.92.apk",
-      "version": "1.3.92"
+      "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-float-test-1.3.93.apk",
+      "version": "1.3.93"
     },
     {
       "category": "实用工具",
