@@ -2,16 +2,17 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版】新增山湖飞屏动态背景+星空四边透明融合",
+   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏四边融合修复+山湖飞屏",
    "features": [
     "非管理调试人员请勿下载",
+    "星空飞屏四边融合无方框",
+    "底部盖住原导航不透",
     "山湖飞屏动态山湖",
-    "星空/山湖四边透明渐隐",
     "自动安装不跳安装界面"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.3.86测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版。新增山湖飞屏：日落蓝紫天空、群山雪顶、薄雾湖纹倒影缓慢动画，音乐+导航；星空飞屏与山湖飞屏四边透明渐隐、无方框，只盖原卡片区域、透出副屏原背景、不挡下方续航等信息；NOVA车联无版本号；保留自动安装。真机效果与动画流畅度以实测为准。",
+   "info": "非管理调试人员请勿下载 · v1.3.87测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版。星空飞屏修复：背景改深蓝黑与副屏同色、四边黑渐隐融合无方框、底部不透明盖住原导航不透出；山湖飞屏动态背景保留；NOVA车联无版本号；保留自动安装。真机效果以实测为准。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -19,8 +20,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-30",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-mountain-test-1.3.86.apk",
-   "version": "1.3.86"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-starry-test-1.3.87.apk",
+   "version": "1.3.87"
   },
   {
    "category": "实用工具",
