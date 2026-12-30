@@ -1213,16 +1213,16 @@
     "首次DiPlay需客服远程开VPN授权"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.shihab.diplay.png",
-   "info": "小米手机专用 · 测试软件 · v0.1.8 · 约16MB",
+   "info": "小米手机专用 · 测试软件 · v0.1.10 · 约18MB",
    "intro": "mcarplay装在小米手机上，把小米CarWith画面转成CarPlay发给车机DiPlay接收。小米手机专用：没有CarWith的手机（vivo/OPPO/华为等）用不了。奔腾B70用法：车机打开DiPlay点“通过USB连接”，手机打开mcarplay，蓝牙配对里目标车机选择已配对的“奔腾B70”，再插数据线连接；B70无线蓝牙应用不可用，不要走无线。首次连接DiPlay会提示VPN授权，需要用电脑开一次，请联系客服QQ 5643959远程处理，不要自己敲命令。实验性开源项目，以实际连接为准。",
    "minAndroid": "Android 12+",
    "name": "mcarplay（小米手机专用）",
    "pkg": "com.mcarplay.app",
    "resolution": "手机端 · 小米CarWith专用",
-   "size": "约16MB",
-   "updated": "2026-12-24",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/mcarplay-0.1.8.apk",
-   "version": "v0.1.8"
+   "size": "约18MB",
+   "updated": "2026-12-30",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/mcarplay-0.1.10.apk",
+   "version": "v0.1.10"
   },
   {
    "category": "导航地图",
