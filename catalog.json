@@ -2,7 +2,7 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏悬浮无边框+自动安装",
+   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏蓝色星空融合+自动安装",
    "features": [
     "非管理调试人员请勿下载",
     "星空飞屏音乐+导航",
@@ -10,8 +10,8 @@
     "自动安装不跳安装界面"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.3.84测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版。星空飞屏取消矩形边框，黑蓝遮盖副屏原内容、与副屏背景一致，音乐信息悬浮，左右蓝色光线连接；封面、进度时间、歌名歌词完整；NOVA车联无版本号；音乐+导航，保留自动安装。真机效果以实测为准。",
+   "info": "非管理调试人员请勿下载 · v1.3.85测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版。星空飞屏改副屏原厂蓝色星空背景，盖住副屏原内容、无矩形边框、四边融合，上下蓝色光弧、左右光线连接；封面、进度时间、歌名歌词完整；NOVA车联无版本号；音乐+导航，保留自动安装。真机效果以实测为准。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -19,8 +19,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-30",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-starry-test-1.3.84.apk",
-   "version": "1.3.84"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-starry-test-1.3.85.apk",
+   "version": "1.3.85"
   },
   {
    "category": "实用工具",
