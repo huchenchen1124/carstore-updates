@@ -2,7 +2,7 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏逐边融合、星座连原厂星、歌词三行",
+   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏四边透明融合、星座连原厂星、歌词三行",
    "features": [
     "非管理调试人员请勿下载",
     "导航箭头加深加大",
@@ -11,8 +11,8 @@
     "自动安装不跳安装界面"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.4.3测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版。星空飞屏按实车照片逐边对齐：背景近黑上深下浅、左右下边缘与副屏同色融合、底部不形成蓝块、左右星座线连到原厂星、歌词始终三行、封面右移歌名减小。保留9款飞屏样式、小白点72dp、百度互联隐藏小白点、手机五功能配套。真机效果以实测为准。",
+   "info": "非管理调试人员请勿下载 · v1.4.4测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版。星空飞屏按目标图取样副屏中心色：背景近黑上深下浅，四边真透明羽化透出原厂星空、看不见矩形边框，中央盖住原厂文字，左右星座线连原厂星，封面右移、歌名减小、歌词三行。保留9款飞屏样式、小白点72dp、百度互联隐藏小白点、手机五功能配套。真机效果以实测为准。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -20,8 +20,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-31",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.3.apk",
-   "version": "1.4.3"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.4.apk",
+   "version": "1.4.4"
   },
   {
    "category": "实用工具",
