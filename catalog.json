@@ -2,7 +2,7 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏去重影、暂停停进度、副屏取样色融合",
+   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏副屏截图逐行取样色融合、去重影、暂停停进度",
    "features": [
     "非管理调试人员请勿下载",
     "导航箭头加深加大",
@@ -11,8 +11,8 @@
     "自动安装不跳安装界面"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.4.5测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版。修复歌名歌词双层重影（跑马灯/卡拉OK/滚动旧行只画一层），没播放时进度停走，背景按副屏取样色上深下浅逐行匹配、四边透明融合。保留9款样式、小白点72dp、百度互联隐藏小白点、手机五功能配套。真机效果以实测为准。",
+   "info": "非管理调试人员请勿下载 · v1.4.6测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版。背景按副屏截图中心卡逐行取样色匹配（上#171922、中#0C0E17、下#080A12到#11141C、底部接原厂亮带），四边透明融合；去重影、暂停停进度。保留9款样式、小白点72dp、百度互联隐藏小白点、手机五功能配套。真机效果以实测为准。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -20,8 +20,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-31",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.5.apk",
-   "version": "1.4.5"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.6.apk",
+   "version": "1.4.6"
   },
   {
    "category": "实用工具",
