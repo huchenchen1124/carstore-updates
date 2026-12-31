@@ -2,7 +2,7 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏星星加密连线、底部调淡、封面右移、时间靠中加播放暂停图标",
+   "desc": "【非管理调试人员请勿下载·测试版】星空飞屏长歌词自适应、顶部小图标、进度条精致化",
    "features": [
     "非管理调试人员请勿下载",
     "导航箭头加深加大",
@@ -11,8 +11,8 @@
     "自动安装不跳安装界面"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.4.9测试版 · 6.3MB",
-   "intro": "非管理调试人员请勿下载。测试版。星空飞屏：星点加密、星座连线左右接原厂并在卡内连通，底部调淡接原厂浅蓝亮带且盖住原厂导航不透出，封面右移，进度时间往中间靠并加播放/暂停状态图标；歌名完整，歌词三行平滑滚动单层无重叠，暂停停进度。保留9款样式、小白点72dp、百度互联隐藏小白点、手机五功能配套。真机效果以实测为准。",
+   "info": "非管理调试人员请勿下载 · v1.4.10测试版 · 6.3MB",
+   "intro": "非管理调试人员请勿下载。测试版。星空飞屏：长歌词自适应缩字号完整显示不截断，太长单层横滚；顶部加原厂小图标排（菜单/空调/360/导航/音乐/电话，当前模式高亮）；进度条细圆角渐变加光晕圆点。保留星星连线、底部调淡对齐、封面右移、时间靠中播放暂停图标、歌词平滑滚动单层无重叠、9款样式、小白点72dp、百度互联隐藏小白点、手机五功能配套。真机效果以实测为准。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
@@ -20,8 +20,8 @@
    "screenshots": [],
    "size": "6.3MB",
    "updated": "2026-12-31",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.9-2.apk",
-   "version": "1.4.9"
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.10.apk",
+   "version": "1.4.10"
   },
   {
    "category": "实用工具",
