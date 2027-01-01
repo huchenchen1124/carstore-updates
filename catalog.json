@@ -2,7 +2,7 @@
  "apps": [
   {
    "category": "实用工具",
-   "desc": "【非管理调试人员请勿下载·测试版】手机扫码绑定+紫蓝玻璃界面",
+   "desc": "【非管理调试人员请勿下载·测试版】看广告激励视频测试+扫码绑定+紫蓝玻璃界面",
    "features": [
     "非管理调试人员请勿下载",
     "导航箭头加深加大",
@@ -11,18 +11,18 @@
     "自动安装不跳安装界面"
    ],
    "icon": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/icons/com.sasaki.flyscreen.png",
-   "info": "非管理调试人员请勿下载 · v1.4.19测试版 · 6.4MB",
-   "intro": "非管理调试人员请勿下载。测试版。手机扫码绑定连接修复：请求同时带query参数兜底，服务端兼容多种body形态。保留紫蓝玻璃界面、更新按钮三态、看广告入口（暂未开通）与星空飞屏全部。真机效果以实测为准。",
+   "info": "非管理调试人员请勿下载 · v1.4.20测试版 · 7.5MB",
+   "intro": "非管理调试人员请勿下载。测试版。新增看广告激励视频（主动点激活页入口播放，看完本地计数3次；服务器回调未开通，暂不真发1天权限）。保留扫码绑定、紫蓝玻璃界面、更新按钮三态与星空飞屏全部。真机未验证，效果以实测为准。",
    "minAndroid": "",
    "name": "智车管家飞屏多模式测试版",
    "pkg": "com.sasaki.carstore",
    "resolution": "横屏",
    "screenshots": [],
-   "size": "6.4MB",
-   "updated": "2026-12-31",
-   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.19.apk",
-   "version": "1.4.19",
-   "versionCode": 194
+   "size": "7.5MB",
+   "updated": "2027-01-01",
+   "url": "https://edgeone.gh-proxy.org/https://github.com/huchenchen1124/carstore-updates/releases/download/apps-v1/carstore-fly-test-1.4.20.apk",
+   "version": "1.4.20",
+   "versionCode": 195
   },
   {
    "category": "实用工具",
