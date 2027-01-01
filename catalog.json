@@ -746,7 +746,7 @@
     "收听记录云端同步"
    ],
    "icon": "icons/com.ximalaya.ting.android.png",
-   "info": "通用版 · v10.0.0.3 · 约166MB",
+   "info": "通用版 · v10.0.6.3 · 约201MB",
    "intro": "喜马拉雅通用版，有声书、电台、播客资源极丰富，长途开车听书解闷首选。登录后收听记录与订阅云端同步，在车机上安装同样可用。",
    "name": "喜马拉雅",
    "pkg": "com.ximalaya.ting.android",
@@ -756,10 +756,10 @@
     "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/2.jpg",
     "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/huchenchen1124/carstore-updates/main/screenshots/com.ximalaya.ting.android/3.jpg"
    ],
-   "size": "约166MB",
-   "updated": "2026-12-17",
-   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/D7D53D85C064D54642C9BD4DDB45EE41.apk?fsname=com.ximalaya.ting.android_10.0.0.3.apk",
-   "version": "v10.0.0.3"
+   "size": "约201MB",
+   "updated": "2027-01-01",
+   "url": "http://imtt.dd.qq.com/sjy.00022/sjy.00004/16891/apk/7B7B19697A9359BCAACFAD68BECE8C6B.apk?fsname=com.ximalaya.ting.android_10.0.6.3.apk",
+   "version": "v10.0.6.3"
   },
   {
    "category": "音乐娱乐",
